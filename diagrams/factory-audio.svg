@@ -1,122 +1,347 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="940" viewBox="0 0 1360 940" role="img" aria-labelledby="title desc"><title id="title">Factory audio paths</title><desc id="desc">The cockpit has separate main and interrupt pairs. The factory amplifier sends the corner channels through the telematics module and the remaining channels to the speakers.</desc>
-<rect x="0" y="0" width="1360" height="940" fill="#FFFFFF" stroke="none" stroke-width="1" rx="0"/>
-<rect x="0" y="0" width="1360" height="122" fill="#112F43" stroke="none" stroke-width="1" rx="0"/>
-<rect x="0" y="0" width="10" height="122" fill="#53CEC0" stroke="none" stroke-width="1" rx="0"/>
-<text x="42" y="38" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A7DDDA" text-anchor="start">2022 OUTBACK LIMITED     /     U.S.     /     HARMAN KARDON + TELEMATICS</text>
-<text x="40" y="91" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" text-anchor="start">Factory audio paths</text>
-<text x="1318" y="89" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="end">AUDIO    /    FACTORY</text>
-<rect x="0" y="877" width="1360" height="63" fill="#EDF3F7" stroke="none" stroke-width="1" rx="0"/>
-<text x="40" y="915" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">Each solid audio line represents a separate pair in + / − order. Shields, supply and ground are listed in the audio tables.</text>
-<text x="42" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">CP1 HIGH</text>
-<text x="286" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">i32 / R52</text>
-<text x="420" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">R82</text>
-<text x="593" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">R81</text>
-<text x="708" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">SPEAKER PATH</text>
-<text x="1140" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">ENDPOINT</text>
-<rect x="40" y="188" width="208" height="449" fill="#EDF3F7" stroke="none" stroke-width="1" rx="8"/>
-<rect x="403" y="188" width="248" height="556" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
-<text x="527" y="228" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">Harman Kardon</text>
-<text x="527" y="254" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ACDCD9" text-anchor="middle">Factory amplifier</text>
-<text x="59" y="289" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">Left audio</text>
-<text x="59" y="314" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">i102   2 / 6</text>
-<path d="M248 299 H398" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M402 299 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="281" y="283" width="87" height="32" fill="#FFFFFF" stroke="#BACED9" stroke-width="1" rx="5"/>
-<text x="324" y="305" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#006E70" text-anchor="middle">16 / 17</text>
-<text x="448" y="305" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3 / 2</text>
-<text x="59" y="360" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">Right audio</text>
-<text x="59" y="385" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">i102   1 / 5</text>
-<path d="M248 370 H398" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M402 370 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="281" y="354" width="87" height="32" fill="#FFFFFF" stroke="#BACED9" stroke-width="1" rx="5"/>
-<text x="324" y="376" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#006E70" text-anchor="middle">14 / 15</text>
-<text x="448" y="376" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">5 / 4</text>
-<text x="59" y="431" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">Interrupt</text>
-<text x="59" y="456" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">i103   2 / 6</text>
-<path d="M248 441 H398" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M402 441 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="281" y="425" width="87" height="32" fill="#FFFFFF" stroke="#BACED9" stroke-width="1" rx="5"/>
-<text x="324" y="447" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#006E70" text-anchor="middle">35 / 34</text>
-<text x="448" y="447" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">15 / 14</text>
-<text x="59" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#285B92" text-anchor="start">Local CAN H / L</text>
-<text x="59" y="527" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">i101   14 / 15</text>
-<path d="M248 512 H402" fill="none" stroke="#285B92" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
-<rect x="281" y="496" width="87" height="32" fill="#FFFFFF" stroke="#BACED9" stroke-width="1" rx="5"/>
-<text x="324" y="518" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#285B92" text-anchor="middle">32 / 33</text>
-<text x="448" y="518" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">8 / 7</text>
-<text x="59" y="573" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#285B92" text-anchor="start">Amplifier mute</text>
-<text x="59" y="598" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">i101   13</text>
-<path d="M248 583 H402" fill="none" stroke="#285B92" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
-<rect x="281" y="567" width="87" height="32" fill="#FFFFFF" stroke="#BACED9" stroke-width="1" rx="5"/>
-<text x="324" y="589" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#285B92" text-anchor="middle">19</text>
-<text x="448" y="589" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
-<path d="M500 285 V666" fill="none" stroke="#517082" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<text x="597" y="298" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">13 / 28</text>
-<path d="M651 292 H1119" fill="none" stroke="#974500" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1123 292 l-10 -5 v10 z" fill="#974500" stroke="none" stroke-width="1"/>
-<rect x="690" y="275" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
-<text x="702" y="298" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#974500" text-anchor="start">LH corner</text>
-<rect x="903" y="271" width="186" height="42" fill="#FFF0DC" stroke="none" stroke-width="1" rx="6"/>
-<text x="996" y="298" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#974500" text-anchor="middle">9 / 1  →  10 / 2</text>
-<rect x="1127" y="271" width="192" height="42" fill="#FFF0DC" stroke="none" stroke-width="1" rx="6"/>
-<text x="1223" y="298" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#974500" text-anchor="middle">i198    4 / 3</text>
-<text x="597" y="355" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">9 / 24</text>
-<path d="M651 349 H1119" fill="none" stroke="#974500" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1123 349 l-10 -5 v10 z" fill="#974500" stroke="none" stroke-width="1"/>
-<rect x="690" y="332" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
-<text x="702" y="355" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#974500" text-anchor="start">RH corner</text>
-<rect x="903" y="328" width="186" height="42" fill="#FFF0DC" stroke="none" stroke-width="1" rx="6"/>
-<text x="996" y="355" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#974500" text-anchor="middle">11 / 3  →  12 / 4</text>
-<rect x="1127" y="328" width="192" height="42" fill="#FFF0DC" stroke="none" stroke-width="1" rx="6"/>
-<text x="1223" y="355" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#974500" text-anchor="middle">i197    4 / 3</text>
-<text x="597" y="412" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">10 / 25</text>
-<path d="M651 406 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1123 406 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="690" y="389" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
-<text x="702" y="412" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">Dash center</text>
-<rect x="1127" y="385" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
-<text x="1223" y="412" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">i196    2 / 1</text>
-<text x="597" y="469" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">11 / 26</text>
-<path d="M651 463 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1123 463 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="690" y="446" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
-<text x="702" y="469" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">LH front door</text>
-<rect x="1127" y="442" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
-<text x="1223" y="469" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">Df58    1 / 2</text>
-<text x="597" y="526" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">12 / 27</text>
-<path d="M651 520 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1123 520 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="690" y="503" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
-<text x="702" y="526" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">RH front door</text>
-<rect x="1127" y="499" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
-<text x="1223" y="526" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">Df57    1 / 2</text>
-<text x="597" y="583" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">14 / 29</text>
-<path d="M651 577 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1123 577 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="690" y="560" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
-<text x="702" y="583" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">LH rear door</text>
-<rect x="1127" y="556" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
-<text x="1223" y="583" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">Dr46    1 / 2</text>
-<text x="597" y="640" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">15 / 30</text>
-<path d="M651 634 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1123 634 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="690" y="617" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
-<text x="702" y="640" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">RH rear door</text>
-<rect x="1127" y="613" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
-<text x="1223" y="640" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">Dr45    1 / 2</text>
-<text x="597" y="697" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">8 / 23</text>
-<path d="M651 691 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1123 691 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="690" y="674" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
-<text x="702" y="697" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">LH cargo woofer</text>
-<rect x="1127" y="670" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
-<text x="1223" y="697" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">L135    1 / 2</text>
-<text x="996" y="221" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#974500" text-anchor="middle">TELEMATICS</text>
-<text x="996" y="246" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#974500" text-anchor="middle">i106    IN  →  OUT</text>
-<text x="527" y="729" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ACDCD9" text-anchor="middle">Under passenger seat</text>
-<rect x="40" y="759" width="1279" height="94" fill="#EDF3F7" stroke="none" stroke-width="1" rx="8"/>
-<text x="60" y="793" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#112F43" text-anchor="start">Telematics module (DCM)</text>
-<text x="60" y="825" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">Emergency voice uses the dash corners. The DCM can request cockpit mute independently of the amplifier mute line.</text>
-<text x="780" y="793" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#285B92" text-anchor="start">Mute    i105 19  →  i101 38</text>
-<text x="60" y="223" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#112F43" text-anchor="start">Head unit</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 275" width="400mm" height="275mm" role="img"><title>Factory audio interconnections</title>
+<rect width="400" height="275" fill="white"/>
+<g transform="translate(0,275)"><g transform="scale(1,-1)" stroke-linecap="round">
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.18" id="RULE">
+      <line x1="54.5" y1="269.0" x2="54.5" y2="266.0" />
+      <line x1="103.0" y1="269.0" x2="103.0" y2="266.0" />
+      <line x1="151.5" y1="269.0" x2="151.5" y2="266.0" />
+      <line x1="200.0" y1="269.0" x2="200.0" y2="266.0" />
+      <line x1="248.5" y1="269.0" x2="248.5" y2="266.0" />
+      <line x1="297.0" y1="269.0" x2="297.0" y2="266.0" />
+      <line x1="345.5" y1="269.0" x2="345.5" y2="266.0" />
+      <line x1="6.0" y1="216.5" x2="9.0" y2="216.5" />
+      <line x1="6.0" y1="164.0" x2="9.0" y2="164.0" />
+      <line x1="6.0" y1="111.5" x2="9.0" y2="111.5" />
+      <line x1="6.0" y1="59.0" x2="9.0" y2="59.0" />
+      <line x1="204.5" y1="26.25" x2="394.0" y2="26.25" />
+      <line x1="204.5" y1="14.75" x2="394.0" y2="14.75" />
+      <line x1="15.0" y1="61.75" x2="385.0" y2="61.75" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.5" id="FRAME">
+      <line x1="6.0" y1="269.0" x2="394.0" y2="269.0" />
+      <line x1="394.0" y1="269.0" x2="394.0" y2="6.0" />
+      <line x1="394.0" y1="6.0" x2="6.0" y2="6.0" />
+      <line x1="6.0" y1="6.0" x2="6.0" y2="269.0" />
+      <line x1="6.0" y1="36.25" x2="394.0" y2="36.25" />
+      <line x1="204.5" y1="36.25" x2="204.5" y2="6.0" />
+      <line x1="339.5" y1="36.25" x2="339.5" y2="6.0" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.5" id="SYMBOL">
+      <line x1="15.0" y1="250.0" x2="69.0" y2="250.0" />
+      <line x1="69.0" y1="250.0" x2="69.0" y2="69.0" />
+      <line x1="69.0" y1="69.0" x2="15.0" y2="69.0" />
+      <line x1="15.0" y1="69.0" x2="15.0" y2="250.0" />
+      <line x1="136.5" y1="250.0" x2="187.5" y2="250.0" />
+      <line x1="187.5" y1="250.0" x2="187.5" y2="69.0" />
+      <line x1="187.5" y1="69.0" x2="136.5" y2="69.0" />
+      <line x1="136.5" y1="69.0" x2="136.5" y2="250.0" />
+      <circle cx="69.0" cy="229.75" r="1.25" />
+      <circle cx="136.5" cy="229.75" r="1.25" />
+      <circle cx="69.0" cy="224.25" r="1.25" />
+      <circle cx="136.5" cy="224.25" r="1.25" />
+      <circle cx="103.0" cy="229.75" r="1.0" />
+      <circle cx="103.0" cy="224.25" r="1.0" />
+      <circle cx="69.0" cy="203.25" r="1.25" />
+      <circle cx="136.5" cy="203.25" r="1.25" />
+      <circle cx="69.0" cy="197.75" r="1.25" />
+      <circle cx="136.5" cy="197.75" r="1.25" />
+      <circle cx="103.0" cy="203.25" r="1.0" />
+      <circle cx="103.0" cy="197.75" r="1.0" />
+      <circle cx="69.0" cy="176.75" r="1.25" />
+      <circle cx="136.5" cy="176.75" r="1.25" />
+      <circle cx="69.0" cy="171.25" r="1.25" />
+      <circle cx="136.5" cy="171.25" r="1.25" />
+      <circle cx="103.0" cy="176.75" r="1.0" />
+      <circle cx="103.0" cy="171.25" r="1.0" />
+      <circle cx="69.0" cy="150.25" r="1.25" />
+      <circle cx="136.5" cy="150.25" r="1.25" />
+      <circle cx="69.0" cy="144.75" r="1.25" />
+      <circle cx="136.5" cy="144.75" r="1.25" />
+      <circle cx="103.0" cy="150.25" r="1.0" />
+      <circle cx="103.0" cy="144.75" r="1.0" />
+      <circle cx="69.0" cy="124.75" r="1.25" />
+      <circle cx="136.5" cy="124.75" r="1.25" />
+      <circle cx="103.0" cy="124.75" r="1.0" />
+      <circle cx="69.0" cy="104.5" r="1.25" />
+      <circle cx="136.5" cy="104.5" r="1.25" />
+      <circle cx="103.0" cy="104.5" r="1.0" />
+      <circle cx="69.0" cy="84.5" r="1.25" />
+      <circle cx="136.5" cy="84.5" r="1.25" />
+      <circle cx="103.0" cy="84.5" r="1.0" />
+      <line x1="222.75" y1="240.25" x2="267.25" y2="240.25" />
+      <line x1="267.25" y1="240.25" x2="267.25" y2="196.25" />
+      <line x1="267.25" y1="196.25" x2="222.75" y2="196.25" />
+      <line x1="222.75" y1="196.25" x2="222.75" y2="240.25" />
+      <circle cx="187.5" cy="229.5" r="1.25" />
+      <circle cx="222.75" cy="229.5" r="1.25" />
+      <circle cx="187.5" cy="224.0" r="1.25" />
+      <circle cx="222.75" cy="224.0" r="1.25" />
+      <circle cx="267.25" cy="229.5" r="1.25" />
+      <circle cx="297.5" cy="229.5" r="1.25" />
+      <circle cx="267.25" cy="224.0" r="1.25" />
+      <circle cx="297.5" cy="224.0" r="1.25" />
+      <line x1="297.5" y1="231.5" x2="301.75" y2="231.5" />
+      <line x1="301.75" y1="231.5" x2="301.75" y2="222.0" />
+      <line x1="301.75" y1="222.0" x2="297.5" y2="222.0" />
+      <line x1="297.5" y1="222.0" x2="297.5" y2="231.5" />
+      <line x1="301.75" y1="231.25" x2="308.75" y2="235.25" />
+      <line x1="308.75" y1="235.25" x2="308.75" y2="218.25" />
+      <line x1="308.75" y1="218.25" x2="301.75" y2="222.25" />
+      <circle cx="187.5" cy="208.5" r="1.25" />
+      <circle cx="222.75" cy="208.5" r="1.25" />
+      <circle cx="187.5" cy="203.0" r="1.25" />
+      <circle cx="222.75" cy="203.0" r="1.25" />
+      <circle cx="267.25" cy="208.5" r="1.25" />
+      <circle cx="297.5" cy="208.5" r="1.25" />
+      <circle cx="267.25" cy="203.0" r="1.25" />
+      <circle cx="297.5" cy="203.0" r="1.25" />
+      <line x1="297.5" y1="210.5" x2="301.75" y2="210.5" />
+      <line x1="301.75" y1="210.5" x2="301.75" y2="201.0" />
+      <line x1="301.75" y1="201.0" x2="297.5" y2="201.0" />
+      <line x1="297.5" y1="201.0" x2="297.5" y2="210.5" />
+      <line x1="301.75" y1="210.25" x2="308.75" y2="214.25" />
+      <line x1="308.75" y1="214.25" x2="308.75" y2="197.25" />
+      <line x1="308.75" y1="197.25" x2="301.75" y2="201.25" />
+      <circle cx="187.5" cy="187.5" r="1.25" />
+      <circle cx="297.5" cy="187.5" r="1.25" />
+      <circle cx="187.5" cy="182.0" r="1.25" />
+      <circle cx="297.5" cy="182.0" r="1.25" />
+      <line x1="297.5" y1="189.5" x2="301.75" y2="189.5" />
+      <line x1="301.75" y1="189.5" x2="301.75" y2="180.0" />
+      <line x1="301.75" y1="180.0" x2="297.5" y2="180.0" />
+      <line x1="297.5" y1="180.0" x2="297.5" y2="189.5" />
+      <line x1="301.75" y1="189.25" x2="308.75" y2="193.25" />
+      <line x1="308.75" y1="193.25" x2="308.75" y2="176.25" />
+      <line x1="308.75" y1="176.25" x2="301.75" y2="180.25" />
+      <circle cx="187.5" cy="166.5" r="1.25" />
+      <circle cx="297.5" cy="166.5" r="1.25" />
+      <circle cx="187.5" cy="161.0" r="1.25" />
+      <circle cx="297.5" cy="161.0" r="1.25" />
+      <line x1="297.5" y1="168.5" x2="301.75" y2="168.5" />
+      <line x1="301.75" y1="168.5" x2="301.75" y2="159.0" />
+      <line x1="301.75" y1="159.0" x2="297.5" y2="159.0" />
+      <line x1="297.5" y1="159.0" x2="297.5" y2="168.5" />
+      <line x1="301.75" y1="168.25" x2="308.75" y2="172.25" />
+      <line x1="308.75" y1="172.25" x2="308.75" y2="155.25" />
+      <line x1="308.75" y1="155.25" x2="301.75" y2="159.25" />
+      <circle cx="187.5" cy="145.5" r="1.25" />
+      <circle cx="297.5" cy="145.5" r="1.25" />
+      <circle cx="187.5" cy="140.0" r="1.25" />
+      <circle cx="297.5" cy="140.0" r="1.25" />
+      <line x1="297.5" y1="147.5" x2="301.75" y2="147.5" />
+      <line x1="301.75" y1="147.5" x2="301.75" y2="138.0" />
+      <line x1="301.75" y1="138.0" x2="297.5" y2="138.0" />
+      <line x1="297.5" y1="138.0" x2="297.5" y2="147.5" />
+      <line x1="301.75" y1="147.25" x2="308.75" y2="151.25" />
+      <line x1="308.75" y1="151.25" x2="308.75" y2="134.25" />
+      <line x1="308.75" y1="134.25" x2="301.75" y2="138.25" />
+      <circle cx="187.5" cy="124.5" r="1.25" />
+      <circle cx="297.5" cy="124.5" r="1.25" />
+      <circle cx="187.5" cy="119.0" r="1.25" />
+      <circle cx="297.5" cy="119.0" r="1.25" />
+      <line x1="297.5" y1="126.5" x2="301.75" y2="126.5" />
+      <line x1="301.75" y1="126.5" x2="301.75" y2="117.0" />
+      <line x1="301.75" y1="117.0" x2="297.5" y2="117.0" />
+      <line x1="297.5" y1="117.0" x2="297.5" y2="126.5" />
+      <line x1="301.75" y1="126.25" x2="308.75" y2="130.25" />
+      <line x1="308.75" y1="130.25" x2="308.75" y2="113.25" />
+      <line x1="308.75" y1="113.25" x2="301.75" y2="117.25" />
+      <circle cx="187.5" cy="103.5" r="1.25" />
+      <circle cx="297.5" cy="103.5" r="1.25" />
+      <circle cx="187.5" cy="98.0" r="1.25" />
+      <circle cx="297.5" cy="98.0" r="1.25" />
+      <line x1="297.5" y1="105.5" x2="301.75" y2="105.5" />
+      <line x1="301.75" y1="105.5" x2="301.75" y2="96.0" />
+      <line x1="301.75" y1="96.0" x2="297.5" y2="96.0" />
+      <line x1="297.5" y1="96.0" x2="297.5" y2="105.5" />
+      <line x1="301.75" y1="105.25" x2="308.75" y2="109.25" />
+      <line x1="308.75" y1="109.25" x2="308.75" y2="92.25" />
+      <line x1="308.75" y1="92.25" x2="301.75" y2="96.25" />
+      <circle cx="187.5" cy="82.5" r="1.25" />
+      <circle cx="297.5" cy="82.5" r="1.25" />
+      <circle cx="187.5" cy="77.0" r="1.25" />
+      <circle cx="297.5" cy="77.0" r="1.25" />
+      <line x1="297.5" y1="84.5" x2="301.75" y2="84.5" />
+      <line x1="301.75" y1="84.5" x2="301.75" y2="75.0" />
+      <line x1="301.75" y1="75.0" x2="297.5" y2="75.0" />
+      <line x1="297.5" y1="75.0" x2="297.5" y2="84.5" />
+      <line x1="301.75" y1="84.25" x2="308.75" y2="88.25" />
+      <line x1="308.75" y1="88.25" x2="308.75" y2="71.25" />
+      <line x1="308.75" y1="71.25" x2="301.75" y2="75.25" />
+      <circle cx="82.5" cy="52.5" r="1.25" />
+      <circle cx="135.5" cy="52.5" r="1.25" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.35" id="WIRE">
+      <line x1="70.25" y1="229.75" x2="135.25" y2="229.75" />
+      <line x1="70.25" y1="224.25" x2="135.25" y2="224.25" />
+      <line x1="70.25" y1="203.25" x2="135.25" y2="203.25" />
+      <line x1="70.25" y1="197.75" x2="135.25" y2="197.75" />
+      <line x1="70.25" y1="176.75" x2="135.25" y2="176.75" />
+      <line x1="70.25" y1="171.25" x2="135.25" y2="171.25" />
+      <line x1="70.25" y1="150.25" x2="135.25" y2="150.25" />
+      <line x1="70.25" y1="144.75" x2="135.25" y2="144.75" />
+      <line x1="70.25" y1="124.75" x2="135.25" y2="124.75" />
+      <line x1="70.25" y1="104.5" x2="135.25" y2="104.5" />
+      <line x1="70.25" y1="84.5" x2="135.25" y2="84.5" />
+      <line x1="188.75" y1="229.5" x2="221.5" y2="229.5" />
+      <line x1="188.75" y1="224.0" x2="221.5" y2="224.0" />
+      <line x1="268.5" y1="229.5" x2="296.25" y2="229.5" />
+      <line x1="268.5" y1="224.0" x2="296.25" y2="224.0" />
+      <line x1="188.75" y1="208.5" x2="221.5" y2="208.5" />
+      <line x1="188.75" y1="203.0" x2="221.5" y2="203.0" />
+      <line x1="268.5" y1="208.5" x2="296.25" y2="208.5" />
+      <line x1="268.5" y1="203.0" x2="296.25" y2="203.0" />
+      <line x1="188.75" y1="187.5" x2="296.25" y2="187.5" />
+      <line x1="188.75" y1="182.0" x2="296.25" y2="182.0" />
+      <line x1="188.75" y1="166.5" x2="296.25" y2="166.5" />
+      <line x1="188.75" y1="161.0" x2="296.25" y2="161.0" />
+      <line x1="188.75" y1="145.5" x2="296.25" y2="145.5" />
+      <line x1="188.75" y1="140.0" x2="296.25" y2="140.0" />
+      <line x1="188.75" y1="124.5" x2="296.25" y2="124.5" />
+      <line x1="188.75" y1="119.0" x2="296.25" y2="119.0" />
+      <line x1="188.75" y1="103.5" x2="296.25" y2="103.5" />
+      <line x1="188.75" y1="98.0" x2="296.25" y2="98.0" />
+      <line x1="188.75" y1="82.5" x2="296.25" y2="82.5" />
+      <line x1="188.75" y1="77.0" x2="296.25" y2="77.0" />
+      <line x1="83.75" y1="52.5" x2="134.25" y2="52.5" />
+    </g>
+  </g>
+</g>
+<g id="ANNOTATION" font-family="Arial,Helvetica,sans-serif" fill="#161e22">
+<text x="30.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">1</text>
+<text x="78.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">2</text>
+<text x="127.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">3</text>
+<text x="175.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">4</text>
+<text x="224.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">5</text>
+<text x="272.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">6</text>
+<text x="321.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">7</text>
+<text x="369.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">8</text>
+<text x="3" y="33.75" font-size="3.5" text-anchor="middle" font-weight="400">A</text>
+<text x="3" y="86.25" font-size="3.5" text-anchor="middle" font-weight="400">B</text>
+<text x="3" y="138.75" font-size="3.5" text-anchor="middle" font-weight="400">C</text>
+<text x="3" y="191.25" font-size="3.5" text-anchor="middle" font-weight="400">D</text>
+<text x="3" y="243.75" font-size="3.5" text-anchor="middle" font-weight="400">E</text>
+<text x="209" y="245.5" font-size="4.25" text-anchor="start" font-weight="700">2022 SUBARU OUTBACK   /   U.S. LIMITED   /   2.5 L CVT</text>
+<text x="209" y="256.5" font-size="5.5" text-anchor="start" font-weight="700">Factory audio interconnections</text>
+<text x="209" y="266.25" font-size="4.25" text-anchor="start" font-weight="400">CP1 HIGH    /    HK + DCM    /    hardware/audio.md</text>
+<text x="366.75" y="245.5" font-size="4" text-anchor="middle" font-weight="400">DRAWING</text>
+<text x="366.75" y="256.5" font-size="5.75" text-anchor="middle" font-weight="700">A-01</text>
+<text x="366.75" y="266.25" font-size="4" text-anchor="middle" font-weight="400">NTS     /     1 OF 1</text>
+<text x="12" y="246.25" font-size="4.25" text-anchor="start" font-weight="400">1.  Pairs read top to bottom as + and −, or H and L for local CAN. Pins are decimal.</text>
+<text x="12" y="254.75" font-size="4.25" text-anchor="start" font-weight="400">2.  R81 outputs have individual returns. DCM takeover uses both dash corners.</text>
+<text x="12" y="263.25" font-size="4.25" text-anchor="start" font-weight="400">3.  See A-04 and A-05 for wire colors, E-03 for supply and return paths.</text>
+<text x="15" y="18" font-size="5.25" text-anchor="start" font-weight="700">COCKPIT CONTROL</text>
+<text x="102.5" y="18" font-size="4.75" text-anchor="middle" font-weight="700">i32 / R52</text>
+<text x="162" y="18" font-size="5" text-anchor="middle" font-weight="700">HK AMPLIFIER</text>
+<text x="245" y="18" font-size="5" text-anchor="middle" font-weight="700">DCM    /    i106</text>
+<text x="312.5" y="18" font-size="5.25" text-anchor="start" font-weight="700">LOUDSPEAKERS</text>
+<text x="42" y="34.75" font-size="5.25" text-anchor="middle" font-weight="700">CP1 HIGH</text>
+<text x="140.75" y="34.75" font-size="4.75" text-anchor="start" font-weight="700">R82</text>
+<text x="183.25" y="34.75" font-size="4.75" text-anchor="end" font-weight="700">R81</text>
+<text x="18.75" y="47" font-size="4.5" text-anchor="start" font-weight="700">Left audio</text>
+<text x="18.75" y="53.25" font-size="4.5" text-anchor="start" font-weight="400">i102</text>
+<text x="64.5" y="46.75" font-size="4.75" text-anchor="end" font-weight="400">2</text>
+<text x="140.5" y="46.75" font-size="4.75" text-anchor="start" font-weight="400">3</text>
+<text x="103" y="43.25" font-size="4.25" text-anchor="middle" font-weight="400">16</text>
+<text x="64.5" y="52.25" font-size="4.75" text-anchor="end" font-weight="400">6</text>
+<text x="140.5" y="52.25" font-size="4.75" text-anchor="start" font-weight="400">2</text>
+<text x="103" y="56.25" font-size="4.25" text-anchor="middle" font-weight="400">17</text>
+<text x="18.75" y="73.5" font-size="4.5" text-anchor="start" font-weight="700">Right audio</text>
+<text x="18.75" y="79.75" font-size="4.5" text-anchor="start" font-weight="400">i102</text>
+<text x="64.5" y="73.25" font-size="4.75" text-anchor="end" font-weight="400">1</text>
+<text x="140.5" y="73.25" font-size="4.75" text-anchor="start" font-weight="400">5</text>
+<text x="103" y="69.75" font-size="4.25" text-anchor="middle" font-weight="400">14</text>
+<text x="64.5" y="78.75" font-size="4.75" text-anchor="end" font-weight="400">5</text>
+<text x="140.5" y="78.75" font-size="4.75" text-anchor="start" font-weight="400">4</text>
+<text x="103" y="82.75" font-size="4.25" text-anchor="middle" font-weight="400">15</text>
+<text x="18.75" y="100" font-size="4.5" text-anchor="start" font-weight="700">Interrupt</text>
+<text x="18.75" y="106.25" font-size="4.5" text-anchor="start" font-weight="400">i103</text>
+<text x="64.5" y="99.75" font-size="4.75" text-anchor="end" font-weight="400">2</text>
+<text x="140.5" y="99.75" font-size="4.75" text-anchor="start" font-weight="400">15</text>
+<text x="103" y="96.25" font-size="4.25" text-anchor="middle" font-weight="400">35</text>
+<text x="64.5" y="105.25" font-size="4.75" text-anchor="end" font-weight="400">6</text>
+<text x="140.5" y="105.25" font-size="4.75" text-anchor="start" font-weight="400">14</text>
+<text x="103" y="109.25" font-size="4.25" text-anchor="middle" font-weight="400">34</text>
+<text x="18.75" y="126.5" font-size="4.5" text-anchor="start" font-weight="700">Local CAN</text>
+<text x="18.75" y="132.75" font-size="4.5" text-anchor="start" font-weight="400">i101</text>
+<text x="64.5" y="126.25" font-size="4.75" text-anchor="end" font-weight="400">14</text>
+<text x="140.5" y="126.25" font-size="4.75" text-anchor="start" font-weight="400">8</text>
+<text x="103" y="122.75" font-size="4.25" text-anchor="middle" font-weight="400">32</text>
+<text x="64.5" y="131.75" font-size="4.75" text-anchor="end" font-weight="400">15</text>
+<text x="140.5" y="131.75" font-size="4.75" text-anchor="start" font-weight="400">7</text>
+<text x="103" y="135.75" font-size="4.25" text-anchor="middle" font-weight="400">33</text>
+<text x="18.75" y="151.75" font-size="4.25" text-anchor="start" font-weight="700">Amp mute</text>
+<text x="65" y="151.75" font-size="4.25" text-anchor="end" font-weight="400">i101  13</text>
+<text x="103" y="148" font-size="4.25" text-anchor="middle" font-weight="400">19</text>
+<text x="140.5" y="151.75" font-size="4.75" text-anchor="start" font-weight="400">1</text>
+<text x="18.75" y="172" font-size="4.25" text-anchor="start" font-weight="700">Main shield</text>
+<text x="65" y="172" font-size="4.25" text-anchor="end" font-weight="400">i103  4</text>
+<text x="103" y="168.25" font-size="4.25" text-anchor="middle" font-weight="400">18</text>
+<text x="140.5" y="172" font-size="4.75" text-anchor="start" font-weight="400">6</text>
+<text x="18.75" y="192" font-size="4.25" text-anchor="start" font-weight="700">Int. shield</text>
+<text x="65" y="192" font-size="4.25" text-anchor="end" font-weight="400">i103  4</text>
+<text x="103" y="188.25" font-size="4.25" text-anchor="middle" font-weight="400">36</text>
+<text x="140.5" y="192" font-size="4.75" text-anchor="start" font-weight="400">18</text>
+<text x="226" y="41" font-size="3.75" text-anchor="start" font-weight="700">IN</text>
+<text x="264" y="41" font-size="3.75" text-anchor="end" font-weight="700">OUT</text>
+<text x="183" y="47" font-size="4.75" text-anchor="end" font-weight="400">13</text>
+<text x="183" y="52.75" font-size="4.75" text-anchor="end" font-weight="400">28</text>
+<text x="226.5" y="47" font-size="4.5" text-anchor="start" font-weight="400">9</text>
+<text x="226.5" y="52.5" font-size="4.5" text-anchor="start" font-weight="400">1</text>
+<text x="263.5" y="47" font-size="4.5" text-anchor="end" font-weight="400">10</text>
+<text x="263.5" y="52.5" font-size="4.5" text-anchor="end" font-weight="400">2</text>
+<text x="291.75" y="44" font-size="4" text-anchor="start" font-weight="400">+</text>
+<text x="291.75" y="55.5" font-size="4" text-anchor="start" font-weight="400">−</text>
+<text x="313" y="46" font-size="5" text-anchor="start" font-weight="700">LH dash corner</text>
+<text x="313" y="52.5" font-size="4.25" text-anchor="start" font-weight="400">i198   4 / 3   /   3.05–4.65 Ω</text>
+<text x="183" y="68" font-size="4.75" text-anchor="end" font-weight="400">9</text>
+<text x="183" y="73.75" font-size="4.75" text-anchor="end" font-weight="400">24</text>
+<text x="226.5" y="68" font-size="4.5" text-anchor="start" font-weight="400">11</text>
+<text x="226.5" y="73.5" font-size="4.5" text-anchor="start" font-weight="400">3</text>
+<text x="263.5" y="68" font-size="4.5" text-anchor="end" font-weight="400">12</text>
+<text x="263.5" y="73.5" font-size="4.5" text-anchor="end" font-weight="400">4</text>
+<text x="291.75" y="65" font-size="4" text-anchor="start" font-weight="400">+</text>
+<text x="291.75" y="76.5" font-size="4" text-anchor="start" font-weight="400">−</text>
+<text x="313" y="67" font-size="5" text-anchor="start" font-weight="700">RH dash corner</text>
+<text x="313" y="73.5" font-size="4.25" text-anchor="start" font-weight="400">i197   4 / 3   /   3.05–4.65 Ω</text>
+<text x="183" y="89" font-size="4.75" text-anchor="end" font-weight="400">10</text>
+<text x="183" y="94.75" font-size="4.75" text-anchor="end" font-weight="400">25</text>
+<text x="291.75" y="86" font-size="4" text-anchor="start" font-weight="400">+</text>
+<text x="291.75" y="97.5" font-size="4" text-anchor="start" font-weight="400">−</text>
+<text x="313" y="88" font-size="5" text-anchor="start" font-weight="700">Dash center</text>
+<text x="313" y="94.5" font-size="4.25" text-anchor="start" font-weight="400">i196   2 / 1   /   6.16–9.24 Ω</text>
+<text x="183" y="110" font-size="4.75" text-anchor="end" font-weight="400">11</text>
+<text x="183" y="115.75" font-size="4.75" text-anchor="end" font-weight="400">26</text>
+<text x="291.75" y="107" font-size="4" text-anchor="start" font-weight="400">+</text>
+<text x="291.75" y="118.5" font-size="4" text-anchor="start" font-weight="400">−</text>
+<text x="313" y="109" font-size="5" text-anchor="start" font-weight="700">LH front door</text>
+<text x="313" y="115.5" font-size="4.25" text-anchor="start" font-weight="400">Df58   1 / 2   /   4.0–6.0 Ω</text>
+<text x="183" y="131" font-size="4.75" text-anchor="end" font-weight="400">12</text>
+<text x="183" y="136.75" font-size="4.75" text-anchor="end" font-weight="400">27</text>
+<text x="291.75" y="128" font-size="4" text-anchor="start" font-weight="400">+</text>
+<text x="291.75" y="139.5" font-size="4" text-anchor="start" font-weight="400">−</text>
+<text x="313" y="130" font-size="5" text-anchor="start" font-weight="700">RH front door</text>
+<text x="313" y="136.5" font-size="4.25" text-anchor="start" font-weight="400">Df57   1 / 2   /   4.0–6.0 Ω</text>
+<text x="183" y="152" font-size="4.75" text-anchor="end" font-weight="400">14</text>
+<text x="183" y="157.75" font-size="4.75" text-anchor="end" font-weight="400">29</text>
+<text x="291.75" y="149" font-size="4" text-anchor="start" font-weight="400">+</text>
+<text x="291.75" y="160.5" font-size="4" text-anchor="start" font-weight="400">−</text>
+<text x="313" y="151" font-size="5" text-anchor="start" font-weight="700">LH rear door</text>
+<text x="313" y="157.5" font-size="4.25" text-anchor="start" font-weight="400">Dr46   1 / 2   /   2.6–4.4 Ω</text>
+<text x="183" y="173" font-size="4.75" text-anchor="end" font-weight="400">15</text>
+<text x="183" y="178.75" font-size="4.75" text-anchor="end" font-weight="400">30</text>
+<text x="291.75" y="170" font-size="4" text-anchor="start" font-weight="400">+</text>
+<text x="291.75" y="181.5" font-size="4" text-anchor="start" font-weight="400">−</text>
+<text x="313" y="172" font-size="5" text-anchor="start" font-weight="700">RH rear door</text>
+<text x="313" y="178.5" font-size="4.25" text-anchor="start" font-weight="400">Dr45   1 / 2   /   2.6–4.4 Ω</text>
+<text x="183" y="194" font-size="4.75" text-anchor="end" font-weight="400">8</text>
+<text x="183" y="199.75" font-size="4.75" text-anchor="end" font-weight="400">23</text>
+<text x="291.75" y="191" font-size="4" text-anchor="start" font-weight="400">+</text>
+<text x="291.75" y="202.5" font-size="4" text-anchor="start" font-weight="400">−</text>
+<text x="313" y="193" font-size="5" text-anchor="start" font-weight="700">LH cargo woofer</text>
+<text x="313" y="199.5" font-size="4.25" text-anchor="start" font-weight="400">L135   1 / 2   /   2.75–4.75 Ω</text>
+<text x="15" y="224.25" font-size="4.75" text-anchor="start" font-weight="700">DCM MUTE</text>
+<text x="54" y="224.25" font-size="4.75" text-anchor="start" font-weight="400">i105   19</text>
+<text x="140.25" y="224.25" font-size="4.75" text-anchor="start" font-weight="400">i101   38</text>
+<text x="196.25" y="224.25" font-size="4.5" text-anchor="start" font-weight="400">Separate cockpit mute circuit. Resistance ranges apply at each speaker.</text>
+</g></svg>

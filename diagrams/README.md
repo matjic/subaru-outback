@@ -4,28 +4,30 @@
 
 These schematics show electrical relationships and functional groups. Line lengths and component positions are schematic. Use the linked tables to check equipment options and terminal designations.
 
+## Drawing register
+
+[Bookmarked print set (PDF)](outback-drawings.pdf) · [CAD layers and plotting](../cad/drawings/README.md)
+
+| Sheet | Drawing | Editable source | Primary reference |
+|---|---|---|---|
+| E-01 | [Network topology](network-topology.svg) | [DXF](../cad/drawings/network-topology.dxf) | [Gateway and network terminals](../hardware/networks.md) |
+| E-02 | [EyeSight interfaces](eyesight-interfaces.svg) | [DXF](../cad/drawings/eyesight-interfaces.dxf) | [Rf21 and switch levels](../hardware/camera.md) |
+| E-03 | [Power distribution](power.svg) | [DXF](../cad/drawings/power.dxf) | [Fuses and grounds](../hardware/power.md) |
+| A-01 | [Factory audio](factory-audio.svg) | [DXF](../cad/drawings/factory-audio.dxf) | [Signal pairs and terminals](../hardware/audio.md) |
+| A-02 | [Replacement amplifier](amplifier-replacement.svg) | [DXF](../cad/drawings/amplifier-replacement.dxf) | [Example channel allocation](../hardware/audio-integration.md) |
+| A-03 | [Speaker locations](speaker-placement.svg) | [DXF](../cad/drawings/speaker-placement.dxf) | [Speaker specifications](../hardware/audio.md#mechanical-and-acoustic-reference) |
+| A-04 | [R81 terminal schedule](r81.svg) | [DXF](../cad/drawings/r81.dxf) | [Output polarity](../hardware/audio.md#amplifier-outputs) |
+| A-05 | [R82 terminal schedule](r82.svg) | [DXF](../cad/drawings/r82.dxf) | [Inputs and control](../hardware/audio.md#cockpit-to-amplifier) |
+| C-01 | [Cruise transitions](cruise.svg) | [DXF](../cad/drawings/cruise.dxf) | [Observed state combinations](../can/cruise-states.md) |
+| OB-AUD-01 | [Amplifier envelope](../cad/audison-af-m8-14-bit-envelope.svg) | [FreeCAD](../cad/audison-af-m8-14-bit-envelope.FCStd) | [STEP and clearance limits](../cad/README.md) |
+| CAN | [Payload maps by network and ID](bits/README.md) | [DXF directory](../cad/drawings/bits/) | [Bit numbering and scaling](../can/README.md) |
+
 ## Audio
 
-[Factory audio paths](factory-audio.svg) · [Speaker positions](speaker-placement.svg) · [Replacement amplifier](amplifier-replacement.svg) · [Clearance model](../cad/README.md)
-
 [![Factory audio signal paths including the telematics module](factory-audio.svg)](factory-audio.svg)
-
-| Terminal map | Companion table |
-|---|---|
-| [R81 supply and speaker circuits](r81.svg) | [Output polarity and end connectors](../hardware/audio.md#amplifier-outputs) |
-| [R82 signal and control circuits](r82.svg) | [Cockpit connections](../hardware/audio.md#cockpit-to-amplifier) |
-| [Adapter and DSP routing](amplifier-replacement.svg) | [Harness revisions and speaker tags](../hardware/audio-integration.md#harness-tag-cross-reference) |
 
 R81 and R82 show logical pin order. Verify the keyed face before locating a physical cavity. The [speaker map](speaker-placement.svg) identifies the left and right sides from the perspective of someone facing forward.
 
 ## Networks and controls
 
 [![Selected network connections and gateway terminals](network-topology.svg)](network-topology.svg)
-
-| Diagram | Companion table |
-|---|---|
-| [Network topology](network-topology.svg) | [CAN pairs and module terminals](../hardware/networks.md) |
-| [EyeSight interfaces](eyesight-interfaces.svg) | [Camera and switch terminals](../hardware/camera.md) |
-| [CAN bit layouts](bits/README.md) | [Decoded fields](../data/signals.csv) |
-| [Cruise transitions](cruise.svg) | [Main, target memory and hold](../can/cruise-states.md) |
-| [Accessory and audio power](power.svg) | [Fuses, converters and grounds](../hardware/power.md) |

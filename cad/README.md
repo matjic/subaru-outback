@@ -1,6 +1,14 @@
+[Drawing register](../diagrams/README.md) · [Editable electrical and CAN drawings](drawings/README.md)
+
 # Amplifier clearance model
 
 [Audison AF M8.14 bit envelope (STEP)](audison-af-m8-14-bit-envelope.step) represents the amplifier as a single rectangular solid for an initial space check under the front passenger seat. The [manufacturer dimensions](https://audison.com/product/af-m8-14-bit/) define the overall size. No Outback seat position or mounting orientation is assumed.
+
+[Editable FreeCAD model](audison-af-m8-14-bit-envelope.FCStd) · [Dimensioned A4 drawing](audison-af-m8-14-bit-envelope.svg)
+
+![Third-angle projections and isometric view of the Audison housing](audison-af-m8-14-bit-envelope.svg)
+
+The FreeCAD document contains one parametric box. Its Length, Width and Height properties follow the X, Y and Z axes. The STEP solid uses the same origin. The SVG uses visible edges from build123d projections of that solid. The orthographic views use 1:2 scale on A4 and the isometric inset uses 1:3. Use the labeled dimensions regardless of print scaling. Editing the FreeCAD model leaves the exported files unchanged.
 
 | Model axis | Extent, mm | Reference |
 |---|---:|---|

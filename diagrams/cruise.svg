@@ -1,79 +1,151 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1010" width="1400" height="1010" role="img" aria-labelledby="title desc">
-<title id="title">Adaptive cruise engagement and target memory</title>
-<desc id="desc">U.S. 2022 Subaru Outback. Observed transitions from Main off to inactive with no target and back. The latter state can advance to engaged. Engagement can alternate with an inactive retained target, which clears on return to Main off. Cruise hold, switch input and dashboard presentation are independent reports.</desc>
-<defs>
-<style>
-text {font-family:Arial,Helvetica,sans-serif;fill:#142e45}
-.kicker {font-size:16px;font-weight:bold;letter-spacing:2px;fill:#086d70}
-.title {font-size:40px;font-weight:bold}
-.copy {font-size:21px;fill:#385268}
-.name {font-size:29px;font-weight:bold}
-.value {font-size:21px;font-family:'Courier New',monospace;font-weight:bold}
-.label {font-size:20px;font-weight:bold;fill:#0a706e}
-.return {fill:#495f76}
-.out {stroke:#0a7876;stroke-width:3.5;fill:none}
-.in {stroke:#536d83;stroke-width:3.5;fill:none}
-.ref {font-size:19px;font-weight:bold;fill:#95e6da}
-.note {font-size:19px;fill:white}
-</style>
-</defs>
-<rect width="1400" height="1010" fill="#f6f9fc"/>
-<path fill="#0a7876" d="M0 0H1400V9H0Z"/>
-<text x="64" y="60" class="kicker">SUBARU OUTBACK   /   U.S. 2022   /   EYESIGHT</text>
-<text x="1336" y="60" text-anchor="end" class="kicker">POWER UNIT 1   /   0x241</text>
-<text x="64" y="120" class="title">Adaptive cruise engagement and target memory</text>
-<text x="64" y="162" class="copy">Read Main at bit 54, engagement at bit 55 and the target in mph from the low nibble of B6 followed by B7.</text>
-<g fill="#fff" stroke="#bbcdda" stroke-width="2">
-<rect x="64" y="209" width="485" height="165" rx="16"/>
-<rect x="851" y="209" width="485" height="165" rx="16"/>
-<rect x="64" y="558" width="485" height="165" rx="16"/>
-<rect x="851" y="558" width="485" height="165" rx="16" fill="#def4ef" stroke="#0a7876"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 275" width="400mm" height="275mm" role="img"><title>Cruise engagement and target memory</title>
+<rect width="400" height="275" fill="white"/>
+<g transform="translate(0,275)"><g transform="scale(1,-1)" stroke-linecap="round">
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.18" id="RULE">
+      <line x1="54.5" y1="269.0" x2="54.5" y2="266.0" />
+      <line x1="103.0" y1="269.0" x2="103.0" y2="266.0" />
+      <line x1="151.5" y1="269.0" x2="151.5" y2="266.0" />
+      <line x1="200.0" y1="269.0" x2="200.0" y2="266.0" />
+      <line x1="248.5" y1="269.0" x2="248.5" y2="266.0" />
+      <line x1="297.0" y1="269.0" x2="297.0" y2="266.0" />
+      <line x1="345.5" y1="269.0" x2="345.5" y2="266.0" />
+      <line x1="6.0" y1="216.5" x2="9.0" y2="216.5" />
+      <line x1="6.0" y1="164.0" x2="9.0" y2="164.0" />
+      <line x1="6.0" y1="111.5" x2="9.0" y2="111.5" />
+      <line x1="6.0" y1="59.0" x2="9.0" y2="59.0" />
+      <line x1="204.5" y1="26.25" x2="394.0" y2="26.25" />
+      <line x1="204.5" y1="14.75" x2="394.0" y2="14.75" />
+      <line x1="74.25" y1="95.75" x2="74.25" y2="44.5" />
+      <line x1="132.25" y1="95.75" x2="132.25" y2="44.5" />
+      <line x1="16.25" y1="75.25" x2="383.75" y2="75.25" />
+      <line x1="16.25" y1="65.0" x2="383.75" y2="65.0" />
+      <line x1="16.25" y1="54.75" x2="383.75" y2="54.75" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.5" id="FRAME">
+      <line x1="6.0" y1="269.0" x2="394.0" y2="269.0" />
+      <line x1="394.0" y1="269.0" x2="394.0" y2="6.0" />
+      <line x1="394.0" y1="6.0" x2="6.0" y2="6.0" />
+      <line x1="6.0" y1="6.0" x2="6.0" y2="269.0" />
+      <line x1="6.0" y1="36.25" x2="394.0" y2="36.25" />
+      <line x1="204.5" y1="36.25" x2="204.5" y2="6.0" />
+      <line x1="339.5" y1="36.25" x2="339.5" y2="6.0" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.5" id="SYMBOL">
+      <line x1="23.75" y1="238.75" x2="141.25" y2="238.75" />
+      <line x1="141.25" y1="238.75" x2="141.25" y2="202.5" />
+      <line x1="141.25" y1="202.5" x2="23.75" y2="202.5" />
+      <line x1="23.75" y1="202.5" x2="23.75" y2="238.75" />
+      <line x1="258.75" y1="238.75" x2="376.25" y2="238.75" />
+      <line x1="376.25" y1="238.75" x2="376.25" y2="202.5" />
+      <line x1="376.25" y1="202.5" x2="258.75" y2="202.5" />
+      <line x1="258.75" y1="202.5" x2="258.75" y2="238.75" />
+      <line x1="258.75" y1="153.75" x2="376.25" y2="153.75" />
+      <line x1="376.25" y1="153.75" x2="376.25" y2="117.5" />
+      <line x1="376.25" y1="117.5" x2="258.75" y2="117.5" />
+      <line x1="258.75" y1="117.5" x2="258.75" y2="153.75" />
+      <line x1="23.75" y1="153.75" x2="141.25" y2="153.75" />
+      <line x1="141.25" y1="153.75" x2="141.25" y2="117.5" />
+      <line x1="141.25" y1="117.5" x2="23.75" y2="117.5" />
+      <line x1="23.75" y1="117.5" x2="23.75" y2="153.75" />
+      <line x1="16.25" y1="95.75" x2="383.75" y2="95.75" />
+      <line x1="383.75" y1="95.75" x2="383.75" y2="44.5" />
+      <line x1="383.75" y1="44.5" x2="16.25" y2="44.5" />
+      <line x1="16.25" y1="44.5" x2="16.25" y2="95.75" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.35" id="WIRE">
+      <line x1="23.75" y1="226.75" x2="141.25" y2="226.75" />
+      <line x1="41.75" y1="238.75" x2="41.75" y2="226.75" />
+      <line x1="258.75" y1="226.75" x2="376.25" y2="226.75" />
+      <line x1="276.75" y1="238.75" x2="276.75" y2="226.75" />
+      <line x1="258.75" y1="141.75" x2="376.25" y2="141.75" />
+      <line x1="276.75" y1="153.75" x2="276.75" y2="141.75" />
+      <line x1="23.75" y1="141.75" x2="141.25" y2="141.75" />
+      <line x1="41.75" y1="153.75" x2="41.75" y2="141.75" />
+      <line x1="141.25" y1="228.75" x2="258.75" y2="228.75" />
+      <line x1="258.75" y1="228.75" x2="255.2675" y2="227.359" />
+      <line x1="258.75" y1="228.75" x2="255.2675" y2="230.141" />
+      <line x1="258.75" y1="211.0" x2="141.25" y2="211.0" />
+      <line x1="141.25" y1="211.0" x2="144.7325" y2="212.391" />
+      <line x1="141.25" y1="211.0" x2="144.7325" y2="209.609" />
+      <line x1="82.5" y1="153.75" x2="82.5" y2="202.5" />
+      <line x1="82.5" y1="202.5" x2="83.891" y2="199.0175" />
+      <line x1="82.5" y1="202.5" x2="81.109" y2="199.0175" />
+      <line x1="317.5" y1="202.5" x2="317.5" y2="153.75" />
+      <line x1="317.5" y1="153.75" x2="316.109" y2="157.2325" />
+      <line x1="317.5" y1="153.75" x2="318.891" y2="157.2325" />
+      <line x1="141.25" y1="143.75" x2="258.75" y2="143.75" />
+      <line x1="258.75" y1="143.75" x2="255.2675" y2="142.359" />
+      <line x1="258.75" y1="143.75" x2="255.2675" y2="145.141" />
+      <line x1="258.75" y1="126.0" x2="141.25" y2="126.0" />
+      <line x1="141.25" y1="126.0" x2="144.7325" y2="127.391" />
+      <line x1="141.25" y1="126.0" x2="144.7325" y2="124.609" />
+      <line x1="16.25" y1="85.5" x2="383.75" y2="85.5" />
+    </g>
+  </g>
 </g>
-<text x="92" y="257" class="name">Main off</text>
-<text x="92" y="301" class="value">Main 0   Engaged 0   Target 0</text>
-<text x="92" y="343" class="copy">No stored target appears in this report.</text>
-<text x="879" y="257" class="name">Inactive · no target</text>
-<text x="879" y="301" class="value">Main 1   Engaged 0   Target 0</text>
-<text x="879" y="343" class="copy">Readiness to engage remains unknown.</text>
-<text x="92" y="606" class="name">Inactive · target retained</text>
-<text x="92" y="650" class="value">Main 1   Engaged 0   Target &gt; 0</text>
-<text x="92" y="692" class="copy">A stored speed alone cannot confirm resume.</text>
-<text x="879" y="606" class="name">Engaged</text>
-<text x="879" y="650" class="value">Main 1   Engaged 1   Target &gt; 0</text>
-<text x="879" y="692" class="copy">Check hold and vehicle motion separately.</text>
-<path class="out" d="M550 268H829 M1093 375V537 M550 617H829"/>
-<path fill="#0a7876" d="M830 259L848 268L830 277Z M1084 537L1093 555L1102 537Z M830 608L848 617L830 626Z"/>
-<path class="in" d="M850 316H571 M306 557V395 M850 665H571"/>
-<path fill="#536d83" d="M570 307L552 316L570 325Z M297 395L306 377L315 395Z M570 656L552 665L570 674Z"/>
-<g text-anchor="middle">
-<text x="700" y="251" class="label">Main turns on</text>
-<text x="700" y="349" class="label return">Main turns off</text>
-<text x="700" y="600" class="label">Cruise re-engages</text>
-<text x="700" y="698" class="label return">Cruise disengages</text>
-<text x="700" y="448" class="kicker">OBSERVED TRANSITIONS</text>
-<text x="700" y="482" class="copy">Successive valid reports</text>
-</g>
-<text x="326" y="456" class="label return">Main turns off</text>
-<text x="326" y="486" class="copy">Target clears</text>
-<text x="1114" y="456" class="label">Cruise engages</text>
-<text x="1114" y="486" class="copy">Target appears</text>
-<text x="64" y="777" class="copy">Keep other combinations unresolved. A state change alone cannot identify the switch or controller that caused it.</text>
-<rect x="0" y="817" width="1400" height="193" fill="#142e45"/>
-<path d="M382 850V976M710 850V976M1030 850V976" stroke="#4c687c"/>
-<text x="64" y="867" class="ref">PU1 0x240 · State</text>
-<text x="64" y="904" class="note">Check bits 40 and 41 against</text>
-<text x="64" y="931" class="note">Main and engagement. Flag</text>
-<text x="64" y="958" class="note">conflicting reports.</text>
-<text x="412" y="867" class="ref">PU1 0x146 · Switches</text>
-<text x="412" y="904" class="note">Main, SET and RES report</text>
-<text x="412" y="931" class="note">momentary levels. A press</text>
-<text x="412" y="958" class="note">can leave the state unchanged.</text>
-<text x="740" y="867" class="ref">PU1 0x222 · Cruise hold</text>
-<text x="740" y="904" class="note">Check bit 31 for hold. Verify</text>
-<text x="740" y="931" class="note">motion independently using</text>
-<text x="740" y="958" class="note">0x13A wheel speeds.</text>
-<text x="1060" y="867" class="ref">AS 0x321 · Display</text>
-<text x="1060" y="904" class="note">The active display can</text>
-<text x="1060" y="931" class="note">clear while engagement</text>
-<text x="1060" y="958" class="note">remains set on PU1.</text>
-</svg>
+<g id="ANNOTATION" font-family="Arial,Helvetica,sans-serif" fill="#161e22">
+<text x="30.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">1</text>
+<text x="78.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">2</text>
+<text x="127.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">3</text>
+<text x="175.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">4</text>
+<text x="224.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">5</text>
+<text x="272.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">6</text>
+<text x="321.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">7</text>
+<text x="369.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">8</text>
+<text x="3" y="33.75" font-size="3.5" text-anchor="middle" font-weight="400">A</text>
+<text x="3" y="86.25" font-size="3.5" text-anchor="middle" font-weight="400">B</text>
+<text x="3" y="138.75" font-size="3.5" text-anchor="middle" font-weight="400">C</text>
+<text x="3" y="191.25" font-size="3.5" text-anchor="middle" font-weight="400">D</text>
+<text x="3" y="243.75" font-size="3.5" text-anchor="middle" font-weight="400">E</text>
+<text x="209" y="245.5" font-size="4.25" text-anchor="start" font-weight="700">2022 SUBARU OUTBACK   /   U.S. LIMITED   /   2.5 L CVT</text>
+<text x="209" y="256.5" font-size="5.5" text-anchor="start" font-weight="700">Cruise engagement and target memory</text>
+<text x="209" y="266.25" font-size="4.25" text-anchor="start" font-weight="400">PU1    /    0x241    /    can/cruise-states.md</text>
+<text x="366.75" y="245.5" font-size="4" text-anchor="middle" font-weight="400">DRAWING</text>
+<text x="366.75" y="256.5" font-size="5.75" text-anchor="middle" font-weight="700">C-01</text>
+<text x="366.75" y="266.25" font-size="4" text-anchor="middle" font-weight="400">NTS     /     1 OF 1</text>
+<text x="12" y="246.25" font-size="4.25" text-anchor="start" font-weight="400">1.  Edges represent successive valid reports. A transition does not identify its cause.</text>
+<text x="12" y="254.75" font-size="4.25" text-anchor="start" font-weight="400">2.  Other field combinations remain unresolved. Mark stale state separately.</text>
+<text x="12" y="263.25" font-size="4.25" text-anchor="start" font-weight="400">3.  A retained speed does not establish that resume is available.</text>
+<text x="16.25" y="20.5" font-size="5.25" text-anchor="start" font-weight="700">ADAPTIVE CRUISE    /    OBSERVED TRANSITIONS</text>
+<text x="382.5" y="20.5" font-size="4.5" text-anchor="end" font-weight="400">M = MAIN  [54]       E = ENGAGED  [55]       T = TARGET  [51…48, 63…56]   mph</text>
+<text x="32.75" y="44.25" font-size="5.5" text-anchor="middle" font-weight="700">S0</text>
+<text x="46.25" y="44.25" font-size="5.5" text-anchor="start" font-weight="700">MAIN OFF</text>
+<text x="82.5" y="57.75" font-size="5.5" text-anchor="middle" font-weight="400">M = 0      E = 0      T = 0</text>
+<text x="82.5" y="66.75" font-size="4.75" text-anchor="middle" font-weight="400">No target reported</text>
+<text x="267.75" y="44.25" font-size="5.5" text-anchor="middle" font-weight="700">S1</text>
+<text x="281.25" y="44.25" font-size="5.5" text-anchor="start" font-weight="700">INACTIVE</text>
+<text x="317.5" y="57.75" font-size="5.5" text-anchor="middle" font-weight="400">M = 1      E = 0      T = 0</text>
+<text x="317.5" y="66.75" font-size="4.75" text-anchor="middle" font-weight="400">No target reported</text>
+<text x="267.75" y="129.25" font-size="5.5" text-anchor="middle" font-weight="700">S2</text>
+<text x="281.25" y="129.25" font-size="5.5" text-anchor="start" font-weight="700">ENGAGED</text>
+<text x="317.5" y="142.75" font-size="5.5" text-anchor="middle" font-weight="400">M = 1      E = 1      T &gt; 0</text>
+<text x="317.5" y="151.75" font-size="4.75" text-anchor="middle" font-weight="400">Check hold and motion separately</text>
+<text x="32.75" y="129.25" font-size="5.5" text-anchor="middle" font-weight="700">S3</text>
+<text x="46.25" y="129.25" font-size="5.5" text-anchor="start" font-weight="700">INACTIVE</text>
+<text x="82.5" y="142.75" font-size="5.5" text-anchor="middle" font-weight="400">M = 1      E = 0      T &gt; 0</text>
+<text x="82.5" y="151.75" font-size="4.75" text-anchor="middle" font-weight="400">Target retained</text>
+<text x="200" y="42.25" font-size="5" text-anchor="middle" font-weight="400">Main on</text>
+<text x="200" y="60" font-size="5" text-anchor="middle" font-weight="400">Main off</text>
+<text x="90" y="95" font-size="5" text-anchor="start" font-weight="400">Main off</text>
+<text x="90" y="102.5" font-size="4.5" text-anchor="start" font-weight="400">Target clears</text>
+<text x="309.5" y="95" font-size="5" text-anchor="end" font-weight="400">Engagement</text>
+<text x="309.5" y="102.5" font-size="4.5" text-anchor="end" font-weight="400">Target appears</text>
+<text x="200" y="127.25" font-size="5" text-anchor="middle" font-weight="400">Re-engagement</text>
+<text x="200" y="145" font-size="5" text-anchor="middle" font-weight="400">Disengagement</text>
+<text x="16.25" y="173.25" font-size="5.25" text-anchor="start" font-weight="700">CROSS-CHECKS    /    INDEPENDENT REPORTS</text>
+<text x="19.25" y="185.942" font-size="4.75" text-anchor="start" font-weight="700">REPORT</text>
+<text x="77.25" y="185.942" font-size="4.75" text-anchor="start" font-weight="700">BITS</text>
+<text x="135.25" y="185.942" font-size="4.75" text-anchor="start" font-weight="700">RECEIVER INTERPRETATION</text>
+<text x="19.25" y="196.192" font-size="4.75" text-anchor="start" font-weight="400">PU1   0x240</text>
+<text x="77.25" y="196.192" font-size="4.75" text-anchor="start" font-weight="400">40, 41</text>
+<text x="135.25" y="196.192" font-size="4.75" text-anchor="start" font-weight="400">Compare Main and engagement with 0x241. Preserve disagreement until fresh reports agree.</text>
+<text x="19.25" y="206.442" font-size="4.75" text-anchor="start" font-weight="400">PU1   0x146</text>
+<text x="77.25" y="206.442" font-size="4.75" text-anchor="start" font-weight="400">42, 43, 44</text>
+<text x="135.25" y="206.442" font-size="4.75" text-anchor="start" font-weight="400">Main, SET and RES are momentary levels. A press can leave the state unchanged.</text>
+<text x="19.25" y="216.692" font-size="4.75" text-anchor="start" font-weight="400">PU1   0x222</text>
+<text x="77.25" y="216.692" font-size="4.75" text-anchor="start" font-weight="400">31</text>
+<text x="135.25" y="216.692" font-size="4.75" text-anchor="start" font-weight="400">Cruise hold. Check the individual wheel speeds on PU1 0x13A separately.</text>
+<text x="19.25" y="226.942" font-size="4.75" text-anchor="start" font-weight="400">AS   0x321</text>
+<text x="77.25" y="226.942" font-size="4.75" text-anchor="start" font-weight="400">36</text>
+<text x="135.25" y="226.942" font-size="4.75" text-anchor="start" font-weight="400">Active display can clear while the powertrain still reports engagement.</text>
+</g></svg>

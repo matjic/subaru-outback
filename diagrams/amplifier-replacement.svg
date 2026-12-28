@@ -1,141 +1,172 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="940" viewBox="0 0 1360 940" role="img" aria-labelledby="title desc"><title id="title">Amplifier replacement</title><desc id="desc">Example signal routing for the Maestro AR and Audison AF M8.14 bit. Match the tagged pairs by their destination and equivalent factory cavities.</desc>
-<rect x="0" y="0" width="1360" height="940" fill="#FFFFFF" stroke="none" stroke-width="1" rx="0"/>
-<rect x="0" y="0" width="1360" height="122" fill="#112F43" stroke="none" stroke-width="1" rx="0"/>
-<rect x="0" y="0" width="10" height="122" fill="#53CEC0" stroke="none" stroke-width="1" rx="0"/>
-<text x="42" y="38" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A7DDDA" text-anchor="start">2022 OUTBACK LIMITED     /     U.S.     /     HARMAN KARDON + TELEMATICS</text>
-<text x="40" y="91" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" text-anchor="start">Amplifier replacement</text>
-<text x="1318" y="89" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="end">AUDIO    /    INTEGRATION</text>
-<rect x="0" y="877" width="1360" height="63" fill="#EDF3F7" stroke="none" stroke-width="1" rx="0"/>
-<text x="40" y="915" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">Example allocation only. Confirm compatible loads, filters, tuning and DCM operation before relying on the installation.</text>
-<text x="40" y="165" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">ORIGINAL INTERFACE</text>
-<text x="453" y="165" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">REPLACEMENT INTERFACES</text>
-<text x="1022" y="165" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">PROCESSOR + AMPLIFIER</text>
-<rect x="40" y="187" width="308" height="205" fill="#EDF3F7" stroke="none" stroke-width="1" rx="8"/>
-<text x="60" y="224" font-family="Arial, Helvetica, sans-serif" font-size="24" font-weight="700" fill="#112F43" text-anchor="start">CP1 HIGH</text>
-<text x="60" y="255" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">Factory head unit retained</text>
-<text x="60" y="311" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#112F43" text-anchor="start">HRN-AR-TO2</text>
-<text x="60" y="339" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">At amplifier harness</text>
-<text x="60" y="366" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">Check revision 1.10 or 1.20</text>
-<path d="M348 233 H446" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M450 233 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="452" y="187" width="372" height="92" fill="#E6F5F2" stroke="none" stroke-width="1" rx="8"/>
-<text x="473" y="227" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006E70" text-anchor="start">ADS-HRN-AUD4</text>
-<text x="473" y="256" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">Program and interrupt audio</text>
-<path d="M824 233 H1006" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1010 233 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="917" y="220" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#006E70" text-anchor="middle">Audio</text>
-<path d="M348 344 H446" fill="none" stroke="#285B92" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M450 344 l-10 -5 v10 z" fill="#285B92" stroke="none" stroke-width="1"/>
-<rect x="452" y="298" width="372" height="92" fill="#EDF3F7" stroke="none" stroke-width="1" rx="8"/>
-<text x="473" y="338" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#285B92" text-anchor="start">Maestro AR   ·   SU3-AR</text>
-<text x="473" y="367" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">Control data and wake</text>
-<path d="M824 344 H1006" fill="none" stroke="#285B92" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1010 344 l-10 -5 v10 z" fill="#285B92" stroke="none" stroke-width="1"/>
-<text x="917" y="331" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#285B92" text-anchor="middle">Maestro data</text>
-<rect x="1012" y="187" width="307" height="205" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
-<text x="1033" y="226" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700" fill="#ACDCD9" text-anchor="start">Audison</text>
-<text x="1033" y="259" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="700" fill="#FFFFFF" text-anchor="start">AF M8.14 bit</text>
-<text x="1033" y="309" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF" text-anchor="start">Maestro mode</text>
-<text x="1033" y="337" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="start">Dedicated fused supply</text>
-<text x="1033" y="365" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#FFFFFF" text-anchor="start">REM IN disconnected</text>
-<text x="40" y="443" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">EXAMPLE POWERED OUTPUTS</text>
-<text x="1318" y="443" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#4A6576" text-anchor="end">The harness INPUT tags identify speaker leads fed by amplifier outputs.</text>
-<rect x="40" y="464" width="1278" height="44" fill="#112F43" stroke="none" stroke-width="1" rx="5"/>
-<text x="66" y="492" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">DSP OUT</text>
-<text x="244" y="492" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">aTO2 TAG</text>
-<text x="410" y="492" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">ADAPTER PAIR   + / −</text>
-<text x="820" y="492" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">R81   + / −</text>
-<text x="1030" y="492" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="start">VEHICLE BRANCH</text>
-<rect x="40" y="511" width="1278" height="41" fill="#EDF3F7" stroke="none" stroke-width="1" rx="0"/>
-<circle cx="102" cy="531" r="15" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="102" y="537" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
-<path d="M128 531 H246" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M250 531 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="257" y="516" width="58" height="30" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
-<text x="286" y="537" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">10</text>
-<text x="410" y="537" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#112F43" text-anchor="start">Purple / purple-red</text>
-<text x="860" y="537" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#112F43" text-anchor="middle">13 / 28</text>
-<path d="M920 531 H1000" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1004 531 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="1030" y="537" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#974500" text-anchor="start">LH corner via DCM</text>
-<circle cx="102" cy="573" r="15" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="102" y="579" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
-<path d="M128 573 H246" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M250 573 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="257" y="558" width="58" height="30" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
-<text x="286" y="579" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
-<text x="410" y="579" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#112F43" text-anchor="start">Orange / orange-black</text>
-<text x="860" y="579" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#112F43" text-anchor="middle">9 / 24</text>
-<path d="M920 573 H1000" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1004 573 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="1030" y="579" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#974500" text-anchor="start">RH corner via DCM</text>
-<rect x="40" y="595" width="1278" height="41" fill="#EDF3F7" stroke="none" stroke-width="1" rx="0"/>
-<circle cx="102" cy="615" r="15" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="102" y="621" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
-<path d="M128 615 H246" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M250 615 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="257" y="600" width="58" height="30" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
-<text x="286" y="621" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
-<text x="410" y="621" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#112F43" text-anchor="start">Gray / gray-red</text>
-<text x="860" y="621" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#112F43" text-anchor="middle">11 / 26</text>
-<path d="M920 615 H1000" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1004 615 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="1030" y="621" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">LH front door</text>
-<circle cx="102" cy="657" r="15" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="102" y="663" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
-<path d="M128 657 H246" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M250 657 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="257" y="642" width="58" height="30" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
-<text x="286" y="663" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">9</text>
-<text x="410" y="663" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#112F43" text-anchor="start">Green / green-red</text>
-<text x="860" y="663" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#112F43" text-anchor="middle">12 / 27</text>
-<path d="M920 657 H1000" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1004 657 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="1030" y="663" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">RH front door</text>
-<rect x="40" y="679" width="1278" height="41" fill="#EDF3F7" stroke="none" stroke-width="1" rx="0"/>
-<circle cx="102" cy="699" r="15" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="102" y="705" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
-<path d="M128 699 H246" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M250 699 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="257" y="684" width="58" height="30" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
-<text x="286" y="705" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">11</text>
-<text x="410" y="705" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#112F43" text-anchor="start">Blue / blue-red</text>
-<text x="860" y="705" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#112F43" text-anchor="middle">14 / 29</text>
-<path d="M920 699 H1000" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1004 699 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="1030" y="705" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">LH rear door</text>
-<circle cx="102" cy="741" r="15" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="102" y="747" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
-<path d="M128 741 H246" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M250 741 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="257" y="726" width="58" height="30" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
-<text x="286" y="747" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">12</text>
-<text x="410" y="747" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#112F43" text-anchor="start">Orange / orange-red</text>
-<text x="860" y="747" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#112F43" text-anchor="middle">15 / 30</text>
-<path d="M920 741 H1000" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1004 741 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="1030" y="747" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">RH rear door</text>
-<rect x="40" y="763" width="1278" height="41" fill="#EDF3F7" stroke="none" stroke-width="1" rx="0"/>
-<circle cx="102" cy="783" r="15" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="102" y="789" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
-<path d="M128 783 H246" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M250 783 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="257" y="768" width="58" height="30" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
-<text x="286" y="789" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">7</text>
-<text x="410" y="789" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#112F43" text-anchor="start">White / white-red</text>
-<text x="860" y="789" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#112F43" text-anchor="middle">10 / 25</text>
-<path d="M920 783 H1000" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1004 783 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="1030" y="789" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">Dash center</text>
-<circle cx="102" cy="825" r="15" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="102" y="831" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">8</text>
-<path d="M128 825 H246" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M250 825 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<rect x="257" y="810" width="58" height="30" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
-<text x="286" y="831" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
-<text x="410" y="831" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#112F43" text-anchor="start">Blue / blue-black</text>
-<text x="860" y="831" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#112F43" text-anchor="middle">8 / 23</text>
-<path d="M920 825 H1000" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
-<path d="M1004 825 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
-<text x="1030" y="831" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">LH cargo woofer</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 275" width="400mm" height="275mm" role="img"><title>Replacement amplifier routing</title>
+<rect width="400" height="275" fill="white"/>
+<g transform="translate(0,275)"><g transform="scale(1,-1)" stroke-linecap="round">
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.18" id="RULE">
+      <line x1="54.5" y1="269.0" x2="54.5" y2="266.0" />
+      <line x1="103.0" y1="269.0" x2="103.0" y2="266.0" />
+      <line x1="151.5" y1="269.0" x2="151.5" y2="266.0" />
+      <line x1="200.0" y1="269.0" x2="200.0" y2="266.0" />
+      <line x1="248.5" y1="269.0" x2="248.5" y2="266.0" />
+      <line x1="297.0" y1="269.0" x2="297.0" y2="266.0" />
+      <line x1="345.5" y1="269.0" x2="345.5" y2="266.0" />
+      <line x1="6.0" y1="216.5" x2="9.0" y2="216.5" />
+      <line x1="6.0" y1="164.0" x2="9.0" y2="164.0" />
+      <line x1="6.0" y1="111.5" x2="9.0" y2="111.5" />
+      <line x1="6.0" y1="59.0" x2="9.0" y2="59.0" />
+      <line x1="204.5" y1="26.25" x2="394.0" y2="26.25" />
+      <line x1="204.5" y1="14.75" x2="394.0" y2="14.75" />
+      <line x1="15.0" y1="230.25" x2="90.0" y2="230.25" />
+      <line x1="280.0" y1="230.25" x2="385.0" y2="230.25" />
+      <line x1="48.75" y1="150.75" x2="48.75" y2="47.25" />
+      <line x1="82.5" y1="150.75" x2="82.5" y2="47.25" />
+      <line x1="170.5" y1="150.75" x2="170.5" y2="47.25" />
+      <line x1="215.5" y1="150.75" x2="215.5" y2="47.25" />
+      <line x1="322.5" y1="150.75" x2="322.5" y2="47.25" />
+      <line x1="15.0" y1="127.75" x2="385.0" y2="127.75" />
+      <line x1="15.0" y1="116.25" x2="385.0" y2="116.25" />
+      <line x1="15.0" y1="104.75" x2="385.0" y2="104.75" />
+      <line x1="15.0" y1="93.25" x2="385.0" y2="93.25" />
+      <line x1="15.0" y1="81.75" x2="385.0" y2="81.75" />
+      <line x1="15.0" y1="70.25" x2="385.0" y2="70.25" />
+      <line x1="15.0" y1="58.75" x2="385.0" y2="58.75" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.5" id="FRAME">
+      <line x1="6.0" y1="269.0" x2="394.0" y2="269.0" />
+      <line x1="394.0" y1="269.0" x2="394.0" y2="6.0" />
+      <line x1="394.0" y1="6.0" x2="6.0" y2="6.0" />
+      <line x1="6.0" y1="6.0" x2="6.0" y2="269.0" />
+      <line x1="6.0" y1="36.25" x2="394.0" y2="36.25" />
+      <line x1="204.5" y1="36.25" x2="204.5" y2="6.0" />
+      <line x1="339.5" y1="36.25" x2="339.5" y2="6.0" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.5" id="SYMBOL">
+      <line x1="15.0" y1="245.0" x2="90.0" y2="245.0" />
+      <line x1="90.0" y1="245.0" x2="90.0" y2="183.25" />
+      <line x1="90.0" y1="183.25" x2="15.0" y2="183.25" />
+      <line x1="15.0" y1="183.25" x2="15.0" y2="245.0" />
+      <line x1="280.0" y1="245.0" x2="385.0" y2="245.0" />
+      <line x1="385.0" y1="245.0" x2="385.0" y2="183.25" />
+      <line x1="385.0" y1="183.25" x2="280.0" y2="183.25" />
+      <line x1="280.0" y1="183.25" x2="280.0" y2="245.0" />
+      <line x1="122.75" y1="227.75" x2="211.25" y2="227.75" />
+      <line x1="211.25" y1="227.75" x2="211.25" y2="210.75" />
+      <line x1="211.25" y1="210.75" x2="122.75" y2="210.75" />
+      <line x1="122.75" y1="210.75" x2="122.75" y2="227.75" />
+      <circle cx="90.0" cy="219.25" r="1.25" />
+      <circle cx="122.75" cy="219.25" r="1.25" />
+      <circle cx="211.25" cy="219.25" r="1.25" />
+      <circle cx="280.0" cy="219.25" r="1.25" />
+      <line x1="122.75" y1="202.75" x2="211.25" y2="202.75" />
+      <line x1="211.25" y1="202.75" x2="211.25" y2="185.75" />
+      <line x1="211.25" y1="185.75" x2="122.75" y2="185.75" />
+      <line x1="122.75" y1="185.75" x2="122.75" y2="202.75" />
+      <circle cx="90.0" cy="194.25" r="1.25" />
+      <circle cx="122.75" cy="194.25" r="1.25" />
+      <circle cx="211.25" cy="194.25" r="1.25" />
+      <circle cx="280.0" cy="194.25" r="1.25" />
+      <line x1="15.0" y1="150.75" x2="385.0" y2="150.75" />
+      <line x1="385.0" y1="150.75" x2="385.0" y2="47.25" />
+      <line x1="385.0" y1="47.25" x2="15.0" y2="47.25" />
+      <line x1="15.0" y1="47.25" x2="15.0" y2="150.75" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.35" id="WIRE">
+      <line x1="91.25" y1="219.25" x2="121.5" y2="219.25" />
+      <line x1="212.5" y1="219.25" x2="278.75" y2="219.25" />
+      <line x1="91.25" y1="194.25" x2="121.5" y2="194.25" />
+      <line x1="212.5" y1="194.25" x2="278.75" y2="194.25" />
+      <line x1="15.0" y1="139.25" x2="385.0" y2="139.25" />
+    </g>
+  </g>
+</g>
+<g id="ANNOTATION" font-family="Arial,Helvetica,sans-serif" fill="#161e22">
+<text x="30.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">1</text>
+<text x="78.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">2</text>
+<text x="127.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">3</text>
+<text x="175.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">4</text>
+<text x="224.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">5</text>
+<text x="272.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">6</text>
+<text x="321.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">7</text>
+<text x="369.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">8</text>
+<text x="3" y="33.75" font-size="3.5" text-anchor="middle" font-weight="400">A</text>
+<text x="3" y="86.25" font-size="3.5" text-anchor="middle" font-weight="400">B</text>
+<text x="3" y="138.75" font-size="3.5" text-anchor="middle" font-weight="400">C</text>
+<text x="3" y="191.25" font-size="3.5" text-anchor="middle" font-weight="400">D</text>
+<text x="3" y="243.75" font-size="3.5" text-anchor="middle" font-weight="400">E</text>
+<text x="209" y="245.5" font-size="4.25" text-anchor="start" font-weight="700">2022 SUBARU OUTBACK   /   U.S. LIMITED   /   2.5 L CVT</text>
+<text x="209" y="256.5" font-size="5.5" text-anchor="start" font-weight="700">Replacement amplifier routing</text>
+<text x="209" y="266.25" font-size="4.25" text-anchor="start" font-weight="400">EXAMPLE    /    hardware/audio-integration.md</text>
+<text x="366.75" y="245.5" font-size="4" text-anchor="middle" font-weight="400">DRAWING</text>
+<text x="366.75" y="256.5" font-size="5.75" text-anchor="middle" font-weight="700">A-02</text>
+<text x="366.75" y="266.25" font-size="4" text-anchor="middle" font-weight="400">NTS     /     1 OF 1</text>
+<text x="12" y="246.25" font-size="4.25" text-anchor="start" font-weight="400">1.  Confirm HRN-AR-TO2 revision 1.10 or 1.20 against the applicable ADS guide.</text>
+<text x="12" y="254.75" font-size="4.25" text-anchor="start" font-weight="400">2.  The adapter INPUT tags identify speaker branches. Use both colors and tag.</text>
+<text x="12" y="263.25" font-size="4.25" text-anchor="start" font-weight="400">3.  Validate load, crossover, power and DCM takeover before accepting the installation.</text>
+<text x="15" y="19.25" font-size="5.25" text-anchor="start" font-weight="700">CP1 HIGH    /    RETAINED HEAD UNIT</text>
+<text x="385" y="19.25" font-size="4.5" text-anchor="end" font-weight="400">EXAMPLE CHANNEL ALLOCATION     /     HARMAN KARDON WITH TELEMATICS</text>
+<text x="52.5" y="39.5" font-size="5.25" text-anchor="middle" font-weight="700">HRN-AR-TO2</text>
+<text x="332.5" y="39.5" font-size="5.25" text-anchor="middle" font-weight="700">AUDISON   AF M8.14 bit</text>
+<text x="167" y="57.5" font-size="5.25" text-anchor="middle" font-weight="700">ADS-HRN-AUD4</text>
+<text x="84.75" y="57.5" font-size="4.75" text-anchor="end" font-weight="400">Program + interrupt</text>
+<text x="285" y="57.5" font-size="4.75" text-anchor="start" font-weight="700">AUDIO IN</text>
+<text x="245.5" y="52.75" font-size="4.75" text-anchor="middle" font-weight="400">Audio</text>
+<text x="167" y="82.5" font-size="5.25" text-anchor="middle" font-weight="700">MAESTRO AR   /   SU3-AR</text>
+<text x="84.75" y="82.5" font-size="4.75" text-anchor="end" font-weight="400">Vehicle control</text>
+<text x="285" y="82.5" font-size="4.75" text-anchor="start" font-weight="700">MAESTRO</text>
+<text x="245.5" y="77.75" font-size="4.75" text-anchor="middle" font-weight="400">Data + wake</text>
+<text x="15" y="103" font-size="5" text-anchor="start" font-weight="400">Maestro mode requires a dedicated amplifier supply. Leave REM IN and the unused harness turn-on lead disconnected.</text>
+<text x="15" y="118.25" font-size="5.25" text-anchor="start" font-weight="700">POWER OUTPUTS    /    VEHICLE HARNESS</text>
+<text x="18" y="131.65" font-size="5" text-anchor="start" font-weight="700">DSP OUT</text>
+<text x="51.75" y="131.65" font-size="5" text-anchor="start" font-weight="700">aTO2 TAG</text>
+<text x="85.5" y="131.65" font-size="5" text-anchor="start" font-weight="700">ADAPTER PAIR    + / −</text>
+<text x="173.5" y="131.65" font-size="5" text-anchor="start" font-weight="700">R81    + / −</text>
+<text x="218.5" y="131.65" font-size="5" text-anchor="start" font-weight="700">SPEAKER BRANCH</text>
+<text x="325.5" y="131.65" font-size="5" text-anchor="start" font-weight="700">END PINS    + / −</text>
+<text x="18" y="143.15" font-size="5" text-anchor="start" font-weight="400">01</text>
+<text x="51.75" y="143.15" font-size="5" text-anchor="start" font-weight="400">10</text>
+<text x="85.5" y="143.15" font-size="5" text-anchor="start" font-weight="400">Purple / purple-red</text>
+<text x="173.5" y="143.15" font-size="5" text-anchor="start" font-weight="400">13 / 28</text>
+<text x="218.5" y="143.15" font-size="5" text-anchor="start" font-weight="400">Left dash corner through DCM</text>
+<text x="325.5" y="143.15" font-size="5" text-anchor="start" font-weight="400">i198    4 / 3</text>
+<text x="18" y="154.65" font-size="5" text-anchor="start" font-weight="400">02</text>
+<text x="51.75" y="154.65" font-size="5" text-anchor="start" font-weight="400">6</text>
+<text x="85.5" y="154.65" font-size="5" text-anchor="start" font-weight="400">Orange / orange-black</text>
+<text x="173.5" y="154.65" font-size="5" text-anchor="start" font-weight="400">9 / 24</text>
+<text x="218.5" y="154.65" font-size="5" text-anchor="start" font-weight="400">Right dash corner through DCM</text>
+<text x="325.5" y="154.65" font-size="5" text-anchor="start" font-weight="400">i197    4 / 3</text>
+<text x="18" y="166.15" font-size="5" text-anchor="start" font-weight="400">03</text>
+<text x="51.75" y="166.15" font-size="5" text-anchor="start" font-weight="400">8</text>
+<text x="85.5" y="166.15" font-size="5" text-anchor="start" font-weight="400">Gray / gray-red</text>
+<text x="173.5" y="166.15" font-size="5" text-anchor="start" font-weight="400">11 / 26</text>
+<text x="218.5" y="166.15" font-size="5" text-anchor="start" font-weight="400">Left front door</text>
+<text x="325.5" y="166.15" font-size="5" text-anchor="start" font-weight="400">Df58    1 / 2</text>
+<text x="18" y="177.65" font-size="5" text-anchor="start" font-weight="400">04</text>
+<text x="51.75" y="177.65" font-size="5" text-anchor="start" font-weight="400">9</text>
+<text x="85.5" y="177.65" font-size="5" text-anchor="start" font-weight="400">Green / green-red</text>
+<text x="173.5" y="177.65" font-size="5" text-anchor="start" font-weight="400">12 / 27</text>
+<text x="218.5" y="177.65" font-size="5" text-anchor="start" font-weight="400">Right front door</text>
+<text x="325.5" y="177.65" font-size="5" text-anchor="start" font-weight="400">Df57    1 / 2</text>
+<text x="18" y="189.15" font-size="5" text-anchor="start" font-weight="400">05</text>
+<text x="51.75" y="189.15" font-size="5" text-anchor="start" font-weight="400">11</text>
+<text x="85.5" y="189.15" font-size="5" text-anchor="start" font-weight="400">Blue / blue-red</text>
+<text x="173.5" y="189.15" font-size="5" text-anchor="start" font-weight="400">14 / 29</text>
+<text x="218.5" y="189.15" font-size="5" text-anchor="start" font-weight="400">Left rear door</text>
+<text x="325.5" y="189.15" font-size="5" text-anchor="start" font-weight="400">Dr46    1 / 2</text>
+<text x="18" y="200.65" font-size="5" text-anchor="start" font-weight="400">06</text>
+<text x="51.75" y="200.65" font-size="5" text-anchor="start" font-weight="400">12</text>
+<text x="85.5" y="200.65" font-size="5" text-anchor="start" font-weight="400">Orange / orange-red</text>
+<text x="173.5" y="200.65" font-size="5" text-anchor="start" font-weight="400">15 / 30</text>
+<text x="218.5" y="200.65" font-size="5" text-anchor="start" font-weight="400">Right rear door</text>
+<text x="325.5" y="200.65" font-size="5" text-anchor="start" font-weight="400">Dr45    1 / 2</text>
+<text x="18" y="212.15" font-size="5" text-anchor="start" font-weight="400">07</text>
+<text x="51.75" y="212.15" font-size="5" text-anchor="start" font-weight="400">7</text>
+<text x="85.5" y="212.15" font-size="5" text-anchor="start" font-weight="400">White / white-red</text>
+<text x="173.5" y="212.15" font-size="5" text-anchor="start" font-weight="400">10 / 25</text>
+<text x="218.5" y="212.15" font-size="5" text-anchor="start" font-weight="400">Dash center</text>
+<text x="325.5" y="212.15" font-size="5" text-anchor="start" font-weight="400">i196    2 / 1</text>
+<text x="18" y="223.65" font-size="5" text-anchor="start" font-weight="400">08</text>
+<text x="51.75" y="223.65" font-size="5" text-anchor="start" font-weight="400">5</text>
+<text x="85.5" y="223.65" font-size="5" text-anchor="start" font-weight="400">Blue / blue-black</text>
+<text x="173.5" y="223.65" font-size="5" text-anchor="start" font-weight="400">8 / 23</text>
+<text x="218.5" y="223.65" font-size="5" text-anchor="start" font-weight="400">Cargo woofer</text>
+<text x="325.5" y="223.65" font-size="5" text-anchor="start" font-weight="400">L135    1 / 2</text>
+</g></svg>

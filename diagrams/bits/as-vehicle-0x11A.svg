@@ -1,1 +1,314 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1460" height="848" viewBox="0 0 1460 848" role="img" aria-labelledby="title desc"><title id="title">0x11A  Fine steering angle</title><desc id="desc">Advanced Safety vehicle side. Receive map with byte zero at top and bit seven at left. The letter key identifies each field.</desc><rect x="0" y="0" width="1460" height="848" rx="0" fill="#f6f9fc"/><rect x="0" y="0" width="1460" height="112" rx="0" fill="#142e47"/><rect x="0" y="0" width="9" height="112" rx="0" fill="#35cabe"/><text x="38" y="36" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="700" fill="#9ed9dc" text-anchor="start">2022 OUTBACK    /    CAN RECEIVE MAP</text><text x="38" y="83" font-family="Menlo, Consolas, monospace" font-size="35" font-weight="700" fill="#ffffff" text-anchor="start">0x11A</text><text x="172" y="82" font-family="Helvetica Neue, Arial, sans-serif" font-size="34" font-weight="600" fill="#ffffff" text-anchor="start">Fine steering angle</text><text x="1420" y="43" font-family="Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" fill="#ffffff" text-anchor="end">Advanced Safety vehicle side</text><text x="1420" y="80" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="400" fill="#c7dae7" text-anchor="end">11-bit identifier    /    8 data bytes</text><text x="38" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="start">Byte</text><text x="128" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="middle">bit 7</text><text x="196" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="middle">bit 6</text><text x="264" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="middle">bit 5</text><text x="332" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="middle">bit 4</text><text x="400" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="middle">bit 3</text><text x="468" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="middle">bit 2</text><text x="536" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="middle">bit 1</text><text x="604" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="middle">bit 0</text><text x="38" y="215" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#142e47" text-anchor="start">B0</text><rect x="96" y="176" width="63" height="62" rx="7" fill="#45586e"/><text x="150" y="193" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">7</text><text x="127" y="222" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Σ</text><rect x="164" y="176" width="63" height="62" rx="7" fill="#45586e"/><text x="218" y="193" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">6</text><text x="195" y="222" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Σ</text><rect x="232" y="176" width="63" height="62" rx="7" fill="#45586e"/><text x="286" y="193" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">5</text><text x="263" y="222" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Σ</text><rect x="300" y="176" width="63" height="62" rx="7" fill="#45586e"/><text x="354" y="193" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">4</text><text x="331" y="222" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Σ</text><rect x="368" y="176" width="63" height="62" rx="7" fill="#45586e"/><text x="422" y="193" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">3</text><text x="399" y="222" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Σ</text><rect x="436" y="176" width="63" height="62" rx="7" fill="#45586e"/><text x="490" y="193" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">2</text><text x="467" y="222" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Σ</text><rect x="504" y="176" width="63" height="62" rx="7" fill="#45586e"/><text x="558" y="193" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">1</text><text x="535" y="222" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Σ</text><rect x="572" y="176" width="63" height="62" rx="7" fill="#45586e"/><text x="626" y="193" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">0</text><text x="603" y="222" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">Σ</text><text x="38" y="282" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#142e47" text-anchor="start">B1</text><rect x="96" y="243" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="150" y="260" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">15</text><rect x="164" y="243" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="218" y="260" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">14</text><rect x="232" y="243" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="286" y="260" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">13</text><rect x="300" y="243" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="354" y="260" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">12</text><rect x="368" y="243" width="63" height="62" rx="7" fill="#45586e"/><text x="422" y="260" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">11</text><text x="399" y="289" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">#</text><rect x="436" y="243" width="63" height="62" rx="7" fill="#45586e"/><text x="490" y="260" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">10</text><text x="467" y="289" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">#</text><rect x="504" y="243" width="63" height="62" rx="7" fill="#45586e"/><text x="558" y="260" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">9</text><text x="535" y="289" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">#</text><rect x="572" y="243" width="63" height="62" rx="7" fill="#45586e"/><text x="626" y="260" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">8</text><text x="603" y="289" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">#</text><text x="38" y="349" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#142e47" text-anchor="start">B2</text><rect x="96" y="310" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="150" y="327" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">23</text><rect x="164" y="310" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="218" y="327" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">22</text><rect x="232" y="310" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="286" y="327" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">21</text><rect x="300" y="310" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="354" y="327" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">20</text><rect x="368" y="310" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="422" y="327" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">19</text><rect x="436" y="310" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="490" y="327" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">18</text><rect x="504" y="310" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="558" y="327" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">17</text><rect x="572" y="310" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="626" y="327" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">16</text><text x="38" y="416" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#142e47" text-anchor="start">B3</text><rect x="96" y="377" width="63" height="62" rx="7" fill="#0c7069"/><text x="150" y="394" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">31</text><text x="127" y="423" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="164" y="377" width="63" height="62" rx="7" fill="#0c7069"/><text x="218" y="394" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">30</text><text x="195" y="423" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="232" y="377" width="63" height="62" rx="7" fill="#0c7069"/><text x="286" y="394" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">29</text><text x="263" y="423" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="300" y="377" width="63" height="62" rx="7" fill="#0c7069"/><text x="354" y="394" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">28</text><text x="331" y="423" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="368" y="377" width="63" height="62" rx="7" fill="#0c7069"/><text x="422" y="394" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">27</text><text x="399" y="423" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="436" y="377" width="63" height="62" rx="7" fill="#0c7069"/><text x="490" y="394" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">26</text><text x="467" y="423" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="504" y="377" width="63" height="62" rx="7" fill="#0c7069"/><text x="558" y="394" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">25</text><text x="535" y="423" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="572" y="377" width="63" height="62" rx="7" fill="#0c7069"/><text x="626" y="394" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">24</text><text x="603" y="423" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><text x="38" y="483" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#142e47" text-anchor="start">B4</text><rect x="96" y="444" width="63" height="62" rx="7" fill="#0c7069"/><text x="150" y="461" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">39</text><text x="127" y="490" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="164" y="444" width="63" height="62" rx="7" fill="#0c7069"/><text x="218" y="461" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">38</text><text x="195" y="490" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="232" y="444" width="63" height="62" rx="7" fill="#0c7069"/><text x="286" y="461" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">37</text><text x="263" y="490" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="300" y="444" width="63" height="62" rx="7" fill="#0c7069"/><text x="354" y="461" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">36</text><text x="331" y="490" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="368" y="444" width="63" height="62" rx="7" fill="#0c7069"/><text x="422" y="461" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">35</text><text x="399" y="490" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="436" y="444" width="63" height="62" rx="7" fill="#0c7069"/><text x="490" y="461" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">34</text><text x="467" y="490" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="504" y="444" width="63" height="62" rx="7" fill="#0c7069"/><text x="558" y="461" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">33</text><text x="535" y="490" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><rect x="572" y="444" width="63" height="62" rx="7" fill="#0c7069"/><text x="626" y="461" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">32</text><text x="603" y="490" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><text x="38" y="550" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#142e47" text-anchor="start">B5</text><rect x="96" y="511" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="150" y="528" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">47</text><rect x="164" y="511" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="218" y="528" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">46</text><rect x="232" y="511" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="286" y="528" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">45</text><rect x="300" y="511" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="354" y="528" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">44</text><rect x="368" y="511" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="422" y="528" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">43</text><rect x="436" y="511" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="490" y="528" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">42</text><rect x="504" y="511" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="558" y="528" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">41</text><rect x="572" y="511" width="63" height="62" rx="7" fill="#0c7069"/><text x="626" y="528" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#ffffff" text-anchor="end">40</text><text x="603" y="557" font-family="Menlo, Consolas, monospace" font-size="26" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><text x="38" y="617" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#142e47" text-anchor="start">B6</text><rect x="96" y="578" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="150" y="595" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">55</text><rect x="164" y="578" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="218" y="595" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">54</text><rect x="232" y="578" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="286" y="595" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">53</text><rect x="300" y="578" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="354" y="595" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">52</text><rect x="368" y="578" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="422" y="595" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">51</text><rect x="436" y="578" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="490" y="595" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">50</text><rect x="504" y="578" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="558" y="595" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">49</text><rect x="572" y="578" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="626" y="595" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">48</text><text x="38" y="684" font-family="Menlo, Consolas, monospace" font-size="22" font-weight="700" fill="#142e47" text-anchor="start">B7</text><rect x="96" y="645" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="150" y="662" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">63</text><rect x="164" y="645" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="218" y="662" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">62</text><rect x="232" y="645" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="286" y="662" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">61</text><rect x="300" y="645" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="354" y="662" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">60</text><rect x="368" y="645" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="422" y="662" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">59</text><rect x="436" y="645" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="490" y="662" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">58</text><rect x="504" y="645" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="558" y="662" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">57</text><rect x="572" y="645" width="63" height="62" rx="7" fill="#e3ebf2"/><text x="626" y="662" font-family="Menlo, Consolas, monospace" font-size="13" font-weight="400" fill="#52687e" text-anchor="end">56</text><text x="38" y="741" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="400" fill="#52687e" text-anchor="start">Small numbers mark absolute bit positions. Gray cells are unspecified.</text><text x="38" y="775" font-family="Helvetica Neue, Arial, sans-serif" font-size="17" font-weight="600" fill="#142e47" text-anchor="start">Σ   Profile A checksum.   #   Counter</text><text x="669" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="start">Key</text><text x="722" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="start">Signal</text><text x="1105" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="start">Bits</text><text x="1230" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="start">Type</text><text x="1298" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="start">Scale</text><text x="1377" y="158" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="600" fill="#52687e" text-anchor="start">Basis</text><rect x="660" y="176" width="772" height="33" rx="3" fill="#ffffff"/><rect x="668" y="178" width="34" height="29" rx="5" fill="#0c7069"/><text x="685" y="199" font-family="Menlo, Consolas, monospace" font-size="17" font-weight="700" fill="#ffffff" text-anchor="middle">A</text><text x="722" y="198" font-family="Helvetica Neue, Arial, sans-serif" font-size="16" font-weight="500" fill="#142e47" text-anchor="start">Steering angle, degrees</text><text x="1105" y="198" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#142e47" text-anchor="start">24–40</text><text x="1230" y="198" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#142e47" text-anchor="start">S</text><text x="1298" y="198" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#142e47" text-anchor="start">-0.01</text><text x="1377" y="198" font-family="Menlo, Consolas, monospace" font-size="15" font-weight="400" fill="#142e47" text-anchor="start">D</text><rect x="38" y="798" width="1386" height="1" rx="0" fill="#c5d3de"/><text x="38" y="827" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#52687e" text-anchor="start">U   Unsigned.   S   Signed.   BE   Big-endian.   Other fields use little-endian order.</text><text x="1420" y="827" font-family="Helvetica Neue, Arial, sans-serif" font-size="15" font-weight="400" fill="#52687e" text-anchor="end">D   Community database.   F   Cockpit software.   C   Candidate.</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 275" width="400mm" height="275mm" role="img"><title>Fine steering angle</title>
+<rect width="400" height="275" fill="white"/>
+<g transform="translate(0,275)"><g transform="scale(1,-1)" stroke-linecap="round">
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.18" id="RULE">
+      <line x1="54.5" y1="269.0" x2="54.5" y2="266.0" />
+      <line x1="103.0" y1="269.0" x2="103.0" y2="266.0" />
+      <line x1="151.5" y1="269.0" x2="151.5" y2="266.0" />
+      <line x1="200.0" y1="269.0" x2="200.0" y2="266.0" />
+      <line x1="248.5" y1="269.0" x2="248.5" y2="266.0" />
+      <line x1="297.0" y1="269.0" x2="297.0" y2="266.0" />
+      <line x1="345.5" y1="269.0" x2="345.5" y2="266.0" />
+      <line x1="6.0" y1="216.5" x2="9.0" y2="216.5" />
+      <line x1="6.0" y1="164.0" x2="9.0" y2="164.0" />
+      <line x1="6.0" y1="111.5" x2="9.0" y2="111.5" />
+      <line x1="6.0" y1="59.0" x2="9.0" y2="59.0" />
+      <line x1="204.5" y1="26.25" x2="394.0" y2="26.25" />
+      <line x1="204.5" y1="14.75" x2="394.0" y2="14.75" />
+      <line x1="45.5" y1="232.0" x2="45.5" y2="212.75" />
+      <line x1="62.0" y1="232.0" x2="62.0" y2="212.75" />
+      <line x1="78.5" y1="232.0" x2="78.5" y2="212.75" />
+      <line x1="95.0" y1="232.0" x2="95.0" y2="212.75" />
+      <line x1="111.5" y1="232.0" x2="111.5" y2="212.75" />
+      <line x1="128.0" y1="232.0" x2="128.0" y2="212.75" />
+      <line x1="144.5" y1="232.0" x2="144.5" y2="212.75" />
+      <line x1="30.5" y1="195.0" x2="39.0" y2="208.5" />
+      <line x1="45.5" y1="212.75" x2="45.5" y2="193.5" />
+      <line x1="47.0" y1="195.0" x2="55.5" y2="208.5" />
+      <line x1="62.0" y1="212.75" x2="62.0" y2="193.5" />
+      <line x1="63.5" y1="195.0" x2="72.0" y2="208.5" />
+      <line x1="78.5" y1="212.75" x2="78.5" y2="193.5" />
+      <line x1="80.0" y1="195.0" x2="88.5" y2="208.5" />
+      <line x1="111.5" y1="212.75" x2="111.5" y2="193.5" />
+      <line x1="128.0" y1="212.75" x2="128.0" y2="193.5" />
+      <line x1="144.5" y1="212.75" x2="144.5" y2="193.5" />
+      <line x1="30.5" y1="175.75" x2="39.0" y2="189.25" />
+      <line x1="45.5" y1="193.5" x2="45.5" y2="174.25" />
+      <line x1="47.0" y1="175.75" x2="55.5" y2="189.25" />
+      <line x1="62.0" y1="193.5" x2="62.0" y2="174.25" />
+      <line x1="63.5" y1="175.75" x2="72.0" y2="189.25" />
+      <line x1="78.5" y1="193.5" x2="78.5" y2="174.25" />
+      <line x1="80.0" y1="175.75" x2="88.5" y2="189.25" />
+      <line x1="95.0" y1="193.5" x2="95.0" y2="174.25" />
+      <line x1="96.5" y1="175.75" x2="105.0" y2="189.25" />
+      <line x1="111.5" y1="193.5" x2="111.5" y2="174.25" />
+      <line x1="113.0" y1="175.75" x2="121.5" y2="189.25" />
+      <line x1="128.0" y1="193.5" x2="128.0" y2="174.25" />
+      <line x1="129.5" y1="175.75" x2="138.0" y2="189.25" />
+      <line x1="144.5" y1="193.5" x2="144.5" y2="174.25" />
+      <line x1="146.0" y1="175.75" x2="154.5" y2="189.25" />
+      <line x1="45.5" y1="174.25" x2="45.5" y2="155.0" />
+      <line x1="62.0" y1="174.25" x2="62.0" y2="155.0" />
+      <line x1="78.5" y1="174.25" x2="78.5" y2="155.0" />
+      <line x1="95.0" y1="174.25" x2="95.0" y2="155.0" />
+      <line x1="111.5" y1="174.25" x2="111.5" y2="155.0" />
+      <line x1="128.0" y1="174.25" x2="128.0" y2="155.0" />
+      <line x1="144.5" y1="174.25" x2="144.5" y2="155.0" />
+      <line x1="45.5" y1="155.0" x2="45.5" y2="135.75" />
+      <line x1="62.0" y1="155.0" x2="62.0" y2="135.75" />
+      <line x1="78.5" y1="155.0" x2="78.5" y2="135.75" />
+      <line x1="95.0" y1="155.0" x2="95.0" y2="135.75" />
+      <line x1="111.5" y1="155.0" x2="111.5" y2="135.75" />
+      <line x1="128.0" y1="155.0" x2="128.0" y2="135.75" />
+      <line x1="144.5" y1="155.0" x2="144.5" y2="135.75" />
+      <line x1="30.5" y1="118.0" x2="39.0" y2="131.5" />
+      <line x1="45.5" y1="135.75" x2="45.5" y2="116.5" />
+      <line x1="47.0" y1="118.0" x2="55.5" y2="131.5" />
+      <line x1="62.0" y1="135.75" x2="62.0" y2="116.5" />
+      <line x1="63.5" y1="118.0" x2="72.0" y2="131.5" />
+      <line x1="78.5" y1="135.75" x2="78.5" y2="116.5" />
+      <line x1="80.0" y1="118.0" x2="88.5" y2="131.5" />
+      <line x1="95.0" y1="135.75" x2="95.0" y2="116.5" />
+      <line x1="96.5" y1="118.0" x2="105.0" y2="131.5" />
+      <line x1="111.5" y1="135.75" x2="111.5" y2="116.5" />
+      <line x1="113.0" y1="118.0" x2="121.5" y2="131.5" />
+      <line x1="128.0" y1="135.75" x2="128.0" y2="116.5" />
+      <line x1="129.5" y1="118.0" x2="138.0" y2="131.5" />
+      <line x1="30.5" y1="98.75" x2="39.0" y2="112.25" />
+      <line x1="45.5" y1="116.5" x2="45.5" y2="97.25" />
+      <line x1="47.0" y1="98.75" x2="55.5" y2="112.25" />
+      <line x1="62.0" y1="116.5" x2="62.0" y2="97.25" />
+      <line x1="63.5" y1="98.75" x2="72.0" y2="112.25" />
+      <line x1="78.5" y1="116.5" x2="78.5" y2="97.25" />
+      <line x1="80.0" y1="98.75" x2="88.5" y2="112.25" />
+      <line x1="95.0" y1="116.5" x2="95.0" y2="97.25" />
+      <line x1="96.5" y1="98.75" x2="105.0" y2="112.25" />
+      <line x1="111.5" y1="116.5" x2="111.5" y2="97.25" />
+      <line x1="113.0" y1="98.75" x2="121.5" y2="112.25" />
+      <line x1="128.0" y1="116.5" x2="128.0" y2="97.25" />
+      <line x1="129.5" y1="98.75" x2="138.0" y2="112.25" />
+      <line x1="144.5" y1="116.5" x2="144.5" y2="97.25" />
+      <line x1="146.0" y1="98.75" x2="154.5" y2="112.25" />
+      <line x1="30.5" y1="79.5" x2="39.0" y2="93.0" />
+      <line x1="45.5" y1="97.25" x2="45.5" y2="78.0" />
+      <line x1="47.0" y1="79.5" x2="55.5" y2="93.0" />
+      <line x1="62.0" y1="97.25" x2="62.0" y2="78.0" />
+      <line x1="63.5" y1="79.5" x2="72.0" y2="93.0" />
+      <line x1="78.5" y1="97.25" x2="78.5" y2="78.0" />
+      <line x1="80.0" y1="79.5" x2="88.5" y2="93.0" />
+      <line x1="95.0" y1="97.25" x2="95.0" y2="78.0" />
+      <line x1="96.5" y1="79.5" x2="105.0" y2="93.0" />
+      <line x1="111.5" y1="97.25" x2="111.5" y2="78.0" />
+      <line x1="113.0" y1="79.5" x2="121.5" y2="93.0" />
+      <line x1="128.0" y1="97.25" x2="128.0" y2="78.0" />
+      <line x1="129.5" y1="79.5" x2="138.0" y2="93.0" />
+      <line x1="144.5" y1="97.25" x2="144.5" y2="78.0" />
+      <line x1="146.0" y1="79.5" x2="154.5" y2="93.0" />
+      <line x1="186.75" y1="245.0" x2="186.75" y2="224.5" />
+      <line x1="283.0" y1="245.0" x2="283.0" y2="224.5" />
+      <line x1="316.25" y1="245.0" x2="316.25" y2="224.5" />
+      <line x1="335.75" y1="245.0" x2="335.75" y2="224.5" />
+      <line x1="364.0" y1="245.0" x2="364.0" y2="224.5" />
+      <line x1="187.0" y1="205.5" x2="187.0" y2="185.0" />
+      <line x1="273.25" y1="205.5" x2="273.25" y2="185.0" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.5" id="FRAME">
+      <line x1="6.0" y1="269.0" x2="394.0" y2="269.0" />
+      <line x1="394.0" y1="269.0" x2="394.0" y2="6.0" />
+      <line x1="394.0" y1="6.0" x2="6.0" y2="6.0" />
+      <line x1="6.0" y1="6.0" x2="6.0" y2="269.0" />
+      <line x1="6.0" y1="36.25" x2="394.0" y2="36.25" />
+      <line x1="204.5" y1="36.25" x2="204.5" y2="6.0" />
+      <line x1="339.5" y1="36.25" x2="339.5" y2="6.0" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.5" id="SYMBOL">
+      <line x1="29.0" y1="212.75" x2="161.0" y2="212.75" />
+      <line x1="29.0" y1="193.5" x2="161.0" y2="193.5" />
+      <line x1="29.0" y1="174.25" x2="161.0" y2="174.25" />
+      <line x1="29.0" y1="155.0" x2="161.0" y2="155.0" />
+      <line x1="29.0" y1="135.75" x2="161.0" y2="135.75" />
+      <line x1="29.0" y1="116.5" x2="161.0" y2="116.5" />
+      <line x1="29.0" y1="97.25" x2="161.0" y2="97.25" />
+      <line x1="170.5" y1="245.0" x2="385.0" y2="245.0" />
+      <line x1="385.0" y1="245.0" x2="385.0" y2="224.5" />
+      <line x1="385.0" y1="224.5" x2="170.5" y2="224.5" />
+      <line x1="170.5" y1="224.5" x2="170.5" y2="245.0" />
+      <line x1="170.5" y1="205.5" x2="385.0" y2="205.5" />
+      <line x1="385.0" y1="205.5" x2="385.0" y2="185.0" />
+      <line x1="385.0" y1="185.0" x2="170.5" y2="185.0" />
+      <line x1="170.5" y1="185.0" x2="170.5" y2="205.5" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.35" id="WIRE">
+      <line x1="170.5" y1="234.75" x2="385.0" y2="234.75" />
+      <line x1="170.5" y1="195.25" x2="385.0" y2="195.25" />
+    </g>
+    <g fill="none" stroke="rgb(21,30,33)" stroke-width="0.7" id="BUS">
+      <line x1="95.0" y1="212.75" x2="95.0" y2="193.5" />
+      <line x1="144.5" y1="135.75" x2="144.5" y2="116.5" />
+      <line x1="29.0" y1="232.0" x2="161.0" y2="232.0" />
+      <line x1="161.0" y1="232.0" x2="161.0" y2="78.0" />
+      <line x1="161.0" y1="78.0" x2="29.0" y2="78.0" />
+      <line x1="29.0" y1="78.0" x2="29.0" y2="232.0" />
+    </g>
+  </g>
+</g>
+<g id="ANNOTATION" font-family="Arial,Helvetica,sans-serif" fill="#161e22">
+<text x="30.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">1</text>
+<text x="78.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">2</text>
+<text x="127.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">3</text>
+<text x="175.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">4</text>
+<text x="224.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">5</text>
+<text x="272.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">6</text>
+<text x="321.25" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">7</text>
+<text x="369.75" y="4.5" font-size="3.5" text-anchor="middle" font-weight="400">8</text>
+<text x="3" y="33.75" font-size="3.5" text-anchor="middle" font-weight="400">A</text>
+<text x="3" y="86.25" font-size="3.5" text-anchor="middle" font-weight="400">B</text>
+<text x="3" y="138.75" font-size="3.5" text-anchor="middle" font-weight="400">C</text>
+<text x="3" y="191.25" font-size="3.5" text-anchor="middle" font-weight="400">D</text>
+<text x="3" y="243.75" font-size="3.5" text-anchor="middle" font-weight="400">E</text>
+<text x="209" y="245.5" font-size="4.25" text-anchor="start" font-weight="700">2022 SUBARU OUTBACK   /   U.S. LIMITED   /   2.5 L CVT</text>
+<text x="209" y="256.5" font-size="5.5" text-anchor="start" font-weight="700">Fine steering angle</text>
+<text x="209" y="266.25" font-size="4.25" text-anchor="start" font-weight="400">CAN    /    ADVANCED SAFETY VEHICLE SIDE    /    DLC 8</text>
+<text x="366.75" y="245.5" font-size="4" text-anchor="middle" font-weight="400">DRAWING</text>
+<text x="366.75" y="256.5" font-size="5.75" text-anchor="middle" font-weight="700">0x11A</text>
+<text x="366.75" y="266.25" font-size="4" text-anchor="middle" font-weight="400">NTS     /     1 OF 1</text>
+<text x="12" y="246.25" font-size="4.25" text-anchor="start" font-weight="400">1.  Bit 7 at left. Small numbers give absolute bit positions. Blank fields are unassigned.</text>
+<text x="12" y="254.75" font-size="4.25" text-anchor="start" font-weight="400">2.  U unsigned, S signed. BE reads the high group first. Other fields are little-endian.</text>
+<text x="12" y="263.25" font-size="4.25" text-anchor="start" font-weight="400">3.  Basis D database, F cockpit firmware, C candidate. See can/README.md.</text>
+<text x="14.5" y="20.5" font-size="5.25" text-anchor="start" font-weight="700">0x11A    /    ADVANCED SAFETY VEHICLE SIDE</text>
+<text x="385" y="20.5" font-size="4.5" text-anchor="end" font-weight="400">CLASSICAL CAN     /     STANDARD ID     /     RX</text>
+<text x="37.25" y="37.75" font-size="5" text-anchor="middle" font-weight="700">7</text>
+<text x="53.75" y="37.75" font-size="5" text-anchor="middle" font-weight="700">6</text>
+<text x="70.25" y="37.75" font-size="5" text-anchor="middle" font-weight="700">5</text>
+<text x="86.75" y="37.75" font-size="5" text-anchor="middle" font-weight="700">4</text>
+<text x="103.25" y="37.75" font-size="5" text-anchor="middle" font-weight="700">3</text>
+<text x="119.75" y="37.75" font-size="5" text-anchor="middle" font-weight="700">2</text>
+<text x="136.25" y="37.75" font-size="5" text-anchor="middle" font-weight="700">1</text>
+<text x="152.75" y="37.75" font-size="5" text-anchor="middle" font-weight="700">0</text>
+<text x="19.5" y="37.75" font-size="3.75" text-anchor="middle" font-weight="400">BIT</text>
+<text x="19.5" y="54" font-size="5" text-anchor="middle" font-weight="700">B0</text>
+<text x="19.5" y="73.25" font-size="5" text-anchor="middle" font-weight="700">B1</text>
+<text x="19.5" y="92.5" font-size="5" text-anchor="middle" font-weight="700">B2</text>
+<text x="19.5" y="111.75" font-size="5" text-anchor="middle" font-weight="700">B3</text>
+<text x="19.5" y="131" font-size="5" text-anchor="middle" font-weight="700">B4</text>
+<text x="19.5" y="150.25" font-size="5" text-anchor="middle" font-weight="700">B5</text>
+<text x="19.5" y="169.5" font-size="5" text-anchor="middle" font-weight="700">B6</text>
+<text x="19.5" y="188.75" font-size="5" text-anchor="middle" font-weight="700">B7</text>
+<text x="44" y="47.75" font-size="3.75" text-anchor="end" font-weight="400">7</text>
+<text x="37.25" y="57" font-size="6.75" text-anchor="middle" font-weight="700">Σ</text>
+<text x="60.5" y="47.75" font-size="3.75" text-anchor="end" font-weight="400">6</text>
+<text x="53.75" y="57" font-size="6.75" text-anchor="middle" font-weight="700">Σ</text>
+<text x="77" y="47.75" font-size="3.75" text-anchor="end" font-weight="400">5</text>
+<text x="70.25" y="57" font-size="6.75" text-anchor="middle" font-weight="700">Σ</text>
+<text x="93.5" y="47.75" font-size="3.75" text-anchor="end" font-weight="400">4</text>
+<text x="86.75" y="57" font-size="6.75" text-anchor="middle" font-weight="700">Σ</text>
+<text x="110" y="47.75" font-size="3.75" text-anchor="end" font-weight="400">3</text>
+<text x="103.25" y="57" font-size="6.75" text-anchor="middle" font-weight="700">Σ</text>
+<text x="126.5" y="47.75" font-size="3.75" text-anchor="end" font-weight="400">2</text>
+<text x="119.75" y="57" font-size="6.75" text-anchor="middle" font-weight="700">Σ</text>
+<text x="143" y="47.75" font-size="3.75" text-anchor="end" font-weight="400">1</text>
+<text x="136.25" y="57" font-size="6.75" text-anchor="middle" font-weight="700">Σ</text>
+<text x="159.5" y="47.75" font-size="3.75" text-anchor="end" font-weight="400">0</text>
+<text x="152.75" y="57" font-size="6.75" text-anchor="middle" font-weight="700">Σ</text>
+<text x="44" y="67" font-size="3.75" text-anchor="end" font-weight="400">15</text>
+<text x="60.5" y="67" font-size="3.75" text-anchor="end" font-weight="400">14</text>
+<text x="77" y="67" font-size="3.75" text-anchor="end" font-weight="400">13</text>
+<text x="93.5" y="67" font-size="3.75" text-anchor="end" font-weight="400">12</text>
+<text x="110" y="67" font-size="3.75" text-anchor="end" font-weight="400">11</text>
+<text x="103.25" y="76.25" font-size="6.75" text-anchor="middle" font-weight="700">#</text>
+<text x="126.5" y="67" font-size="3.75" text-anchor="end" font-weight="400">10</text>
+<text x="119.75" y="76.25" font-size="6.75" text-anchor="middle" font-weight="700">#</text>
+<text x="143" y="67" font-size="3.75" text-anchor="end" font-weight="400">9</text>
+<text x="136.25" y="76.25" font-size="6.75" text-anchor="middle" font-weight="700">#</text>
+<text x="159.5" y="67" font-size="3.75" text-anchor="end" font-weight="400">8</text>
+<text x="152.75" y="76.25" font-size="6.75" text-anchor="middle" font-weight="700">#</text>
+<text x="44" y="86.25" font-size="3.75" text-anchor="end" font-weight="400">23</text>
+<text x="60.5" y="86.25" font-size="3.75" text-anchor="end" font-weight="400">22</text>
+<text x="77" y="86.25" font-size="3.75" text-anchor="end" font-weight="400">21</text>
+<text x="93.5" y="86.25" font-size="3.75" text-anchor="end" font-weight="400">20</text>
+<text x="110" y="86.25" font-size="3.75" text-anchor="end" font-weight="400">19</text>
+<text x="126.5" y="86.25" font-size="3.75" text-anchor="end" font-weight="400">18</text>
+<text x="143" y="86.25" font-size="3.75" text-anchor="end" font-weight="400">17</text>
+<text x="159.5" y="86.25" font-size="3.75" text-anchor="end" font-weight="400">16</text>
+<text x="44" y="105.5" font-size="3.75" text-anchor="end" font-weight="400">31</text>
+<text x="37.25" y="114.75" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="60.5" y="105.5" font-size="3.75" text-anchor="end" font-weight="400">30</text>
+<text x="53.75" y="114.75" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="77" y="105.5" font-size="3.75" text-anchor="end" font-weight="400">29</text>
+<text x="70.25" y="114.75" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="93.5" y="105.5" font-size="3.75" text-anchor="end" font-weight="400">28</text>
+<text x="86.75" y="114.75" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="110" y="105.5" font-size="3.75" text-anchor="end" font-weight="400">27</text>
+<text x="103.25" y="114.75" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="126.5" y="105.5" font-size="3.75" text-anchor="end" font-weight="400">26</text>
+<text x="119.75" y="114.75" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="143" y="105.5" font-size="3.75" text-anchor="end" font-weight="400">25</text>
+<text x="136.25" y="114.75" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="159.5" y="105.5" font-size="3.75" text-anchor="end" font-weight="400">24</text>
+<text x="152.75" y="114.75" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="44" y="124.75" font-size="3.75" text-anchor="end" font-weight="400">39</text>
+<text x="37.25" y="134" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="60.5" y="124.75" font-size="3.75" text-anchor="end" font-weight="400">38</text>
+<text x="53.75" y="134" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="77" y="124.75" font-size="3.75" text-anchor="end" font-weight="400">37</text>
+<text x="70.25" y="134" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="93.5" y="124.75" font-size="3.75" text-anchor="end" font-weight="400">36</text>
+<text x="86.75" y="134" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="110" y="124.75" font-size="3.75" text-anchor="end" font-weight="400">35</text>
+<text x="103.25" y="134" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="126.5" y="124.75" font-size="3.75" text-anchor="end" font-weight="400">34</text>
+<text x="119.75" y="134" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="143" y="124.75" font-size="3.75" text-anchor="end" font-weight="400">33</text>
+<text x="136.25" y="134" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="159.5" y="124.75" font-size="3.75" text-anchor="end" font-weight="400">32</text>
+<text x="152.75" y="134" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="44" y="144" font-size="3.75" text-anchor="end" font-weight="400">47</text>
+<text x="60.5" y="144" font-size="3.75" text-anchor="end" font-weight="400">46</text>
+<text x="77" y="144" font-size="3.75" text-anchor="end" font-weight="400">45</text>
+<text x="93.5" y="144" font-size="3.75" text-anchor="end" font-weight="400">44</text>
+<text x="110" y="144" font-size="3.75" text-anchor="end" font-weight="400">43</text>
+<text x="126.5" y="144" font-size="3.75" text-anchor="end" font-weight="400">42</text>
+<text x="143" y="144" font-size="3.75" text-anchor="end" font-weight="400">41</text>
+<text x="159.5" y="144" font-size="3.75" text-anchor="end" font-weight="400">40</text>
+<text x="152.75" y="153.25" font-size="6.75" text-anchor="middle" font-weight="700">A</text>
+<text x="44" y="163.25" font-size="3.75" text-anchor="end" font-weight="400">55</text>
+<text x="60.5" y="163.25" font-size="3.75" text-anchor="end" font-weight="400">54</text>
+<text x="77" y="163.25" font-size="3.75" text-anchor="end" font-weight="400">53</text>
+<text x="93.5" y="163.25" font-size="3.75" text-anchor="end" font-weight="400">52</text>
+<text x="110" y="163.25" font-size="3.75" text-anchor="end" font-weight="400">51</text>
+<text x="126.5" y="163.25" font-size="3.75" text-anchor="end" font-weight="400">50</text>
+<text x="143" y="163.25" font-size="3.75" text-anchor="end" font-weight="400">49</text>
+<text x="159.5" y="163.25" font-size="3.75" text-anchor="end" font-weight="400">48</text>
+<text x="44" y="182.5" font-size="3.75" text-anchor="end" font-weight="400">63</text>
+<text x="60.5" y="182.5" font-size="3.75" text-anchor="end" font-weight="400">62</text>
+<text x="77" y="182.5" font-size="3.75" text-anchor="end" font-weight="400">61</text>
+<text x="93.5" y="182.5" font-size="3.75" text-anchor="end" font-weight="400">60</text>
+<text x="110" y="182.5" font-size="3.75" text-anchor="end" font-weight="400">59</text>
+<text x="126.5" y="182.5" font-size="3.75" text-anchor="end" font-weight="400">58</text>
+<text x="143" y="182.5" font-size="3.75" text-anchor="end" font-weight="400">57</text>
+<text x="159.5" y="182.5" font-size="3.75" text-anchor="end" font-weight="400">56</text>
+<text x="14.5" y="211" font-size="4.75" text-anchor="start" font-weight="400">#   Rolling counter       Σ   Profile A checksum</text>
+<text x="14.5" y="223.25" font-size="4.5" text-anchor="start" font-weight="400">Received median   19.9 ms         p95   20.8 ms         Rate   50.1 Hz</text>
+<text x="173.5" y="36.5275" font-size="4.25" text-anchor="start" font-weight="700">KEY</text>
+<text x="189.75" y="36.5275" font-size="4.25" text-anchor="start" font-weight="700">FIELD</text>
+<text x="286" y="36.5275" font-size="4.25" text-anchor="start" font-weight="700">BITS</text>
+<text x="319.25" y="36.5275" font-size="4.25" text-anchor="start" font-weight="700">TYPE</text>
+<text x="338.75" y="36.5275" font-size="4.25" text-anchor="start" font-weight="700">SCALE</text>
+<text x="367" y="36.5275" font-size="4.25" text-anchor="start" font-weight="700">BASIS</text>
+<text x="173.5" y="46.7775" font-size="4.25" text-anchor="start" font-weight="400">A</text>
+<text x="189.75" y="46.7775" font-size="4.25" text-anchor="start" font-weight="400">Steering angle, degrees</text>
+<text x="286" y="46.7775" font-size="4.25" text-anchor="start" font-weight="400">24–40</text>
+<text x="319.25" y="46.7775" font-size="4.25" text-anchor="start" font-weight="400">S</text>
+<text x="338.75" y="46.7775" font-size="4.25" text-anchor="start" font-weight="400">-0.01</text>
+<text x="367" y="46.7775" font-size="4.25" text-anchor="start" font-weight="400">D</text>
+<text x="170.5" y="63.75" font-size="5.25" text-anchor="start" font-weight="700">RECEIVER REFERENCE</text>
+<text x="385" y="63.75" font-size="4.5" text-anchor="end" font-weight="400">Steering_2</text>
+<text x="173.5" y="76.0275" font-size="4.25" text-anchor="start" font-weight="700">KEY</text>
+<text x="190" y="76.0275" font-size="4.25" text-anchor="start" font-weight="700">DATABASE SIGNAL</text>
+<text x="276.25" y="76.0275" font-size="4.25" text-anchor="start" font-weight="700">OBSERVED RAW</text>
+<text x="173.5" y="86.2775" font-size="4.25" text-anchor="start" font-weight="400">A</text>
+<text x="190" y="86.2775" font-size="4.25" text-anchor="start" font-weight="400">Steering_Angle</text>
+<text x="276.25" y="86.2775" font-size="4.25" text-anchor="start" font-weight="400">27,626 distinct</text>
+<text x="170.5" y="209.75" font-size="4.5" text-anchor="start" font-weight="400">First sample delay, maximum   208.3 ms       /       Interval p99   29.6 ms</text>
+<text x="170.5" y="221.5" font-size="4.25" text-anchor="start" font-weight="400">Observed intervals include capture gaps and do not define receiver timeouts.</text>
+</g></svg>
