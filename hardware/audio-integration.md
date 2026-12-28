@@ -6,7 +6,10 @@
 
 **Application** — U.S. 2022 Outback Limited with factory Harman Kardon amplifier, CP1 HIGH navigation and telematics. This page describes the interfaces for a specific supported amplifier family. Channel plans are design examples. Vehicle-specific tuning, speaker compatibility and retained functions require independent checks on the installed equipment.
 
-**Mounting restriction.** The original amplifier harness is under the passenger seat. Subaru warns against placing an aftermarket amplifier there because of the passenger airbag system. The replacement example describes electrical connections only. See [front seat equipment](fitment.md#front-seat-equipment).
+> [!WARNING]
+> Subaru warns against installing non-genuine accessories, including aftermarket amplifiers, under the front passenger seat because they could interfere with the passenger airbag system. See the [2022 Outback owner’s manual, p. 88](https://cdn.dealereprocess.org/cdn/servicemanuals/subaru/2022-outback.pdf#page=94).
+
+The factory Harman Kardon amplifier and harness are under that seat. The replacement example below identifies the harness connections and DSP channels. Choose a separate mounting location and account for the cable length to the factory harness. See [front seat equipment](fitment.md#front-seat-equipment).
 
 ## Signal boundaries
 
