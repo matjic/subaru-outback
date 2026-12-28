@@ -1,0 +1,50 @@
+# 2022 Subaru Outback electrical and CAN reference
+
+Independent interface specification for the **U.S. Outback Limited 2.5 L CVT** with EyeSight, Denso CP1 HIGH navigation, Harman Kardon audio and telematics. Connector assignments use the non-Wilderness configuration. Optional equipment and variant differences are called out where known.
+
+**[CAN message index](can/inventory.md)** · **[Connector index](#connector-index)** · **[Signal values](can/values.md)** · **[Sources and applicability](sources.md)**
+
+## Connector index
+
+| Interface | Connector identifiers | Reference |
+|---|---|---|
+| Network gateway and diagnostic port | i88, i221 | [Seven vehicle networks, high/low pairs and module terminals](hardware/networks.md) |
+| EyeSight stereo camera | Rf21, Rf1, Rf2, i51, i52 | [Power, two CAN pairs and analog switch inputs](hardware/camera.md) |
+| Steering-wheel controls | Sg21, i95 | [Cruise and lane buttons](hardware/camera.md#steering-switch-connections) · [Media, phone and voice](hardware/cockpit.md) |
+| Cockpit electronics | i101, i102, i103 | [Power, network, camera and peripheral interfaces](hardware/cockpit.md) |
+| Instrument cluster and center screen | i97, Ad16, Ad11, Ad12 | [Physical links](hardware/cockpit.md#display-and-instrument-cluster) · [Display data](systems/displays.md) |
+| Amplifier and speakers | R81, R82 | [Input pairs, mute, output polarity and speaker resistance](hardware/audio.md) |
+| Telematics and microphones | i105, i106, Ad18 | [Audio and emergency voice paths](hardware/audio.md#dcm-and-microphone-paths) |
+| Console media port | i223, Ad51 | [USB and auxiliary audio](hardware/cockpit.md#instrument-panel-media-port) |
+| Rear camera | Db37, B79 if fitted | [Camera variants](hardware/cockpit.md#rear-camera-variants) |
+
+## CAN data
+
+The [receive specification](can/README.md) covers **58 unique identifiers** on two networks. Of those, **32 have 142 field definitions**. The remaining identifiers have timing and bus information only. The same number can occur on different networks with different data.
+
+| Data required | Primary report | Related references |
+|---|---|---|
+| Vehicle motion | [0x13A wheel speeds](can/motion.md#0x13a) | [0x139 pedal and speed](can/motion.md#0x139) |
+| Steering angle and torque | [0x119 feedback](can/motion.md#0x119) | [0x11A fine angle](can/motion.md#0x11a) · [Startup exception](can/relationships.md#steering) |
+| Gear and engine speed | [0x048 range](can/motion.md#0x048) | [0x040 engine and pedal](can/motion.md#0x040) |
+| Cruise switches and state | [0x146 buttons](can/cruise.md#0x146) · [0x240 state](can/cruise.md#0x240) | [0x241 target](can/cruise.md#0x241) · [0x321 presentation](can/eyesight.md#0x321) |
+| Brake and hold indications | [0x32B candidates](can/cruise.md#0x32b) | [AVH, electronic parking brake and cruise hold](can/relationships.md#brake-and-hold) |
+| Lane and warning data | [0x322 lane state](can/eyesight.md#0x322) · [0x323 center display](can/eyesight.md#0x323) | [Event and preference codes](can/values.md) |
+| Lighting, openings, climate and blind spots | [Body signals](can/body.md) | [Shared IDs](can/relationships.md#shared-identifiers) |
+| Navigation speed limit | [Internal display path](systems/displays.md#posted-speed-limit) | No confirmed numerical limit on the two camera networks |
+
+## Compatibility
+
+| Property | Specification |
+|---|---|
+| Platform | Sixth-generation Outback, model year 2022, U.S. market |
+| Powertrain | Naturally aspirated FB 2.5 L, continuously variable transmission |
+| Wheelbase | 2,745 mm. The related Legacy sedan has a different specification. |
+| Camera networks | Advanced Safety and Power Unit 1, Classical CAN at 500 kbit/s |
+| Center display | 11.6-inch CP1 HIGH with built-in navigation. [Software identification](systems/firmware.md) |
+| Audio | External eight-channel amplifier with a separate local communication pair |
+| Reference limits | Physical interface data and received signal interpretations. No command protocol, firmware files, software or installation instructions. |
+
+Pin numbers identify connector cavities, independent of viewing direction. Confirm the connector key, side and equipment variant before relying on a terminal assignment. A voltage listed for a service check does not establish safe accessory loading. Unverified CAN fields and timing statistics are unsuitable as sole inputs to safety decisions.
+
+This is an independent reference. Subaru and the equipment manufacturers have not approved or certified it.
