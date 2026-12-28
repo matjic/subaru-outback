@@ -4,6 +4,17 @@ Independent interface specification for the **U.S. Outback Limited 2.5 L CVT** w
 
 **[CAN message index](can/inventory.md)** · **[Connector index](#connector-index)** · **[Signal values](can/values.md)** · **[Sources and applicability](sources.md)**
 
+## Integration guides
+
+| Task | Start here | Check against |
+|---|---|---|
+| Build a vehicle state reader | [Signal selection, units and validity](can/vehicle-state.md) | [Decoder tests](can/README.md#isolated-decoding-examples) · [Startup and receive gaps](can/inventory.md#receive-interval-tails) |
+| Interpret driver inputs | [SET, RES, target memory and hold](can/cruise-states.md) | [Switch voltages](hardware/camera.md#passive-switch-voltages) · [Following range](can/relationships.md#following-range) |
+| Configure a vehicle model | [Geometry, mass, steering and tires](systems/vehicle.md) | [Motion and signed feedback](can/motion.md) |
+| Replace the factory amplifier | [Harness revisions, channel assignments and retained functions](hardware/audio-integration.md) | [Factory output terminals](hardware/audio.md#amplifier-outputs) · [Power distribution](hardware/power.md) |
+| Select speakers and an enclosure | [Mounting and clearance checks](hardware/fitment.md) | [Speaker service ranges](hardware/audio.md#amplifier-outputs) · [Cargo dimensions](systems/vehicle.md#cargo-installation-envelope) |
+| Integrate cabin accessories | [Fuses, sockets and ground locations](hardware/power.md) | [Climate sensors and seat heating](hardware/climate.md) · [Cockpit interfaces](hardware/cockpit.md) |
+
 ## Connector index
 
 | Interface | Connector identifiers | Reference |
@@ -39,11 +50,11 @@ Look up the **network and arbitration ID** together in the [message inventory](c
 |---|---|
 | Platform | Sixth-generation Outback, model year 2022, U.S. market |
 | Powertrain | Naturally aspirated FB 2.5 L, continuously variable transmission |
-| Wheelbase | 2,745 mm. The related Legacy sedan has a different specification. |
+| Chassis | [Outback dimensions and mass definitions](systems/vehicle.md#geometry-and-mass). The related Legacy sedan has different geometry. |
 | Camera networks | Advanced Safety and Power Unit 1 · [Receiver settings](can/README.md) |
 | Center display | 11.6-inch CP1 HIGH with built-in navigation. [Software identification](systems/firmware.md) |
 | Audio | [External amplifier](hardware/audio.md) with a separate local communication pair |
-| Reference limits | Physical interface data and received signal interpretations. No command protocol, firmware files, software or installation instructions. |
+| Reference limits | Received signals and hardware integration data. No validated actuation protocol, firmware files or executable software. |
 
 Pin numbers identify connector cavities, independent of viewing direction. Confirm the connector key, side and equipment variant before relying on a terminal assignment. A voltage listed for a service check does not establish safe accessory loading. Unverified CAN fields and timing statistics are unsuitable as sole inputs to safety decisions.
 

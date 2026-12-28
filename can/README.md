@@ -13,6 +13,9 @@ The rates are working receiver settings supported by 54,658 controller status sa
 
 | Reference | Contents |
 |---|---|
+| [Vehicle state](vehicle-state.md) | Which report to use, SI conversions, disagreement and stale data |
+| [Cruise transitions](cruise-states.md) | Main, target memory, SET and RES, following gap and hold |
+| [Receive interval tails](inventory.md#receive-interval-tails) | Startup delays, high percentiles, interruptions and repeats |
 | [Powertrain, steering and motion](motion.md) | Engine, transmission, steering feedback, wheel speeds and pedal signals |
 | [Cruise and braking](cruise.md) | Cruise switches, target, engagement, parking brake and hold states |
 | [EyeSight and instruments](eyesight.md) | Lane state, driver preferences, warnings, sonar and reverse braking |
@@ -34,6 +37,7 @@ The rates are working receiver settings supported by 54,658 controller status sa
 | U / S | Unsigned / signed two's complement. All listed offsets are zero. A negative scale reverses sign. |
 | Scale | Engineering value = raw integer × scale. A raw code, flag or bin has no implied physical unit. |
 | Observed | A set of values seen at the named network observation point. A single value is neither a default nor a list of all legal values. |
+| DBC | Message and signal names in the [referenced definitions](../sources.md#can-attribution). A dash indicates no direct mapping here. A partial match covers only part of the field. Use the documented width and units for comparisons. |
 | Basis D | Field definition from the [community database](../sources.md). Semantics can vary with model or equipment. |
 | Basis F | The cockpit software interprets this field. The software versions examined are listed under [firmware](../systems/firmware.md). |
 | Basis C | Candidate field inferred from timing or co-variation. Do not use to determine safe control state. |
@@ -69,13 +73,26 @@ The table associates messages with vehicle functions. The arbitration ID does no
 
 ## Isolated decoding examples
 
-Examples use individual fields rather than complete frames. They illustrate representation only. The rest of the message, source, integrity and freshness must be evaluated separately.
+Synthetic examples use partial payloads in wire order. Inputs include values outside observed operation. They illustrate representation only. The rest of the message, source, integrity and freshness must be evaluated separately.
 
 | Field | Input | Result |
 |---|---|---|
 | 0x002 angle | B0 = 0xFF, B1 = 0x9C | Big-endian signed −100, scaled to −10° |
 | 0x11A angle | Bits 24–40 contain 0x1FC18 | Signed 17-bit −1,000, scaled to +10° |
-| 0x13A right front | Extracted unsigned value 1,000 | 57 km/h, approximately 15.83 m/s |
-| 0x241 target | Low nibble of B6 = 0, B7 = 0x19 | 25 in display units. Flags in B6 do not contribute to the number. |
+| AS 0x119 startup | B4–B5 = 00 80 hex | Raw 0x8000. Flag [possible missing data](relationships.md#steering) before scaling. |
+| PU1 0x13A wheels | B1–B7 = 80 3E 98 08 2C A1 28 hex | FR, RR, RL, FL raw values 1,000, 1,100, 1,200, 1,300. Speeds 57.0, 62.7, 68.4, 74.1 km/h. Arithmetic mean 18.2083 m/s. |
+| 0x241 target | B6 = 0xC0, B7 = 0x19 | Main and engagement set, 25 in display units. Flags in B6 do not contribute to the number. |
 | 0x321 presentation | B5 = 0x19 with bit 35 set and bit 36 clear | Retained 25, no active presentation. Check 0x240 independently. |
 | 0x323 warning | B2 = 0x34 | Warning 3, pre-collision preference bit set, departure preference 0 |
+| AS 0x323 width check | B2 = 0xA4 | Warning raw 10, meaning unknown. A three-bit extraction would incorrectly return 2. |
+| PU1 0x221 near range | B4 = 0x01, B5 = 0xFF | Lead indication set, bit 37 clear. Preserve [unresolved range](relationships.md#following-range). |
+
+## Receiver sequence checks
+
+| Offline input | Expected result |
+|---|---|
+| Profile A counter 14, 15, 0, 1 with valid checksums | Continuous across wrap. A change to the high nibble of B1 does not affect the counter. |
+| Profile A counter 14, 0 with valid checksums | Discontinuity. The missing counter value alone cannot establish total losses or their cause. |
+| Correct length, one B7 bit inverted after checksum calculation on a profile A report | Integrity failure. Do not refresh the valid sample timestamp. |
+| PU1 goes silent while AS updates continue | Age PU1 signals independently. An AS cruise display update cannot refresh PU1 engagement. |
+| Valid inactive target followed by active cruise at the same target | Engagement edge with no target change. See [transition table](cruise-states.md#main-and-target-memory). |

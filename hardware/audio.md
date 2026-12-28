@@ -10,65 +10,92 @@
 | Electrical limits | Terminal identity and polarity do not specify permissible signal level, common-mode voltage, output topology, current capacity or active mute polarity. Speaker negative terminals have individual conductors. No common audio return is specified. |
 | Scope | The amplifier and telematics options determine the wiring. Generic cockpit terminal labels for unamplified cars do not identify the speaker endpoints on this configuration. |
 
+See [replacement amplifier connections](audio-integration.md#harness-tag-cross-reference), [supply distribution](power.md#auto-start-stop-and-audio-supplies) and [mechanical fit](fitment.md).
+
+## Harness identification
+
+| Harness connector | Location or mating connector | Cavity layout |
+|---|---|---|
+| R81 | Amplifier A, rear harness grid C-3 | 30 positions, rows 1–15 and 16–30 |
+| R82 | Amplifier B, rear harness grid C-3 | 24 positions, rows 1–12 and 13–24 |
+| R51 | i31, rear harness grid B-2 | 64 positions |
+| R52 | i32, rear harness grid B-3 | 48 positions |
+
+Each color belongs to the wire at the named end of a circuit. A slash separates conductors in signal order. For example, **3 red / 2 green** means red at cavity 3 and green at cavity 2. Use the molded cavity numbers or the matching service connector view. Looking into the opposite face reverses the apparent order. Colors repeat within the same plug.
+
 ## Cockpit to amplifier
 
-| Function | Cockpit terminals | Intermediate i32 ↔ R52 cavities | Amplifier terminals | Pair order |
-|---|---|---|---|---|
-| Left audio | i102 2 / 6 | 16 / 17 | R82 3 / 2 | + / − |
-| Right audio | i102 1 / 5 | 14 / 15 | R82 5 / 4 | + / − |
-| Interrupt audio | i103 2 / 6 | 35 / 34 | R82 15 / 14 | + / − |
-| Main audio shield | i103 4, shared shield reference | 18 | R82 6 | Shield |
-| Interrupt audio shield | i103 4, shared shield reference | 36 | R82 18 | Shield |
-| Local amplifier CAN | i101 14 / 15 | 32 / 33 | R82 8 / 7 | H / L |
-| Amplifier mute | i101 13 | 19 | R82 1 | Discrete line |
+| Function and order | Cockpit end | i32 ↔ R52 cavities | R82 amplifier end |
+|---|---|---|---|
+| Left audio + / − | i102 2 white / 6 black | 16 / 17 | 3 red / 2 green |
+| Right audio + / − | i102 1 red / 5 green | 14 / 15 | 5 black / 4 white |
+| Interrupt audio + / − | i103 2 white / 6 orange | 35 / 34 | 15 green / 14 red |
+| Main audio shield | i103 4 | 18 | 6 |
+| Interrupt audio shield | i103 4 | 36 | 18 |
+| Local amplifier CAN H / L | i101 14 blue / 15 brown | 32 / 33 | 8 white / 7 violet |
+| Amplifier mute | i101 13 black | 19 | 1 brown |
 
-| Related interface | Distinction |
+| Interface | Interpretation |
 |---|---|
-| Vehicle E/C CAN | i101 30 / 31 (H / L). Separate from the local amplifier pair. The vehicle CAN message catalog does not establish the amplifier protocol. |
+| Local CAN | The wiring sheet labels this pair TX+ / TX−. The cockpit and amplifier terminal tables identify CAN. Vehicle E/C CAN uses i101 30 / 31 (H / L). The vehicle CAN message catalog does not establish the amplifier protocol. |
+| Shields | Both terminate at i103 4 on the cockpit side. Each audio input has its own negative conductor. |
 | Audio routing | Two main inputs and a separate interrupt input feed eight output pairs. The wiring does not specify the DSP matrix, gain, crossover points, equalization, channel delay or the destination of each individual prompt. |
-| R82 unused in this configuration | 9–11, 13, 16–17 have no assigned function in the amplifier terminal list. |
+| Unassigned cavities | The amplifier terminal table leaves R81 2, 4–7, 17, 19–22 and R82 9–11, 13, 16–17, 19–24 unassigned. No electrical rating is established for these positions. |
 
 ## Supply and ground
 
-| Terminal | Circuit | Reference condition |
-|---|---|---|
-| R81 1 | Battery supply via R52 ↔ i32 cavity 11 | Battery voltage continuously |
-| R81 16 | Second battery supply via R52 ↔ i32 cavity 12 | Battery voltage continuously |
-| R81 3 and 18 | Power grounds to GB3 | 0 V relative to chassis |
-| R82 12 | Accessory supply via R52 ↔ i32 cavity 31 | 11–15 V with ACC on |
-| R81 2, 4–7, 17, 19–22 | No assigned function in the amplifier terminal list | No electrical rating established |
+| Amplifier end | R52 ↔ i32 cavity | Circuit on vehicle side | Reference condition to chassis |
+|---|---|---|---|
+| R81 1 beige | 11 | Battery feed, light green | Battery voltage continuously |
+| R81 16 blue | 12 | Second battery feed, pink | Battery voltage continuously |
+| R81 3 black and 18 black | — | Both terminate at GB3 | 0 V |
+| R82 12 light green | 31 | ACC, yellow | 11–15 V with ACC on |
 
 ## Amplifier outputs
 
-| Load | R81 + / − | Intermediate pair(s) + / − | Speaker connector + / − | DC resistance at speaker |
+| Load | R81 + / − | Intermediate cavities + / − | Speaker end + / − | DC resistance at speaker |
 |---|---|---|---|---:|
-| LH dash corner | 13 / 28 | R51 ↔ i31 3 / 4, then DCM | i198 4 / 3 | 3.05–4.65 Ω |
-| RH dash corner | 9 / 24 | R51 ↔ i31 1 / 2, then DCM | i197 4 / 3 | 3.05–4.65 Ω |
-| Dash center | 10 / 25 | R52 ↔ i32 5 / 6 | i196 **2 / 1** | 6.16–9.24 Ω |
-| LH front door | 11 / 26 | R52 ↔ i32 3 / 4, then i30 ↔ Df12 5 / 6 | Df58 1 / 2 | 4.0–6.0 Ω |
-| RH front door | 12 / 27 | R52 ↔ i32 1 / 2, then i29 ↔ Df11 3 / 4 | Df57 1 / 2 | 4.0–6.0 Ω |
-| LH rear door | 14 / 29 | R60 ↔ L21 1 / 2, then L56 ↔ Dr2 12 / 6 | Dr46 1 / 2 | 2.6–4.4 Ω |
-| RH rear door | 15 / 30 | R56 ↔ Dr1 12 / 6 | Dr45 1 / 2 | 2.6–4.4 Ω |
-| LH cargo woofer | 8 / 23 | R60 ↔ L21 5 / 6 | L135 1 / 2 | 2.75–4.75 Ω |
+| LH dash corner | 13 brown / 28 gray | R51 ↔ i31 3 / 4, then [DCM](#dcm-and-microphone-paths) | i198 4 blue / 3 pink | 3.05–4.65 Ω |
+| RH dash corner | 9 pink / 24 violet | R51 ↔ i31 1 / 2, then DCM | i197 4 light green / 3 brown | 3.05–4.65 Ω |
+| Dash center | 10 blue / 25 beige | R52 ↔ i32 5 / 6 | i196 **2 light green / 1 yellow** | 6.16–9.24 Ω |
+| LH front door | 11 light green / 26 blue | R52 ↔ i32 3 / 4, then i30 ↔ Df12 5 / 6 | Df58 1 violet / 2 gray | 4.0–6.0 Ω |
+| RH front door | 12 brown / 27 pink | R52 ↔ i32 1 / 2, then i29 ↔ Df11 3 / 4 | Df57 1 violet / 2 gray | 4.0–6.0 Ω |
+| LH rear door | 14 sky blue / 29 green | R60 ↔ L21 1 / 2, then L56 ↔ Dr2 12 / 6 | Dr46 1 brown / 2 white | 2.6–4.4 Ω |
+| RH rear door | 15 white / 30 red | R56 ↔ Dr1 12 / 6 | Dr45 1 brown / 2 white | 2.6–4.4 Ω |
+| LH cargo woofer | 8 sky blue / 23 red | R60 ↔ L21 5 / 6 | L135 1 sky blue / 2 red | 2.75–4.75 Ω |
 
-| Interpretation | Constraint |
+| Identification | Interpretation |
 |---|---|
-| DC resistance | Service range for the individual speaker assembly at the listed terminals. Nominal AC impedance and minimum allowable amplifier load cannot be derived from this range alone. |
-| Polarity | The center speaker uses terminal 2 for positive. The door speakers and cargo woofer use terminal 1 for positive. Wire colors can change across inline connectors. |
-| Dash corners | Both channels pass through the DCM. A resistance measurement from the amplifier end can include other circuitry. |
+| R81 pair alignment | Add 15 to the positive cavity number to identify the matching negative cavity. The two positions share a column in the service connector view. |
+| Front door body wiring | Between i32 and the door junction, LH uses violet / gray and RH uses blue / white. Both door harnesses use violet / gray at the speakers. |
+| Rear door body wiring | LH retains sky blue / green through L21 to L56. RH uses white / red to R56. Both door harnesses use brown / white at the speakers. |
+| DC resistance | Service range for the individual speaker assembly at the listed terminals. Nominal AC impedance and minimum allowable amplifier load cannot be derived from this range alone. A reading from R81 can include the DCM on the corner channels. |
 
 ## DCM and microphone paths
 
-| Function | Input or upstream connection | DCM terminals | Output or downstream connection |
+The DCM can request cockpit mute and use the corner speakers and microphone for emergency calls. Each corner has separate input and output terminals on i106. The center channel runs directly from the amplifier through the harness junction.
+
+| Dash circuit | From i31 to DCM input + / − | DCM output + / − | Speaker + / − |
 |---|---|---|---|
-| LH corner + / − | R81 13 / 28 | i106 input 9 / 1, output 10 / 2 | i198 4 / 3 |
-| RH corner + / − | R81 9 / 24 | i106 input 11 / 3, output 12 / 4 | i197 4 / 3 |
-| Telematics mute | DCM mute output | i105 19 | Cockpit i101 38, distinct from amplifier mute at i101 13 |
-| Microphone 1, signal / return | Roof junction Rf3 ↔ Rf11 7 / 16, then Rf2 ↔ i52 3 / 4 | i106 input 6 / 14, output 5 / 13 | Cockpit i101 17 / 18 |
-| Microphone supply | DCM microphone supply | i106 8, labeled 5 V | Rf2 ↔ i52 5, then Rf3 ↔ Rf11 5 |
-| Microphone 2, signal / return / detect | Rf3 ↔ Rf11 6 / 15 / 14, then Rf2 ↔ i52 14 / 15 / 13 | Direct to cockpit | i101 20 / 21 / 19 |
-| DCM USB, VBUS / ground / D+ / D− | Cockpit Ad1 2 / 1 / 3 / 4 | Ad18 3 / 2 / 1 / 4 | Dedicated cockpit–DCM link |
-| Emergency voice function | The DCM can request cockpit mute and use the dash-corner speaker paths and microphone. | Both left and right output paths are relevant. | There is no documented direct amplifier-to-corner bypass in this configuration. |
+| LH | i106 9 green / 1 orange | i106 10 blue / 2 pink | i198 4 / 3 |
+| RH | i106 11 red / 3 yellow | i106 12 light green / 4 brown | i197 4 / 3 |
+
+**Amplified variant without telematics.** The separate factory harness drawing carries green / orange directly from i31 to i198 4 / 3 and red / yellow to i197 4 / 3. The telematics-equipped harness above routes those colors to the DCM inputs.
+
+| Function | Source | Destination |
+|---|---|---|
+| Telematics mute | i105 19 light green | Cockpit i101 38 light green, distinct from amplifier mute at i101 13 |
+| Microphone 1 signal / return to cockpit | DCM i106 5 green / 13 orange | Cockpit i101 17 green / 18 orange |
+| DCM USB, VBUS / ground / D+ / D− | Cockpit Ad1 2 red / 1 black / 3 green / 4 white | DCM Ad18 3 red / 2 black / 1 green / 4 white |
+
+| Roof circuit | Microphone side color | Rf3 ↔ Rf11 cavity | Between junctions | Rf2 ↔ i52 cavity | Module end |
+|---|---|---|---|---|---|
+| Mic 1 signal | White | 7 | Green | 3 | DCM i106 6 violet |
+| Mic 1 return | Black | 16 | Red | 4 | DCM i106 14 sky blue |
+| Mic 1 supply from DCM | Red | 5 | Yellow | 5 | DCM i106 8 gray, labeled 5 V |
+| Mic 2 signal | Blue | 6 | Pink | 14 | Cockpit i101 20 blue |
+| Mic 2 return | Yellow | 15 | Blue | 15 | Cockpit i101 21 red |
+| Mic 2 detect | Green | 14 | Light green | 13 | Cockpit i101 19 white |
 
 ## Mechanical and acoustic reference
 
@@ -85,7 +112,8 @@
 | Source | Scope |
 |---|---|
 | [Subaru Technical Information System](https://techinfo.subaru.com/), 2022 G2610BE rev. 037, Wiring System, Audio and Navigation, WI-89151 through WI-89155 | Amplified vehicle with telematics, terminal polarity, inline connectors and local CAN distinction |
-| Same publication, Cockpit Control Diagnostics, electrical terminal references for i101, R81 and R82 | Supply conditions, amplifier signals and unused cavities |
+| Same publication, Wiring System, Audio and Navigation WI-89148 and rear harness connector list (Wiring System PDF p. 469) | Amplified variant without telematics and harness grid locations |
+| Same publication, Cockpit Control Diagnostics, electrical terminal references for i101, R81 and R82 (amplifier ET-11212, pp. 18–20) | Supply conditions, amplifier signals and unused cavities |
 | Same publication, Entertainment and Monitoring, front and rear speaker inspection and Outback woofer inspection, ET-11209 for mounting | DC ranges and enclosure location |
 | Subaru 2020 Legacy/Outback platform technical introduction, printed pp. 12-6 and 12-55 | Nominal Harman Kardon component sizes and emergency call routing |
 | [2022 Outback Limited speaker catalog](https://www.subarupartsdeal.com/parts-list/2022-subaru-outback--2_5l_h4-limited/body_electronics/audio_parts_speaker.html?diagram=B16-862-03) · [Crutchfield Outback equipment overview](https://www.crutchfield.com/learn/2020-2025-subaru-outback.html) | Assembly identification and mounting context |

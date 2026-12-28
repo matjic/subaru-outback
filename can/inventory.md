@@ -100,3 +100,44 @@ The AS rows use the side with more observations for each ID. The first and secon
 | 0x6BB | Unassigned | 6 | 4,653 | 0.8 | 1200.0 | 1200.8 | A | 6 |
 
 0x24B and 0x6B6 were sparse. Their presence does not establish a periodic factory source. The angle-request definition 0x124 found in other Subaru references was absent here. A shared platform name alone is insufficient to select a decoder.
+
+## Receive interval tails
+
+The selected network for each signal matches its field definition. Period percentiles include acquisition, batching and gaps, without crossing capture boundaries. **First** is the longest delay to the first sample from the first recorded receive batch across captures. It does not measure ignition-to-ready time. **Max** includes gaps early in a capture. **Repeat** counts adjacent samples with an unchanged counter, including possible wraps during gaps. Intervals are milliseconds.
+
+| Report | Network | First | p99 | p99.9 | Max | Repeat |
+|---|---|---:|---:|---:|---:|---:|
+| [0x002](motion.md#0x002) | AS vehicle | 109.1 | 19.5 | 20.4 | 45.4 | 0 |
+| [0x040](motion.md#0x040) | AS vehicle | 49.1 | 19.5 | 20.5 | 35.9 | 0 |
+| [0x048](motion.md#0x048) | AS vehicle | 168.7 | 19.4 | 20.4 | 35.9 | 0 |
+| [0x049](motion.md#0x049) | PU1 | 168.7 | 19.3 | 20.4 | 2241.7 | 1 |
+| [0x118](motion.md#0x118) | PU1 | 198.4 | 29.7 | 30.3 | 2245.8 | 4 |
+| [0x119](motion.md#0x119) | AS vehicle | 208.3 | 29.6 | 30.3 | 45.4 | 0 |
+| [0x11A](motion.md#0x11a) | AS vehicle | 208.3 | 29.6 | 30.3 | 47.7 | 0 |
+| [0x121](eyesight.md#0x121) | AS camera | 168.7 | 21.1 | 30.1 | 45.4 | 0 |
+| [0x122](eyesight.md#0x122) | AS camera | 168.7 | 21.1 | 30.1 | 45.4 | 0 |
+| [0x138](motion.md#0x138) | PU1 | 128.7 | 29.3 | 30.4 | 2266.2 | 2 |
+| [0x139](motion.md#0x139) | PU1 | 128.7 | 29.3 | 30.3 | 2266.2 | 2 |
+| [0x13A](motion.md#0x13a) | PU1 | 128.7 | 29.2 | 30.2 | 2266.2 | 2 |
+| [0x13B](motion.md#0x13b) | PU1 | 128.7 | 29.0 | 30.2 | 2266.2 | 2 |
+| [0x13C](motion.md#0x13c) | PU1 | 128.7 | 25.8 | 30.2 | 2266.2 | 2 |
+| [0x146](cruise.md#0x146) | PU1 | 49.1 | 29.5 | 30.3 | 2266.2 | 3 |
+| [0x174](motion.md#0x174) | AS vehicle | 168.7 | 29.8 | 30.3 | 43.8 | 0 |
+| [0x220](cruise.md#0x220) | PU1 | 198.4 | 51.1 | 60.1 | 2305.9 | 0 |
+| [0x221](cruise.md#0x221) | PU1 | 198.4 | 59.3 | 60.3 | 2305.9 | 0 |
+| [0x222](cruise.md#0x222) | PU1 | 208.3 | 59.6 | 60.5 | 2305.9 | 0 |
+| [0x228](body.md#0x228) | AS vehicle | 688.8 | 70.3 | 70.9 | 126.4 | 0 |
+| [0x22A](eyesight.md#0x22a) | AS camera | 198.4 | 59.9 | 60.4 | 103.4 | 0 |
+| [0x240](cruise.md#0x240) | PU1 | 88.9 | 59.9 | 60.6 | 2305.0 | 0 |
+| [0x241](cruise.md#0x241) | PU1 | 88.9 | 59.9 | 60.6 | 2305.0 | 0 |
+| [0x2D2](body.md#0x2d2) | PU1 | 208.3 | 39.6 | 40.3 | 2257.0 | 0 |
+| [0x321](eyesight.md#0x321) | AS camera | 249.5 | 101.2 | 110.0 | 201.7 | 0 |
+| [0x322](eyesight.md#0x322) | AS camera | 258.4 | 106.8 | 110.0 | 201.7 | 0 |
+| [0x323](eyesight.md#0x323) | AS camera | 258.4 | 109.3 | 110.3 | 201.7 | 0 |
+| [0x325](eyesight.md#0x325) | AS camera | 198.4 | 103.1 | 110.2 | 202.0 | 0 |
+| [0x32B](cruise.md#0x32b) | PU1 | 69.9 | 109.7 | 110.6 | 2375.0 | 0 |
+| [0x390](body.md#0x390) | AS vehicle | 149.0 | 110.4 | 110.8 | 197.1 | 0 |
+| [0x3AC](body.md#0x3ac) | AS vehicle | 138.8 | 109.4 | 110.3 | 202.1 | 0 |
+| [0x68D](body.md#0x68d) | AS vehicle | 1188.8 | 1210.2 | 1210.7 | 1210.9 | 0 |
+
+Advanced Safety traffic continued across early gaps in the PU1 recording. In five captures, gaps longer than two seconds affected the PU1 channel as a whole. The cause is unknown. A missing network and a missing individual message need separate indications. Keep per-network health, per-message age and sequence continuity independent. None of these observations specifies a safe control timeout.

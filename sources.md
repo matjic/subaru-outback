@@ -11,6 +11,10 @@
 | Cockpit software and module reports | Component combinations, signal widths consumed by the cockpit, display states and preferences | Cockpit interpretation cannot establish the upstream ECU's complete protocol or what is physically visible. |
 | Community CAN definitions | Candidate field names, layouts, scales and code meanings | Database labels can be incomplete or misleading. Model-specific exceptions are called out alongside the signals. |
 
+## Installation references
+
+The [amplifier interface](hardware/audio-integration.md) lists application guides by harness revision. The [mechanical fit tables](hardware/fitment.md) distinguish product dimensions from vehicle clearances. Manufacturer specifications apply to the named products. Example channel assignments and packaging calculations require verification on the actual installation.
+
 ## Factory documentation
 
 The model-year locator is [Subaru Technical Information System](https://techinfo.subaru.com/), U.S. 2022 Legacy/Outback publication G2610BE revision 037. Some material requires a subscription. Shared chapters use the Legacy name. Body-specific branches and the FB engine configuration matter.

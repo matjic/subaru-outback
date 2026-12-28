@@ -6,65 +6,65 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 ## 0x228
 
-**Adjacent and approaching traffic** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
+**Adjacent and approaching traffic** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **BSD_RCTA**
 
-| Signal | Bits | Width | Type | Scale | Observed raw | Basis |
-|---|---|---:|---|---:|---|---|
-| Adjacent right | 48 | 1 | U | 1 | 0, 1 | D |
-| Adjacent left | 49 | 1 | U | 1 | 0, 1 | D |
-| Approaching right | 58 | 1 | U | 1 | 0, 1 | D |
-| Approaching left | 59 | 1 | U | 1 | 0, 1 | D |
+| Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
+|---|---|---:|---|---:|---|---|---|
+| Adjacent right | 48 | 1 | U | 1 | 0, 1 | D | R_ADJACENT |
+| Adjacent left | 49 | 1 | U | 1 | 0, 1 | D | L_ADJACENT |
+| Approaching right | 58 | 1 | U | 1 | 0, 1 | D | R_APPROACHING |
+| Approaching left | 59 | 1 | U | 1 | 0, 1 | D | L_APPROACHING |
 
 ## 0x2D2
 
-**Air conditioning** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
+**Air conditioning** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **AC_State**
 
-| Signal | Bits | Width | Type | Scale | Observed raw | Basis |
-|---|---|---:|---|---:|---|---|
-| A/C field | 24–25 | 2 | U | 1 | 0, 3 | D |
-| Climate mode code | 37–39 | 3 | U | 1 | 0, 1, 2, 3, 4, 5, 6 | D |
+| Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
+|---|---|---:|---|---:|---|---|---|
+| A/C field | 24–25 | 2 | U | 1 | 0, 3 | D | AC_ON |
+| Climate mode code | 37–39 | 3 | U | 1 | 0, 1, 2, 3, 4, 5, 6 | D | AC_Mode |
 
 The A/C field is two bits wide. Both bits changed together. Codes 1 and 2 remain unclassified. Neither the mode code nor the A/C field confirms compressor operation, cabin temperature or blower speed.
 
 ## 0x390
 
-**Instrument indicators** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
+**Instrument indicators** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **Dashlights**
 
-| Signal | Bits | Width | Type | Scale | Observed raw | Basis |
-|---|---|---:|---|---:|---|---|
-| Display units | 24 | 1 | U | 1 | 1 | D |
-| Ice indicator candidate | 32–33 | 2 | U | 1 | 0, 1, 2, 3 | D |
-| Front left belt indication | 48 | 1 | U | 1 | 0, 1 | D |
-| Left indicator | 50 | 1 | U | 1 | 0, 1 | D |
-| Right indicator | 51 | 1 | U | 1 | 0, 1 | D |
-| Stop/start indicator | 54 | 1 | U | 1 | 0 | D |
+| Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
+|---|---|---:|---|---:|---|---|---|
+| Display units | 24 | 1 | U | 1 | 1 | D | UNITS |
+| Ice indicator candidate | 32–33 | 2 | U | 1 | 0, 1, 2, 3 | D | ICY_ROAD |
+| Front left belt indication | 48 | 1 | U | 1 | 0, 1 | D | SEATBELT_FL |
+| Left indicator | 50 | 1 | U | 1 | 0, 1 | D | LEFT_BLINKER |
+| Right indicator | 51 | 1 | U | 1 | 0, 1 | D | RIGHT_BLINKER |
+| Stop/start indicator | 54 | 1 | U | 1 | 0 | D | STOP_START |
 
 Units code 1 coincides with mph. The ice field used all four encodings. Code 0 is unresolved and the proposed other three labels require independent confirmation. The two indicator fields describe reported flashes rather than the position of the lever.
 
 ## 0x3AC
 
-**Openings and lighting** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
+**Openings and lighting** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **BodyInfo**
 
-| Signal | Bits | Width | Type | Scale | Observed raw | Basis |
-|---|---|---:|---|---:|---|---|
-| Front left door open | 32 | 1 | U | 1 | 0 | D |
-| Front right door open | 33 | 1 | U | 1 | 0 | D |
-| Rear left door open | 34 | 1 | U | 1 | 0 | D |
-| Rear right door open | 35 | 1 | U | 1 | 0 | D |
-| Liftgate open | 36 | 1 | U | 1 | 0 | D |
-| Body brake indication | 54 | 1 | U | 1 | 0, 1 | D |
-| Instrument button lighting | 56 | 1 | U | 1 | 0, 1 | D |
-| Low beams | 57 | 1 | U | 1 | 0, 1 | D |
-| High beams | 58 | 1 | U | 1 | 0 | D |
-| Fog lamps | 60 | 1 | U | 1 | 0 | D |
-| Wiper indication | 62 | 1 | U | 1 | 0, 1 | D |
+| Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
+|---|---|---:|---|---:|---|---|---|
+| Front left door open | 32 | 1 | U | 1 | 0 | D | DOOR_OPEN_FL |
+| Front right door open | 33 | 1 | U | 1 | 0 | D | DOOR_OPEN_FR |
+| Rear left door open | 34 | 1 | U | 1 | 0 | D | DOOR_OPEN_RL |
+| Rear right door open | 35 | 1 | U | 1 | 0 | D | DOOR_OPEN_RR |
+| Liftgate open | 36 | 1 | U | 1 | 0 | D | DOOR_OPEN_TRUNK |
+| Body brake indication | 54 | 1 | U | 1 | 0, 1 | D | BRAKE |
+| Instrument button lighting | 56 | 1 | U | 1 | 0, 1 | D | DASH_BTN_LIGHTS |
+| Low beams | 57 | 1 | U | 1 | 0, 1 | D | LOWBEAM |
+| High beams | 58 | 1 | U | 1 | 0 | D | HIGHBEAM |
+| Fog lamps | 60 | 1 | U | 1 | 0 | D | FOG_LIGHTS |
+| Wiper indication | 62 | 1 | U | 1 | 0, 1 | D | WIPERS |
 
 All five opening bits stayed clear. The independent door mappings and liftgate polarity therefore remain database assignments. Wiper and lamp indications do not encode switch detents or wipe intervals here.
 
 ## 0x68D
 
-**Secondary units report** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
+**Secondary units report** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **Dash_State**
 
-| Signal | Bits | Width | Type | Scale | Observed raw | Basis |
-|---|---|---:|---|---:|---|---|
-| Units candidate | 29–31 | 3 | U | 1 | 1 | D |
+| Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
+|---|---|---:|---|---:|---|---|---|
+| Units candidate | 29–31 | 3 | U | 1 | 1 | D | Units |

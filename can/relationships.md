@@ -26,7 +26,27 @@ For 2,013 pairs the engagement bit was high and the active presentation bit was 
 
 SET and RES are contextual. While moving with active adaptive cruise on the mph configuration, short adjustments generally select the next five-mph boundary. A held switch can step in one-mph increments. Re-engagement, minimum speed and hold can produce different outcomes. A switch report does not guarantee a numerical change. For 87 matched SET/RES transitions the 0x221 report preceded 0x146 by 9.2–40.6 ms. This describes receive timing, not physical switch latency.
 
+## Following range
+
+These counts compare fields **within each frame**. The lead indication in [PU1 0x221](cruise.md#0x221) varies independently enough that it cannot substitute for bit 37 when interpreting B5.
+
+| Bit 37 | B5 raw | Lead bit 32 clear | Lead bit 32 set |
+|---|---|---:|---:|
+| 0 | 255 only | 78,024 | 14,184 |
+| 1 | 38 through 254 | 9,030 | 7,798 |
+
+Treat 255 as an unresolved range indication. Applying the nominal scale would display about five metres even when the field may be saturated or unavailable. No zero occurred. The pairing supports a candidate range flag but leaves physical accuracy, saturation behavior and the meaning of zero unresolved.
+
+In [AS 0x321](eyesight.md#0x321), far bin 15 appeared in 22,969 reports, all with following bit 52 clear. Bin 0 appeared with bit 52 clear in 2,720 reports and set in 444. Preserve range bin, following indication and [driver gap selection](cruise-states.md#following-distance) separately. The two networks do not establish a continuous distance scale.
+
 ## Brake and hold
+
+| Same-frame comparison | Observations | Receiver implication |
+|---|---|---|
+| [PU1 0x13C](motion.md#0x13c) assistance bit 58 and switch bit 62 | Neither 177,990 · assistance only 27,562 · switch only 66,479 · both 548 | Allow simultaneous indications. Keep driver switch and assistance separate. |
+| [PU1 0x220](cruise.md#0x220) bit 38 and nonzero pressure demand | Both true 11,241 · both false 97,796 · no disagreement | Demand counts do not measure hydraulic pressure. Emergency braking state stayed zero. |
+| [AS 0x321](eyesight.md#0x321) pre-collision and departure warning off bits 12 and 13 | Both clear 54,795 · both set 176 | These observations cannot verify the two off indications independently. |
+
 
 | Relationship | Agreement or coverage | Limit |
 |---|---:|---|
