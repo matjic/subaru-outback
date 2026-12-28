@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
 <title>Audison AF M8.14 bit housing envelope</title>
-<desc>Third-angle orthographic projections from the STEP solid. Length 240 mm, width 156 mm and height 47 mm. Amplifier only. Fit under the seat remains unverified.</desc>
+<desc>Third-angle orthographic projections from the STEP solid. Length 240 mm, width 156 mm and height 47 mm. Amplifier only. No mounting site specified.</desc>
 <rect width="297" height="210" fill="white"/>
 <g font-family="Arial, Helvetica, sans-serif" fill="#000">
 <rect x="6" y="6" width="285" height="198" fill="none" stroke="#000" stroke-width=".32"/>
@@ -62,7 +62,7 @@
 <text x="252" y="201.2" font-size="3" text-anchor="middle" font-weight="400" transform="rotate(0 252 201.2)">mm</text>
 <text x="277" y="201.2" font-size="3" text-anchor="middle" font-weight="400" transform="rotate(0 277 201.2)">A4</text>
 <text x="13" y="180" font-size="3.4" text-anchor="start" font-weight="700" transform="rotate(0 13 180)">CLEARANCE CHECK</text>
-<text x="13" y="186.0" font-size="3.05" text-anchor="start" font-weight="400" transform="rotate(0 13 186.0)">Nominal housing dimensions. Seat clearance is unverified.</text>
+<text x="13" y="186.0" font-size="3.05" text-anchor="start" font-weight="400" transform="rotate(0 13 186.0)">Nominal housing dimensions. No mounting site specified.</text>
 <text x="13" y="191.7" font-size="3.05" text-anchor="start" font-weight="400" transform="rotate(0 13 191.7)">Allow for the mount, ventilation, plugs and cable bends.</text>
-<text x="13" y="197.4" font-size="3.05" text-anchor="start" font-weight="400" transform="rotate(0 13 197.4)">Check the full seat travel. Do not scale the drawing.</text>
+<text x="13" y="197.4" font-size="3.05" text-anchor="start" font-weight="400" transform="rotate(0 13 197.4)">Keep clear of front seats. Do not scale the drawing.</text>
 </g></svg>

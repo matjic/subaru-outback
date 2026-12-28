@@ -46,7 +46,7 @@ The rates are working receiver settings supported by 54,658 controller status sa
 
 ## Integrity
 
-**Profile A** applies only to marked rows in the [inventory](inventory.md). B0 is the low eight bits of the sum of the two numerical ID bytes and B1 through B7. This is a payload check separate from the CAN link CRC. The low nibble of B1 generally advances modulo 16. Its upper nibble may contain application data. See [inventory coverage](inventory.md#coverage) for match counts. Counter continuity is measured separately.
+**SUM** is the additive checksum shown in the payload maps. The [inventory](inventory.md) calls this rule **Profile A**. The letter belongs to the profile column. Field keys F01, F02 and so on restart on each map. B0 is the low eight bits of the sum of the two numerical ID bytes and B1 through B7. This is a payload check separate from the CAN link CRC. **CTR**, the rolling counter in the low nibble of B1, generally advances modulo 16. Its upper nibble may contain application data. See [inventory coverage](inventory.md#coverage) for match counts. Counter continuity is measured separately.
 
 **0x002** uses an alternate layout. Its three-bit counter occupies B3 bits 1–3. The normal B0 rule would discard valid angle samples. Other unmarked IDs have no integrity convention established here.
 

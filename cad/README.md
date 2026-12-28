@@ -2,7 +2,7 @@
 
 # Amplifier clearance model
 
-[Audison AF M8.14 bit envelope (STEP)](audison-af-m8-14-bit-envelope.step) represents the amplifier as a single rectangular solid for an initial space check under the front passenger seat. The [manufacturer dimensions](https://audison.com/product/af-m8-14-bit/) define the overall size. No Outback seat position or mounting orientation is assumed.
+[Audison AF M8.14 bit envelope (STEP)](audison-af-m8-14-bit-envelope.step) represents the amplifier as a single rectangular solid for equipment packaging. The [manufacturer dimensions](https://audison.com/product/af-m8-14-bit/) define the overall size. No installation location is specified. Subaru warns against aftermarket amplifiers under the passenger seat. See [front seat restrictions](../hardware/fitment.md#front-seat-equipment).
 
 [Editable FreeCAD model](audison-af-m8-14-bit-envelope.FCStd) · [Dimensioned A4 drawing](audison-af-m8-14-bit-envelope.svg)
 
@@ -16,7 +16,7 @@ The FreeCAD document contains one parametric box. Its Length, Width and Height p
 | Y | 0 to 156 | Short side |
 | Z | 0 to 47 | Height above the base plane |
 
-Import the STEP file in millimetres. The origin is a lower corner. Place the base plane at the proposed support height, including plate and standoff thickness. Compare the envelope with the seat throughout its full range of travel.
+Import the STEP file in millimetres. The origin is a lower corner. Place the base plane at the proposed support height, including plate and standoff thickness.
 
 The model omits mounting features and cable geometry. Reserve additional room for ventilation, connector insertion, wire bends and service access. Check floor ducts, occupant sensors and restraint wiring separately. Vehicle clearance remains unverified.
 

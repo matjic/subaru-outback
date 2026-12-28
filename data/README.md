@@ -16,7 +16,7 @@ U.S. 2022 Outback Limited 2.5 L with EyeSight, CP1 HIGH, Harman Kardon and telem
 | Accessory power | [Fuses](fuses.csv), [Sockets](sockets.csv), [Converters](converters.csv), [Control circuits](control-circuits.csv), [Grounds](grounds.csv) |
 | HVAC | [Climate sensors](climate-sensors.csv), [Air doors](air-doors.csv) |
 | Vehicle | [Geometry](geometry.csv), [Chassis](chassis.csv), [Powertrain](powertrain.csv), [CVT ratios](cvt-ratios.csv), [Cargo](cargo.csv) |
-| Audio fit | [Factory sizes](factory-sizes.csv), [Woofer candidates](woofer-candidates.csv), [Enclosures](enclosures.csv), [Cabin fit](cabin-fit.csv) |
+| Audio fit | [Factory sizes](factory-sizes.csv), [Woofer candidates](woofer-candidates.csv), [Enclosures](enclosures.csv), [Cabin fit](cabin-fit.csv), [Front seat equipment](front-seats.csv) |
 
 ## CAN keys and types
 

@@ -476,6 +476,14 @@ L57,15,"Driver cushion, Heater",,i108–1 ↔ i35/L51–3 ↔ L57/St2–15 ↔ S
 L57,16,"Driver cushion, Temperature",,i107–15 ↔ i35/L51–2 ↔ L57/St2–16 ↔ St28/St10–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
 L81,1,Advanced Safety CAN L,,L81–1 ↔ Advanced Safety CAN ↔ i88–33,"Reverse automatic braking, if fitted",hardware/networks.md#powertrain-and-driver-assistance
 L81,2,Advanced Safety CAN H,,L81–2 ↔ Advanced Safety CAN ↔ i88–34,"Reverse automatic braking, if fitted",hardware/networks.md#powertrain-and-driver-assistance
+L81,3,RAB controller ground,,L81–3 ↔ GB4,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L81,4,Right corner sonar communication,,L81–4 ↔ L111–2,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L81,5,Right inner sonar communication,,L81–5 ↔ L113–2,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L81,6,Left inner sonar communication,,L81–6 ↔ L114–2,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L81,7,Left corner sonar communication,,L81–7 ↔ L112–2,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L81,9,Sonar return,,L81–9 ↔ L111–L114 pin 1,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L81,14,RAB ignition supply,,"L81–14 ↔ Cabin fuse 16, FB-26","Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L81,22,Sonar supply,,L81–22 ↔ L111–L114 pin 3,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
 L82,2,PU1 CAN L,,L82–2 ↔ PU1 CAN ↔ i88–23,"Reverse automatic braking, if fitted",hardware/networks.md#powertrain-and-driver-assistance
 L82,3,PU1 CAN H,,L82–3 ↔ PU1 CAN ↔ i88–24,"Reverse automatic braking, if fitted",hardware/networks.md#powertrain-and-driver-assistance
 L83,1,Chassis CAN L,,L83–1 ↔ Chassis CAN ↔ i88–25,"Tire pressure monitoring, push-button start",hardware/networks.md#powertrain-and-driver-assistance
@@ -484,6 +492,18 @@ L84,2,Body CAN L,,L84–2 ↔ Body CAN ↔ i88–6,"Power liftgate, if fitted",h
 L84,10,Body CAN H,,L84–10 ↔ Body CAN ↔ i88–5,"Power liftgate, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
 L107,2,Advanced Safety CAN H,,L107–2 ↔ Advanced Safety CAN ↔ i88–34,"Left master radar, blind spot / rear cross-traffic system",hardware/networks.md#powertrain-and-driver-assistance
 L107,7,Advanced Safety CAN L,,L107–7 ↔ Advanced Safety CAN ↔ i88–33,"Left master radar, blind spot / rear cross-traffic system",hardware/networks.md#powertrain-and-driver-assistance
+L111,1,Right corner sonar return,,L81–9 ↔ L111–1,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L111,2,Right corner sonar communication,,L81–4 ↔ L111–2,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L111,3,Right corner sonar supply,,L81–22 ↔ L111–3,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L112,1,Left corner sonar return,,L81–9 ↔ L112–1,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L112,2,Left corner sonar communication,,L81–7 ↔ L112–2,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L112,3,Left corner sonar supply,,L81–22 ↔ L112–3,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L113,1,Right inner sonar return,,L81–9 ↔ L113–1,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L113,2,Right inner sonar communication,,L81–5 ↔ L113–2,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L113,3,Right inner sonar supply,,L81–22 ↔ L113–3,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L114,1,Left inner sonar return,,L81–9 ↔ L114–1,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L114,2,Left inner sonar communication,,L81–6 ↔ L114–2,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
+L114,3,Left inner sonar supply,,L81–22 ↔ L114–3,"Reverse automatic braking, if fitted",hardware/networks.md#reverse-automatic-braking-controller
 L135,1,LH cargo woofer +,sky blue,R81–8 ↔ R60/L21–5 ↔ L135–1,Speaker DC range 2.75–4.75 Ω,hardware/audio.md#amplifier-outputs
 L135,2,LH cargo woofer −,red,R81–23 ↔ R60/L21–6 ↔ L135–2,Speaker DC range 2.75–4.75 Ω,hardware/audio.md#amplifier-outputs
 L137,1,"LH rear heater, Controller to seat",,R83–1 ↔ R60/L21–13 ↔ L137–1,If fitted,hardware/climate.md#rear-seat-heating

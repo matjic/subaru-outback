@@ -1,0 +1,11 @@
+Location,Assembly,Interface,Installation constraint,Reference
+"Driver floor, with reverse automatic braking","RAB controller, also called sonar CM",Black L81 (26 cavities) and L82 (18),Body-mounted. Remains in the vehicle with the seat removed.,hardware/fitment.md#front-seat-equipment
+Driver floor to seat,Main seat harness,L57 to St2 (16 cavities),Harness movement and clips occupy space between the body and seat.,hardware/fitment.md#front-seat-equipment
+Driver seat underside,Memory controller and cover,St42 (24 cavities) and St43 (26),Attached to the seat. Its position relative to the floor changes with adjustment.,hardware/fitment.md#front-seat-equipment
+Driver cushion and rails,"Slide, lift and tilt mechanisms","St62, St66 and St68 respectively","Allow for motion through full travel, including memory recall.",hardware/fitment.md#front-seat-equipment
+Driver seatback,Recline and lumbar circuits,St64 and St70 respectively,These connections do not establish a floor obstruction.,hardware/fitment.md#front-seat-equipment
+Driver seat and floor,Seat position and restraint wiring,"AB64 position sensor, AB30 to AB10 harness, AB88 side airbag, St54 buckle switch",Preserve the factory routing and restraints.,hardware/fitment.md#front-seat-equipment
+Driver floor duct,LH rear heater branch,"Front section, joint and rear section with two outlets",Keep both outlets clear. No separate LH extension is shown.,hardware/fitment.md#front-seat-equipment
+"Passenger floor, amplified configuration",Factory Harman Kardon amplifier,R81 and R82,The original bracket and wiring do not establish compatibility with a replacement.,hardware/fitment.md#front-seat-equipment
+Passenger floor duct,RH rear heater branch,Additional inboard outlet extension on amplified cars,Amplifier and duct occupy the same service area. The sides are asymmetric.,hardware/fitment.md#front-seat-equipment
+Passenger seat cushion frame,Occupant detection system,Load sensors between the seat and rails,Seat removal requires occupant detection rezeroing under the service procedure.,hardware/fitment.md#front-seat-equipment

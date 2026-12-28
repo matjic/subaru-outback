@@ -4,7 +4,9 @@
 
 Each map applies to the listed network and observation point. Select an ID for its bit layout or a report name for its signal definitions and interpretation limits.
 
-The first row is the first payload byte. Columns follow bit 7 through bit 0 from left to right. Small numerals give the absolute bit position. Matching letters identify every bit of one field even across byte boundaries. Diagonally marked cells have no assigned meaning here and may carry live data.
+The first row is the first payload byte. Columns follow bit 7 through bit 0 from left to right. Small numerals give the absolute bit position. Matching keys such as **F01** identify all the bits of a single signal, including fields that span bytes. Keys restart for each report. Diagonally marked cells have no assigned meaning here and may carry live data.
+
+**SUM** marks the additive checksum byte on reports with inventory profile A. **CTR** marks the rolling counter. In 0x002, **?** marks the proposed integrity byte with an unresolved rule. For example, in [0x321](as-camera-0x321.svg), B0 holds SUM, bits 8–11 hold CTR and bit 12 is F01, the pre-collision braking off indication.
 
 The key lists signedness and the multiplier applied after extraction. **BE** lists the high group first. Other fields start at the least significant bit of the listed range. A candidate interpretation can remain uncertain even when its bit position is known. See [signal basis](../../can/README.md#signal-notation) and [integrity profiles](../../can/README.md#integrity) for details.
 

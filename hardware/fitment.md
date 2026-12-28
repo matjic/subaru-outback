@@ -67,6 +67,27 @@ Measure the empty shell to the intended sealing plane with a calibrated dry fill
 | [Wāvtech thinPRO10-4](https://www.wavtech-usa.com/s/thinPRO10-web-OM-update-JK-10-29-26.pdf#page=2) | 9.9 L net preferred for the 4 Ω model | Add driver displacement and other intrusions |
 | [Kicker CompRT](https://www.kicker.com/app/manuals/48CWRT.pdf#page=2) | Sealed minima of 5.66 L for CWRT8 and 11.3 L for CWRT10 include driver displacement | Add only other intrusions to those figures |
 
+## Front seat equipment
+
+**Mounting restriction.** The [2022 Outback owner’s manual, p. 88](https://cdn.dealereprocess.org/cdn/servicemanuals/subaru/2022-outback.pdf#page=94) specifically warns against non-genuine accessories, including audio amplifiers, under the front passenger seat because of the occupant detection system. The [front seat warning, p. 28](https://carclubsusa.com/subaru/outback/info/owners-manuals/2022/front-seats/) also cautions against objects under either seat that could interfere with locking. Neither location is specified here for an aftermarket amplifier.
+
+| Location | Assembly | Interface | Installation constraint |
+|---|---|---|---|
+| Driver floor, with reverse automatic braking | RAB controller, also called sonar CM | Black L81 (26 cavities) and L82 (18) | Body-mounted. Remains in the vehicle with the seat removed. |
+| Driver floor to seat | Main seat harness | L57 to St2 (16 cavities) | Harness movement and clips occupy space between the body and seat. |
+| Driver seat underside | Memory controller and cover | St42 (24 cavities) and St43 (26) | Attached to the seat. Its position relative to the floor changes with adjustment. |
+| Driver cushion and rails | Slide, lift and tilt mechanisms | St62, St66 and St68 respectively | Allow for motion through full travel, including memory recall. |
+| Driver seatback | Recline and lumbar circuits | St64 and St70 respectively | These connections do not establish a floor obstruction. |
+| Driver seat and floor | Seat position and restraint wiring | AB64 position sensor, AB30 to AB10 harness, AB88 side airbag, St54 buckle switch | Preserve the factory routing and restraints. |
+| Driver floor duct | LH rear heater branch | Front section, joint and rear section with two outlets | Keep both outlets clear. No separate LH extension is shown. |
+| Passenger floor, amplified configuration | Factory Harman Kardon amplifier | R81 and R82 | The original bracket and wiring do not establish compatibility with a replacement. |
+| Passenger floor duct | RH rear heater branch | Additional inboard outlet extension on amplified cars | Amplifier and duct occupy the same service area. The sides are asymmetric. |
+| Passenger seat cushion frame | Occupant detection system | Load sensors between the seat and rails | Seat removal requires occupant detection rezeroing under the service procedure. |
+
+The harness grid identifies an area, with no dimensioned module offset, bracket pattern or usable clearance. A stationary gap cannot establish clearance throughout seat adjustment. Subaru lists accessory installation and disconnection of the driver’s under-seat connector among the conditions requiring memory initialization on equipped cars. See Power Seat System, Adjustment.
+
+**Factory references** — [Subaru STIS](https://techinfo.subaru.com/), G2610BE revision 037. See Seats SE-11004 and SE-11032 through SE-11035, Wiring WI-84673 and WI-84677, Reverse Automatic Braking Diagnostics ADA11257 item 11 and ADA11264, Air Conditioner AC-11125 and AC-11182, Power Amplifier ET-11210 and ET-11211, and Exterior/Interior Trim, Floor Mat, Installation.
+
 ## Cabin packaging
 
 | Position | Example and manufacturer dimensions | Vehicle clearance checks |
@@ -74,7 +95,7 @@ Measure the empty shell to the intended sealing plane with a calibrated dry fill
 | Front door | [Audiofrog GS690](https://www.audiofrog.com/wp-content/uploads/2023/04/GS-Series-Components-Manual-Printer-4_17_2023-Final-Web.pdf#page=14), 6 × 9 in, 72.3 rear depth | Template the oval, mounting bosses and gasket on a moisture-resistant adapter. Check glass and regulator throughout travel, terminals, drainage and panel clearance. |
 | Dash corner | [Audiofrog GS25](https://www.audiofrog.com/wp-content/uploads/2019/09/GS25-Manual-Web-and-Email.pdf#page=7), 38 rear depth, Ø61 lower basket | Check adapter ears, harness bend, windshield access, defroster duct and grille. Retain both DCM speaker paths. |
 | Rear door | [Audiofrog GS62](https://www.audiofrog.com/wp-content/uploads/2017/09/GS-Series-Coaxial-Speakers-Manual.pdf#page=8), Ø129.8 opening, 51.2 rear depth | Check window travel and clearance between the projecting tweeter and clipped door panel. |
-| Under passenger seat | [Audison AF M8.14 bit](https://audison.com/product/af-m8-14-bit/), 240 × 156 footprint, 47 high | Add mounting plate, standoffs, ventilation, connectors and lead bends. Check all seat positions, floor ducts, occupant sensors and restraint wiring. |
+| Amplifier envelope only | [Audison AF M8.14 bit](https://audison.com/product/af-m8-14-bit/), 240 × 156 footprint, 47 high | No mounting location specified. Subaru warns against aftermarket amplifiers under the passenger seat. Allow for brackets, plugs, cable bends and ventilation. |
 
 [![OB-AUD-01. Audison AF M8.14 bit housing dimensions and orthographic views](../cad/audison-af-m8-14-bit-envelope.svg)](../cad/audison-af-m8-14-bit-envelope.svg)
 

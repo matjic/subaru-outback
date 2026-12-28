@@ -58,6 +58,23 @@ Each row identifies two terminals on **one connector**. A controller with two ro
 
 The front view monitor and the EyeSight stereo camera are distinct devices. The FB controller pin assignments above do not apply to the turbocharged FA configuration.
 
+## Reverse automatic braking controller
+
+The [driver-side floor controller](fitment.md#front-seat-equipment) connects to Advanced Safety on L81 and PU1 on L82. The rear bumper sensors have individual communication lines and shared supply and return. Connector positions refer to the U.S. Outback with RAB.
+
+| L81 cavity | Function | Endpoint |
+|---|---|---|
+| 3 | Controller ground | GB4 |
+| 14 | Ignition supply | Cabin fuse 16, FB-26 |
+| 4 | Right corner sonar | L111 pin 2 |
+| 5 | Right inner sonar | L113 pin 2 |
+| 6 | Left inner sonar | L114 pin 2 |
+| 7 | Left corner sonar | L112 pin 2 |
+| 9 | Sonar return | Pin 1 on each sensor |
+| 22 | Sonar supply | Pin 3 on each sensor |
+
+Source — G2610BE revision 037, Reverse Automatic Braking Diagnostics, terminal table ADA11264 and individual sensor circuit checks, and wiring diagram WI-84624.
+
 ## Cabin, displays and diagnostic socket
 
 | Endpoint | Connector | Network | High pin | Low pin |

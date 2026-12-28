@@ -7,7 +7,7 @@
 | Applicability | Specification |
 |---|---|
 | Vehicle | U.S. 2022 Outback Limited with Harman Kardon amplifier and telematics data communication module (DCM) |
-| Amplifier | Under front passenger seat. R81 carries eight speaker pairs and primary power. R82 carries inputs, control and accessory power. |
+| Amplifier | Under the front passenger seat. See [factory placement and accessory restrictions](fitment.md#front-seat-equipment). R81 carries eight speaker pairs and primary power. R82 carries inputs, control and accessory power. |
 | Terminal notation | Connector ID followed by decimal cavity number. A pair listed as **positive / negative** retains that order through each column. LH and RH refer to vehicle sides facing forward. |
 | Electrical limits | Terminal identity and polarity do not specify permissible signal level, common-mode voltage, output topology, current capacity or active mute polarity. Speaker negative terminals have individual conductors. No common audio return is specified. |
 | Scope | The amplifier and telematics options determine the wiring. Generic cockpit terminal labels for unamplified cars do not identify the speaker endpoints on this configuration. |
