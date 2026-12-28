@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1200" viewBox="0 0 1480 1200" role="img" aria-labelledby="title desc"><title id="title">EyeSight stereo camera interfaces</title><desc id="desc">Rf21 roof harness   /   Electrical paths grouped by function. Wire colors apply at Rf21. Cavity numbers do not indicate connector orientation.</desc><g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1480" height="1200" rx="0" fill="#F3F7F9"/>
+<rect x="0" y="0" width="1480" height="140" rx="0" fill="#102D40"/>
+<text x="40" y="39" fill="#87E1D8" font-size="17" font-weight="700" text-anchor="start">SUBARU   /   2022 OUTBACK LIMITED     •     U.S.   /   FB 2.5 L   /   CVT</text>
+<text x="40" y="86" fill="white" font-size="38" font-weight="700" text-anchor="start">EyeSight stereo camera interfaces</text>
+<text x="40" y="119" fill="#D4E5ED" font-size="19" font-weight="400" text-anchor="start">Rf21 roof harness   /   Electrical paths grouped by function. Wire colors apply at Rf21. Cavity numbers do not indicate connector orientation.</text>
+<text x="40" y="180" fill="#102D40" font-size="21" font-weight="700" text-anchor="start">01    CAN pairs     /     Classical CAN, 500 kbit/s receiver settings</text>
+<text x="45" y="214" fill="#426071" font-size="16" font-weight="700" text-anchor="start">CAMERA • HIGH / LOW</text>
+<text x="357" y="214" fill="#426071" font-size="16" font-weight="700" text-anchor="start">WIRE • HIGH / LOW</text>
+<text x="663" y="214" fill="#426071" font-size="16" font-weight="700" text-anchor="start">Rf2 ↔ i52</text>
+<text x="905" y="214" fill="#426071" font-size="16" font-weight="700" text-anchor="start">GATEWAY i88</text>
+<text x="1125" y="214" fill="#426071" font-size="16" font-weight="700" text-anchor="start">NETWORK</text>
+<path d="M60 250 L1400 250" stroke="#007469" stroke-width="3"/>
+<rect x="40" y="228" width="288" height="44" rx="7" fill="#007469"/>
+<text x="54" y="257" fill="white" font-size="18" font-weight="700" text-anchor="start">Rf21 · 1  / 2</text>
+<rect x="352" y="228" width="282" height="44" rx="7" fill="white"/>
+<text x="366" y="257" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Green / brown</text>
+<rect x="658" y="228" width="218" height="44" rx="7" fill="white"/>
+<text x="672" y="257" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">17 / 18</text>
+<rect x="900" y="228" width="196" height="44" rx="7" fill="white"/>
+<text x="914" y="257" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">34 / 33</text>
+<rect x="1120" y="228" width="322" height="44" rx="7" fill="white"/>
+<text x="1134" y="257" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">Advanced Safety</text>
+<path d="M60 304 L1400 304" stroke="#255DAA" stroke-width="3"/>
+<rect x="40" y="282" width="288" height="44" rx="7" fill="#255DAA"/>
+<text x="54" y="311" fill="white" font-size="18" font-weight="700" text-anchor="start">Rf21 · 10  / 9</text>
+<rect x="352" y="282" width="282" height="44" rx="7" fill="white"/>
+<text x="366" y="311" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Red / blue</text>
+<rect x="658" y="282" width="218" height="44" rx="7" fill="white"/>
+<text x="672" y="311" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">7 / 8</text>
+<rect x="900" y="282" width="196" height="44" rx="7" fill="white"/>
+<text x="914" y="311" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">24 / 23</text>
+<rect x="1120" y="282" width="322" height="44" rx="7" fill="white"/>
+<text x="1134" y="311" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">Power Unit 1</text>
+<text x="40" y="369" fill="#102D40" font-size="21" font-weight="700" text-anchor="start">02    Supply and ground     /     Service checks relative to chassis</text>
+<text x="45" y="404" fill="#426071" font-size="16" font-weight="700" text-anchor="start">CAMERA</text>
+<text x="357" y="404" fill="#426071" font-size="16" font-weight="700" text-anchor="start">WIRE</text>
+<text x="663" y="404" fill="#426071" font-size="16" font-weight="700" text-anchor="start">JUNCTION</text>
+<text x="905" y="404" fill="#426071" font-size="16" font-weight="700" text-anchor="start">SOURCE / RETURN</text>
+<text x="1125" y="404" fill="#426071" font-size="16" font-weight="700" text-anchor="start">SERVICE RANGE</text>
+<path d="M60 440 L1400 440" stroke="#93551A" stroke-width="3"/>
+<rect x="40" y="418" width="288" height="44" rx="7" fill="#93551A"/>
+<text x="54" y="447" fill="white" font-size="18" font-weight="700" text-anchor="start">Rf21 · 8 Battery</text>
+<rect x="352" y="418" width="282" height="44" rx="7" fill="white"/>
+<text x="366" y="447" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Sky blue</text>
+<rect x="658" y="418" width="218" height="44" rx="7" fill="white"/>
+<text x="672" y="447" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Rf1 ↔ i51 · 25 </text>
+<rect x="900" y="418" width="196" height="44" rx="7" fill="white"/>
+<text x="914" y="447" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Cabin fuse 22</text>
+<rect x="1120" y="418" width="322" height="44" rx="7" fill="white"/>
+<text x="1134" y="447" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">9–16 V off or on</text>
+<path d="M60 494 L1400 494" stroke="#93551A" stroke-width="3"/>
+<rect x="40" y="472" width="288" height="44" rx="7" fill="#93551A"/>
+<text x="54" y="501" fill="white" font-size="18" font-weight="700" text-anchor="start">Rf21 · 6 Ignition</text>
+<rect x="352" y="472" width="282" height="44" rx="7" fill="white"/>
+<text x="366" y="501" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">White</text>
+<rect x="658" y="472" width="218" height="44" rx="7" fill="white"/>
+<text x="672" y="501" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Rf2 ↔ i52 · 6 </text>
+<rect x="900" y="472" width="196" height="44" rx="7" fill="white"/>
+<text x="914" y="501" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Cabin fuse 11</text>
+<rect x="1120" y="472" width="322" height="44" rx="7" fill="white"/>
+<text x="1134" y="501" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">&lt;1 V off, 9–16 V on</text>
+<path d="M60 548 L1400 548" stroke="#93551A" stroke-width="3"/>
+<rect x="40" y="526" width="288" height="44" rx="7" fill="#93551A"/>
+<text x="54" y="555" fill="white" font-size="18" font-weight="700" text-anchor="start">Rf21 · 7 Ground</text>
+<rect x="352" y="526" width="282" height="44" rx="7" fill="white"/>
+<text x="366" y="555" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Black</text>
+<rect x="658" y="526" width="218" height="44" rx="7" fill="white"/>
+<text x="672" y="555" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Rf2 ↔ i52 · 19 </text>
+<rect x="900" y="526" width="196" height="44" rx="7" fill="white"/>
+<text x="914" y="555" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">i232 to GB2</text>
+<rect x="1120" y="526" width="322" height="44" rx="7" fill="white"/>
+<text x="1134" y="555" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">&lt;1 Ω to chassis</text>
+<text x="40" y="610" fill="#102D40" font-size="21" font-weight="700" text-anchor="start">03    Steering-wheel switch circuits     /     Analog inputs</text>
+<text x="45" y="646" fill="#426071" font-size="16" font-weight="700" text-anchor="start">CAMERA</text>
+<text x="357" y="646" fill="#426071" font-size="16" font-weight="700" text-anchor="start">WIRE</text>
+<text x="663" y="646" fill="#426071" font-size="16" font-weight="700" text-anchor="start">Rf1 ↔ i51</text>
+<text x="905" y="646" fill="#426071" font-size="16" font-weight="700" text-anchor="start">FIXED SIDE i95</text>
+<text x="1125" y="646" fill="#426071" font-size="16" font-weight="700" text-anchor="start">WHEEL SIDE Sg21</text>
+<path d="M60 682 L1400 682" stroke="#6655A3" stroke-width="3"/>
+<rect x="40" y="660" width="288" height="44" rx="7" fill="#6655A3"/>
+<text x="54" y="689" fill="white" font-size="18" font-weight="700" text-anchor="start">Rf21 · 14 Input 1</text>
+<rect x="352" y="660" width="282" height="44" rx="7" fill="white"/>
+<text x="366" y="689" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Yellow with black stripe</text>
+<rect x="658" y="660" width="218" height="44" rx="7" fill="white"/>
+<text x="672" y="689" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">20</text>
+<rect x="900" y="660" width="196" height="44" rx="7" fill="white"/>
+<text x="914" y="689" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">12   ·   Blue</text>
+<rect x="1120" y="660" width="322" height="44" rx="7" fill="white"/>
+<text x="1134" y="689" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">4   ·   White</text>
+<path d="M60 736 L1400 736" stroke="#6655A3" stroke-width="3"/>
+<rect x="40" y="714" width="288" height="44" rx="7" fill="#6655A3"/>
+<text x="54" y="743" fill="white" font-size="18" font-weight="700" text-anchor="start">Rf21 · 16 Input 2</text>
+<rect x="352" y="714" width="282" height="44" rx="7" fill="white"/>
+<text x="366" y="743" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Gray</text>
+<rect x="658" y="714" width="218" height="44" rx="7" fill="white"/>
+<text x="672" y="743" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">21</text>
+<rect x="900" y="714" width="196" height="44" rx="7" fill="white"/>
+<text x="914" y="743" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">11   ·   Yellow</text>
+<rect x="1120" y="714" width="322" height="44" rx="7" fill="white"/>
+<text x="1134" y="743" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">3   ·   Green</text>
+<path d="M60 790 L1400 790" stroke="#6655A3" stroke-width="3"/>
+<rect x="40" y="768" width="288" height="44" rx="7" fill="#6655A3"/>
+<text x="54" y="797" fill="white" font-size="18" font-weight="700" text-anchor="start">Rf21 · 15 Common</text>
+<rect x="352" y="768" width="282" height="44" rx="7" fill="white"/>
+<text x="366" y="797" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Beige</text>
+<rect x="658" y="768" width="218" height="44" rx="7" fill="white"/>
+<text x="672" y="797" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">22</text>
+<rect x="900" y="768" width="196" height="44" rx="7" fill="white"/>
+<text x="914" y="797" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">4   ·   Gray</text>
+<rect x="1120" y="768" width="322" height="44" rx="7" fill="white"/>
+<text x="1134" y="797" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">9   ·   Gray</text>
+<text x="40" y="850" fill="#102D40" font-size="21" font-weight="700" text-anchor="start">04    Single-button voltage bands     /     Measured relative to Rf21 terminal 15</text>
+<rect x="40" y="870" width="1402" height="208" rx="10" fill="white"/>
+<text x="62" y="896" fill="#6655A3" font-size="17" font-weight="700" text-anchor="start">VOLTAGE</text>
+<text x="372" y="896" fill="#6655A3" font-size="17" font-weight="700" text-anchor="start">INPUT 1   /   Rf21 · 14 </text>
+<text x="918" y="896" fill="#6655A3" font-size="17" font-weight="700" text-anchor="start">INPUT 2   /   Rf21 · 16 </text>
+<rect x="41" y="907" width="1400" height="32" rx="2" fill="#E7EEF3"/>
+<text x="62" y="930" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">3.6–4.5 V</text>
+<text x="372" y="930" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Idle</text>
+<text x="918" y="930" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Idle</text>
+<text x="62" y="964" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">2.6–3.5 V</text>
+<text x="372" y="964" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Unassigned</text>
+<text x="918" y="964" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">RES/+</text>
+<rect x="41" y="975" width="1400" height="32" rx="2" fill="#E7EEF3"/>
+<text x="62" y="998" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">1.6–2.5 V</text>
+<text x="372" y="998" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Lane Centering</text>
+<text x="918" y="998" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Increase following distance</text>
+<text x="62" y="1032" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">0.6–1.5 V</text>
+<text x="372" y="1032" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Unassigned</text>
+<text x="918" y="1032" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">SET/−</text>
+<rect x="41" y="1043" width="1400" height="32" rx="2" fill="#E7EEF3"/>
+<text x="62" y="1066" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">0.0–0.5 V</text>
+<text x="372" y="1066" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Cruise Main</text>
+<text x="918" y="1066" fill="#102D40" font-size="18" font-weight="400" text-anchor="start">Decrease following distance</text>
+<text x="40" y="1116" fill="#426071" font-size="17" font-weight="400" text-anchor="start">The unused channel stays idle. Simultaneous presses and gaps between bands are undefined. Rf21 cavities 3–5 and 11–13 have no assignment shown.</text>
+<text x="40" y="1147" fill="#426071" font-size="17" font-weight="400" text-anchor="start">Service ranges give no accessory current rating or permitted drive voltage. PU1 0x146 reports Main, SET and RES separately from these analog inputs.</text>
+<text x="40" y="1181" fill="#426071" font-size="16" font-weight="700" text-anchor="start">Reference    /    hardware/camera.md    •    can/README.md</text>
+</g></svg>

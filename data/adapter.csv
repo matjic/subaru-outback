@@ -1,0 +1,9 @@
+Vehicle load,aTO2 tag,Adapter + / − colors,R81 + / − cavities,Example DSP power channel,Reference
+Left dash corner through DCM,10,Purple / purple-red,13 / 28,1,hardware/audio-integration.md#harness-tag-cross-reference
+Right dash corner through DCM,6,Orange / orange-black,9 / 24,2,hardware/audio-integration.md#harness-tag-cross-reference
+Left front door,8,Gray / gray-red,11 / 26,3,hardware/audio-integration.md#harness-tag-cross-reference
+Right front door,9,Green / green-red,12 / 27,4,hardware/audio-integration.md#harness-tag-cross-reference
+Left rear door,11,Blue / blue-red,14 / 29,5,hardware/audio-integration.md#harness-tag-cross-reference
+Right rear door,12,Orange / orange-red,15 / 30,6,hardware/audio-integration.md#harness-tag-cross-reference
+Dash center,7,White / white-red,10 / 25,7,hardware/audio-integration.md#harness-tag-cross-reference
+Cargo woofer,5,Blue / blue-black,8 / 23,8,hardware/audio-integration.md#harness-tag-cross-reference

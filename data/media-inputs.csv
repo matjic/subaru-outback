@@ -1,0 +1,6 @@
+Switch assembly resistance to terminal 2,Terminal 6 function,Terminal 12 function,Reference
+Approximately 100 kΩ,Idle,Idle,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+Below 1 Ω,Seek forward,Source,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+Approximately 330 Ω,Seek back,Answer call,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+Approximately 1 kΩ,Volume up,End call,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+Approximately 3.11 kΩ,Volume down,Voice,hardware/cockpit.md#steering-wheel-media-and-phone-controls

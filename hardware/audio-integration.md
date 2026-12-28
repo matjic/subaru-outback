@@ -2,6 +2,8 @@
 
 [Vehicle reference](../README.md) · [Factory terminals and speaker loads](audio.md) · [Mechanical fit](fitment.md) · [Cockpit inputs](cockpit.md)
 
+[Replacement diagram](../diagrams/amplifier-replacement.svg) · [Adapter table](../data/adapter.csv)
+
 **Application** — U.S. 2022 Outback Limited with factory Harman Kardon amplifier, CP1 HIGH navigation and telematics. This page describes the interfaces for a specific supported amplifier family. Channel plans are design examples. Vehicle-specific tuning, speaker compatibility and retained functions require independent checks on the installed equipment.
 
 ## Signal boundaries

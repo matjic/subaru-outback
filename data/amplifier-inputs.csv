@@ -1,0 +1,8 @@
+Function and order,Cockpit end,i32 ↔ R52 cavities,R82 amplifier end,Reference
+Left audio + / −,i102 2 white / 6 black,16 / 17,3 red / 2 green,hardware/audio.md#cockpit-to-amplifier
+Right audio + / −,i102 1 red / 5 green,14 / 15,5 black / 4 white,hardware/audio.md#cockpit-to-amplifier
+Interrupt audio + / −,i103 2 white / 6 orange,35 / 34,15 green / 14 red,hardware/audio.md#cockpit-to-amplifier
+Main audio shield,i103 4,18,6,hardware/audio.md#cockpit-to-amplifier
+Interrupt audio shield,i103 4,36,18,hardware/audio.md#cockpit-to-amplifier
+Local amplifier CAN H / L,i101 14 blue / 15 brown,32 / 33,8 white / 7 violet,hardware/audio.md#cockpit-to-amplifier
+Amplifier mute,i101 13 black,19,1 brown,hardware/audio.md#cockpit-to-amplifier

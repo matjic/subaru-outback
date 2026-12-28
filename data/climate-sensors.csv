@@ -1,0 +1,8 @@
+Sensor,Signal path,Reference cavity,Return,Signal voltage,Reference
+Cabin temperature,i154–1 → i107–23,4,2,"Approx. 1.5 V at 25 °C, 1 V at 40 °C",hardware/climate.md#sensor-channels
+Cabin humidity,i154–3 → i107–13,4,2,1–4.5 V,hardware/climate.md#sensor-channels
+Evaporator temperature,i155–1 → i107–22,—,2,1–4.5 V,hardware/climate.md#sensor-channels
+Air temperature downstream of heater core,i156–1 → i107–25,—,2,0–5 V,hardware/climate.md#sensor-channels
+Sunload,i158–2 → i107–26,1,—,"0 V without sunlight, below 4.9 V in sunlight",hardware/climate.md#sensor-channels
+Refrigerant pressure,B98–3 → i107–24,2,1,0.5–4.9 V,hardware/climate.md#sensor-channels
+Flow,Bt41–3 → i108–18,1,2,0.3–4.7 V with blower and A/C on,hardware/climate.md#sensor-channels

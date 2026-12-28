@@ -1,0 +1,8 @@
+Item,Factory specification,Interpretation,Reference
+Steering,"Electric assist, variable-ratio rack and pinion, published ratio 13.5:1",Nominal steering-wheel to road-wheel ratio. The ratio varies with rack position. No measured ratio curve is available here.,systems/vehicle.md#steering-suspension-and-wheels
+Steering travel,2.7 turns lock to lock,Total handwheel travel. A CAN angle limit or a centered zero cannot be inferred from this alone.,systems/vehicle.md#steering-suspension-and-wheels
+Turning circle,36.1 ft curb to curb,Approximately 11.0 m diameter. Half this diameter describes a different path from the rear axle midpoint.,systems/vehicle.md#steering-suspension-and-wheels
+Suspension,"Front struts, rear double wishbones, coil springs and stabilizer bars",Independent wheel travel at both axles,systems/vehicle.md#steering-suspension-and-wheels
+Running wheels,"18 × 7 in alloy, 225/60 R18 100H","Limited factory configuration. Base and Premium list 17 × 7 in and 225/65 R17 102H. Those are other trim specifications, not a fitment approval.",systems/vehicle.md#steering-suspension-and-wheels
+Spare,T155/80 D17 temporary spare,Preserve spare-well and floor-panel access when planning cargo hardware.,systems/vehicle.md#steering-suspension-and-wheels
+Brake rotors,"12.4 in front, 11.8 in rear, ventilated",Rotor diameter alone cannot establish wheel barrel or caliper clearance.,systems/vehicle.md#steering-suspension-and-wheels

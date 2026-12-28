@@ -2,6 +2,8 @@
 
 [Vehicle reference](../README.md) · [Connector index](../README.md#connector-index) · [CAN reference](../can/README.md)
 
+[EyeSight interface diagram](../diagrams/eyesight-interfaces.svg) · [Switch voltages](../data/cruise-inputs.csv)
+
 | Interface | Scope |
 |---|---|
 | Vehicle | U.S. 2022 Outback Limited 2.5 with EyeSight |

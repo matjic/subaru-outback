@@ -1,0 +1,146 @@
+Point,CAN ID,Signal,Start bit,Width,Code,Meaning,Observed,Qualification,Reference
+AS vehicle,0x048,Selector / gear code,24,8,0,Unclassified,Yes,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+AS vehicle,0x048,Selector / gear code,24,8,2,Neutral,Yes,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+AS vehicle,0x048,Selector / gear code,24,8,3,Reverse,Yes,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+AS vehicle,0x048,Selector / gear code,24,8,4,Park,Yes,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+AS vehicle,0x048,Selector / gear code,24,8,121,Drive,Yes,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+AS vehicle,0x048,Selector / gear code,24,8,137,Manual 1,No,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+AS vehicle,0x048,Selector / gear code,24,8,145,Manual 2,No,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+AS vehicle,0x048,Selector / gear code,24,8,153,Manual 3,No,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+AS vehicle,0x048,Selector / gear code,24,8,161,Manual 4,No,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+AS vehicle,0x048,Selector / gear code,24,8,169,Manual 5,No,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+AS vehicle,0x048,Selector / gear code,24,8,177,Manual 6,No,Manual codes from database. CVT selections above sixth unresolved.,can/values.md#transmission
+PU1,0x32B,Parking brake phase,24,3,1,Released,Yes,Candidate phase,can/values.md#parking-brake-and-hold
+PU1,0x32B,Parking brake phase,24,3,3,Applying,Yes,Candidate phase,can/values.md#parking-brake-and-hold
+PU1,0x32B,Parking brake phase,24,3,2,Applied,Yes,Candidate phase,can/values.md#parking-brake-and-hold
+PU1,0x32B,Parking brake phase,24,3,4,Releasing,Yes,Candidate phase,can/values.md#parking-brake-and-hold
+PU1,0x32B,Applied indication,35,1,1,"Applied indication, possible lag",Yes,Candidate interpretation,can/values.md#parking-brake-and-hold
+PU1,0x32B,AVH selected,45,1,1,AVH selected,Yes,Candidate interpretation,can/values.md#parking-brake-and-hold
+PU1,0x32B,AVH holding,46,1,1,AVH active,Yes,Candidate interpretation,can/values.md#parking-brake-and-hold
+PU1,0x139,Hold comparison state,61,3,6,Associated with active AVH,Yes,Candidate interpretation,can/values.md#parking-brake-and-hold
+PU1,0x222,Cruise hold,31,1,1,Adaptive cruise hold,Yes,Candidate interpretation,can/values.md#parking-brake-and-hold
+AS camera,0x321,Cruise display state,60,4,0,Ordinary,Yes,Community interpretation,can/values.md#cruise-display
+AS camera,0x321,Cruise display state,60,4,1,Hold with driver braking,Yes,Community interpretation,can/values.md#cruise-display
+AS camera,0x321,Cruise display state,60,4,2,Ready,Yes,Community interpretation,can/values.md#cruise-display
+AS camera,0x321,Cruise display state,60,4,3,Hold,Yes,Community interpretation,can/values.md#cruise-display
+AS camera,0x321,Following gap selection,28,3,0,Gap selection 0,Yes,Ordinal. Zero accompanied Main off.,can/values.md#cruise-display
+AS camera,0x321,Following gap selection,28,3,2,Gap selection 2,Yes,Ordinal. Zero accompanied Main off.,can/values.md#cruise-display
+AS camera,0x321,Following gap selection,28,3,3,Gap selection 3,Yes,Ordinal. Zero accompanied Main off.,can/values.md#cruise-display
+AS camera,0x321,Following gap selection,28,3,4,Gap selection 4,Yes,Ordinal. Zero accompanied Main off.,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,0,Far bin 0,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,1,Far bin 1,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,2,Far bin 2,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,3,Far bin 3,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,4,Far bin 4,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,5,Far bin 5,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,6,Far bin 6,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,7,Far bin 7,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,8,Far bin 8,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,9,Far bin 9,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,10,Far bin 10,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,11,Far bin 11,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,12,Far bin 12,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,13,Far bin 13,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,14,Far bin 14,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Far range bin,56,4,15,Far bin 15,Yes,Physical endpoints unresolved,can/values.md#cruise-display
+AS camera,0x321,Lane system message,20,3,0,No lane message,Yes,Community interpretation,can/values.md#cruise-display
+AS camera,0x321,Lane system message,20,3,1,Curve,No,Community interpretation,can/values.md#cruise-display
+AS camera,0x321,Lane system message,20,3,2,Steering deactivation reminder,Yes,Community interpretation,can/values.md#cruise-display
+AS camera,0x321,Lane system message,20,3,3,Lane assistance off,Yes,Community interpretation,can/values.md#cruise-display
+AS camera,0x321,Lane system message,20,3,4,Below speed range,No,Community interpretation,can/values.md#cruise-display
+AS camera,0x321,Lane system message,20,3,5,Above speed range,No,Community interpretation,can/values.md#cruise-display
+AS camera,0x321,Cruise status reason,25,2,1,Visibility related,No,Database only,can/values.md#cruise-display
+AS camera,0x321,Cruise status reason,25,2,2,Consult manual,No,Database only,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,1,Grade-related disengagement,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,2,Eco,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,3,Comfort,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,4,Unspecified reason,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,5,Cruise off,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,6,Setting unavailable,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,7,Braking,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,8,EyeSight unavailable,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,9,Standard,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,10,Dynamic,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x321,Cruise message,16,4,11,Grade prevents setting,No,Announcement only. Database interpretation.,can/values.md#cruise-display
+AS camera,0x322,ACC response preference,56,2,0,Eco,No,Retained preference. Display level is one higher.,can/values.md#acceleration-preference
+AS camera,0x322,ACC response preference,56,2,1,Comfort,Yes,Retained preference. Display level is one higher.,can/values.md#acceleration-preference
+AS camera,0x322,ACC response preference,56,2,2,Standard,No,Retained preference. Display level is one higher.,can/values.md#acceleration-preference
+AS camera,0x322,ACC response preference,56,2,3,Dynamic,No,Retained preference. Display level is one higher.,can/values.md#acceleration-preference
+AS camera,0x322,Lane centering state,18,2,0,Off,Yes,,can/values.md#lane-and-alert-fields
+AS camera,0x322,Lane centering state,18,2,1,Ready,Yes,,can/values.md#lane-and-alert-fields
+AS camera,0x322,Lane centering state,18,2,2,Active display state,Yes,,can/values.md#lane-and-alert-fields
+AS camera,0x322,Lane centering state,18,2,3,Unresolved,No,,can/values.md#lane-and-alert-fields
+AS camera,0x322,Lane warning message,12,3,0,No message,Yes,,can/values.md#lane-and-alert-fields
+AS camera,0x322,Lane warning message,12,3,1,Steering reminder,Yes,,can/values.md#lane-and-alert-fields
+AS camera,0x322,Lane warning message,12,3,6,Pre-collision braking message,No,,can/values.md#lane-and-alert-fields
+AS camera,0x322,Lane warning message,12,3,7,Deactivation reminder,Yes,,can/values.md#lane-and-alert-fields
+AS camera,0x322,Left mode,24,2,0,Mode 0,Yes,Candidate grouping of two flags,can/values.md#lane-and-alert-fields
+AS camera,0x322,Left mode,24,2,1,Mode 1,Yes,Candidate grouping of two flags,can/values.md#lane-and-alert-fields
+AS camera,0x322,Left appearance,28,2,0,Off,Yes,Generic appearance labels. Actual display color unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Left appearance,28,2,1,White,Yes,Generic appearance labels. Actual display color unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Left appearance,28,2,2,Green,No,Generic appearance labels. Actual display color unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Left appearance,28,2,3,Orange,No,Generic appearance labels. Actual display color unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Right mode,26,2,0,Mode 0,Yes,Candidate grouping of two flags,can/values.md#lane-and-alert-fields
+AS camera,0x322,Right mode,26,2,1,Mode 1,Yes,Candidate grouping of two flags,can/values.md#lane-and-alert-fields
+AS camera,0x322,Right appearance,30,2,0,Off,Yes,Generic appearance labels. Actual display color unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Right appearance,30,2,1,White,Yes,Generic appearance labels. Actual display color unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Right appearance,30,2,2,Green,No,Generic appearance labels. Actual display color unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Right appearance,30,2,3,Orange,No,Generic appearance labels. Actual display color unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,0,No event,Yes,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,1,Forward collision warning variant,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,2,Forward collision warning variant,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,3,Throttle or pre-collision intervention,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,4,Throttle or pre-collision intervention,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,5,Throttle or pre-collision intervention,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,8,Traffic light indication,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,9,Brake-to-hold prompt,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,11,Right lane departure,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,12,Left lane departure,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,13,Attention,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,14,Lead departure,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,18,Steering attention,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,24,General tone,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,25,Lead vehicle change,Yes,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,26,Cruise disengagement,No,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,27,Lane assistance deactivation,Yes,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,28,Paired chime,Yes,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x322,Alert event,32,5,30,Second-stage inactivity warning,Yes,Proposed label. Audible output unresolved.,can/values.md#lane-and-alert-fields
+AS camera,0x323,Departure preference,16,2,0,Off,No,,can/values.md#center-display
+AS camera,0x323,Departure preference,16,2,1,Warning only,Yes,,can/values.md#center-display
+AS camera,0x323,Departure preference,16,2,2,Unresolved,No,,can/values.md#center-display
+AS camera,0x323,Departure preference,16,2,3,Warning plus prevention,Yes,,can/values.md#center-display
+AS camera,0x323,Pre-collision preference,18,1,1,Constant preference,Yes,Polarity unresolved,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,0,Default dispatch,Yes,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,1,First pre-collision stage,No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,2,Second pre-collision stage,No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,3,First driver inactivity stage,Yes,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,4,Second driver inactivity stage,Yes,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,5,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,6,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,7,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,8,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,9,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,10,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,11,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,12,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,13,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,14,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS camera,0x323,Center display warning,20,4,15,"Default dispatch, meaning unresolved",No,Examined cockpit versions only,can/values.md#center-display
+AS vehicle,0x390,Display units,24,1,0,Metric,No,Wheel and pedal speed remain metric,can/values.md#body-and-climate
+AS vehicle,0x390,Display units,24,1,1,Imperial,Yes,Wheel and pedal speed remain metric,can/values.md#body-and-climate
+AS vehicle,0x68D,Units candidate,29,3,1,Constant in this configuration,Yes,No unit transition,can/values.md#body-and-climate
+AS vehicle,0x390,Ice indicator candidate,32,2,0,Unresolved,Yes,Tentative labels. No ambient temperature inference.,can/values.md#body-and-climate
+AS vehicle,0x390,Ice indicator candidate,32,2,1,Indicator,Yes,Tentative labels. No ambient temperature inference.,can/values.md#body-and-climate
+AS vehicle,0x390,Ice indicator candidate,32,2,2,Warning,Yes,Tentative labels. No ambient temperature inference.,can/values.md#body-and-climate
+AS vehicle,0x390,Ice indicator candidate,32,2,3,Off,Yes,Tentative labels. No ambient temperature inference.,can/values.md#body-and-climate
+PU1,0x2D2,A/C field,24,2,0,A/C code 0,Yes,Selection versus physical operation unresolved,can/values.md#body-and-climate
+PU1,0x2D2,A/C field,24,2,3,A/C code 3,Yes,Selection versus physical operation unresolved,can/values.md#body-and-climate
+PU1,0x2D2,Climate mode code,37,3,0,Mode 0,Yes,Outlet assignments unresolved,can/values.md#body-and-climate
+PU1,0x2D2,Climate mode code,37,3,1,Mode 1,Yes,Outlet assignments unresolved,can/values.md#body-and-climate
+PU1,0x2D2,Climate mode code,37,3,2,Mode 2,Yes,Outlet assignments unresolved,can/values.md#body-and-climate
+PU1,0x2D2,Climate mode code,37,3,3,Mode 3,Yes,Outlet assignments unresolved,can/values.md#body-and-climate
+PU1,0x2D2,Climate mode code,37,3,4,Mode 4,Yes,Outlet assignments unresolved,can/values.md#body-and-climate
+PU1,0x2D2,Climate mode code,37,3,5,Mode 5,Yes,Outlet assignments unresolved,can/values.md#body-and-climate
+PU1,0x2D2,Climate mode code,37,3,6,Mode 6,Yes,Outlet assignments unresolved,can/values.md#body-and-climate
+AS vehicle,0x174,Stop/start state,38,2,2,Stop/start candidate 2,Yes,Engine running state unresolved,can/values.md#body-and-climate
+AS vehicle,0x174,Stop/start state,38,2,3,Stop/start candidate 3,Yes,Engine running state unresolved,can/values.md#body-and-climate

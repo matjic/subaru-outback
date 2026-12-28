@@ -1,0 +1,6 @@
+Voltage relative to Rf21 terminal 15,Input 1 at terminal 14,Input 2 at terminal 16,Reference
+3.6–4.5 V,No button on this channel,No button on this channel,hardware/camera.md#passive-switch-voltages
+2.6–3.5 V,Unassigned,RES/+,hardware/camera.md#passive-switch-voltages
+1.6–2.5 V,Lane Centering,Increase following distance,hardware/camera.md#passive-switch-voltages
+0.6–1.5 V,Unassigned,SET/−,hardware/camera.md#passive-switch-voltages
+0.0–0.5 V,Cruise Main,Decrease following distance,hardware/camera.md#passive-switch-voltages

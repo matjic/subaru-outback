@@ -2,6 +2,8 @@
 
 [CAN reference](README.md) · [PU1 signals](cruise.md) · [EyeSight signals](eyesight.md) · [Camera switch terminals](../hardware/camera.md#steering-switch-connections)
 
+[Cruise transition diagram](../diagrams/cruise.svg)
+
 **Application** — U.S. 2022 Outback, adaptive cruise, imperial display. Conventional cruise and metric target increments remain unspecified. This page describes received states and their interpretation. The vehicle does not expose a verified transaction identifier linking a switch report to a target update in these fields.
 
 ## Main and target memory

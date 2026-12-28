@@ -1,0 +1,181 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1084" viewBox="0 0 1600 1084" role="img" aria-labelledby="title desc"><title id="title">R81 · Speaker outputs and battery supplies</title><desc id="desc">Logical cavity index and wire colors on a U.S. 2022 Subaru Outback Limited with factory Harman Kardon and telematics. No physical orientation is implied.</desc><g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1600" height="1084" rx="0" fill="white"/>
+<rect x="0" y="0" width="1600" height="127" rx="0" fill="#112E46"/>
+<text x="48" y="42" text-anchor="start" font-size="19" font-weight="700" fill="#92E8DA">2022  OUTBACK LIMITED     /     U.S.     /     HARMAN KARDON + TELEMATICS</text>
+<text x="48" y="95" text-anchor="start" font-size="42" font-weight="700" fill="white">R81    Speaker outputs and battery supplies</text>
+<text x="1550" y="43" text-anchor="end" font-size="20" font-weight="700" fill="white">AMPLIFIER   A</text>
+<text x="1550" y="88" text-anchor="end" font-size="22" font-weight="400" fill="white">Under front passenger seat</text>
+<text x="50" y="173" text-anchor="start" font-size="26" font-weight="700" fill="#112E46">Cavity index</text>
+<text x="1550" y="172" text-anchor="end" font-size="21" font-weight="400" fill="#405F73">Logical order only. Confirm molded numbers and viewing side on the harness. A dash marks an unassigned cavity.</text>
+<rect x="50.0" y="197" width="94.0" height="83" rx="7" fill="#FFE9CE"/>
+<text x="97.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#954800">1</text>
+<text x="97.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#954800">B1</text>
+<rect x="150.0" y="197" width="94.0" height="83" rx="7" fill="#F4F7F9"/>
+<text x="197.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">2</text>
+<text x="197.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">—</text>
+<rect x="250.0" y="197" width="94.0" height="83" rx="7" fill="#E5EDF2"/>
+<text x="297.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">3</text>
+<text x="297.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">GND</text>
+<rect x="350.0" y="197" width="94.0" height="83" rx="7" fill="#F4F7F9"/>
+<text x="397.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">4</text>
+<text x="397.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">—</text>
+<rect x="450.0" y="197" width="94.0" height="83" rx="7" fill="#F4F7F9"/>
+<text x="497.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">5</text>
+<text x="497.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">—</text>
+<rect x="550.0" y="197" width="94.0" height="83" rx="7" fill="#F4F7F9"/>
+<text x="597.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">6</text>
+<text x="597.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">—</text>
+<rect x="650.0" y="197" width="94.0" height="83" rx="7" fill="#F4F7F9"/>
+<text x="697.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">7</text>
+<text x="697.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">—</text>
+<rect x="750.0" y="197" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="797.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">8</text>
+<text x="797.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Sub +</text>
+<rect x="850.0" y="197" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="897.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">9</text>
+<text x="897.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Dash R +</text>
+<rect x="950.0" y="197" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="997.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">10</text>
+<text x="997.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Center +</text>
+<rect x="1050.0" y="197" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="1097.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">11</text>
+<text x="1097.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Front L +</text>
+<rect x="1150.0" y="197" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="1197.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">12</text>
+<text x="1197.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Front R +</text>
+<rect x="1250.0" y="197" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="1297.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">13</text>
+<text x="1297.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Dash L +</text>
+<rect x="1350.0" y="197" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="1397.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">14</text>
+<text x="1397.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Rear L +</text>
+<rect x="1450.0" y="197" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="1497.0" y="231" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">15</text>
+<text x="1497.0" y="262" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Rear R +</text>
+<rect x="50.0" y="287" width="94.0" height="83" rx="7" fill="#FFE9CE"/>
+<text x="97.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#954800">16</text>
+<text x="97.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#954800">B2</text>
+<rect x="150.0" y="287" width="94.0" height="83" rx="7" fill="#F4F7F9"/>
+<text x="197.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">17</text>
+<text x="197.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">—</text>
+<rect x="250.0" y="287" width="94.0" height="83" rx="7" fill="#E5EDF2"/>
+<text x="297.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">18</text>
+<text x="297.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">GND</text>
+<rect x="350.0" y="287" width="94.0" height="83" rx="7" fill="#F4F7F9"/>
+<text x="397.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">19</text>
+<text x="397.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">—</text>
+<rect x="450.0" y="287" width="94.0" height="83" rx="7" fill="#F4F7F9"/>
+<text x="497.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">20</text>
+<text x="497.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">—</text>
+<rect x="550.0" y="287" width="94.0" height="83" rx="7" fill="#F4F7F9"/>
+<text x="597.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">21</text>
+<text x="597.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">—</text>
+<rect x="650.0" y="287" width="94.0" height="83" rx="7" fill="#F4F7F9"/>
+<text x="697.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#405F73">22</text>
+<text x="697.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#405F73">—</text>
+<rect x="750.0" y="287" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="797.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">23</text>
+<text x="797.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Sub −</text>
+<rect x="850.0" y="287" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="897.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">24</text>
+<text x="897.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Dash R −</text>
+<rect x="950.0" y="287" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="997.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">25</text>
+<text x="997.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Center −</text>
+<rect x="1050.0" y="287" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="1097.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">26</text>
+<text x="1097.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Front L −</text>
+<rect x="1150.0" y="287" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="1197.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">27</text>
+<text x="1197.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Front R −</text>
+<rect x="1250.0" y="287" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="1297.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">28</text>
+<text x="1297.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Dash L −</text>
+<rect x="1350.0" y="287" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="1397.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">29</text>
+<text x="1397.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Rear L −</text>
+<rect x="1450.0" y="287" width="94.0" height="83" rx="7" fill="#D5F0E9"/>
+<text x="1497.0" y="321" text-anchor="middle" font-size="26" font-weight="700" fill="#006964">30</text>
+<text x="1497.0" y="352" text-anchor="middle" font-size="18" font-weight="700" fill="#006964">Rear R −</text>
+<text x="50" y="417" text-anchor="start" font-size="26" font-weight="700" fill="#112E46">Terminal pairs</text>
+<text x="1550" y="416" text-anchor="end" font-size="21" font-weight="400" fill="#405F73">Colors refer to the amplifier end. Each pair follows the same order across the row.</text>
+<rect x="50" y="438" width="1500" height="48" rx="6" fill="#112E46"/>
+<text x="73" y="469" text-anchor="start" font-size="21" font-weight="700" fill="white">Circuit</text>
+<text x="405" y="469" text-anchor="start" font-size="21" font-weight="700" fill="white">R81   + or first</text>
+<text x="670" y="469" text-anchor="start" font-size="21" font-weight="700" fill="white">R81   − or second</text>
+<text x="945" y="469" text-anchor="start" font-size="21" font-weight="700" fill="white">Endpoint</text>
+<text x="1220" y="469" text-anchor="start" font-size="21" font-weight="700" fill="white">Path</text>
+<rect x="50" y="486" width="1500" height="49" rx="0" fill="#F4F7F9"/>
+<rect x="50" y="486" width="6" height="49" rx="0" fill="#006964"/>
+<text x="73" y="518" text-anchor="start" font-size="21" font-weight="700" fill="#006964">LH cargo woofer</text>
+<text x="405" y="518" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">8 sky blue</text>
+<text x="670" y="518" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">23 red</text>
+<text x="945" y="518" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">L135 1 / 2</text>
+<text x="1220" y="518" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Speaker harness</text>
+<rect x="50" y="535" width="1500" height="49" rx="0" fill="#FFFFFF"/>
+<rect x="50" y="535" width="6" height="49" rx="0" fill="#006964"/>
+<text x="73" y="567" text-anchor="start" font-size="21" font-weight="700" fill="#006964">RH dash corner</text>
+<text x="405" y="567" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">9 pink</text>
+<text x="670" y="567" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">24 violet</text>
+<text x="945" y="567" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">i197 4 / 3</text>
+<text x="1220" y="567" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Via telematics module</text>
+<rect x="50" y="584" width="1500" height="49" rx="0" fill="#F4F7F9"/>
+<rect x="50" y="584" width="6" height="49" rx="0" fill="#006964"/>
+<text x="73" y="616" text-anchor="start" font-size="21" font-weight="700" fill="#006964">Dash center</text>
+<text x="405" y="616" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">10 blue</text>
+<text x="670" y="616" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">25 beige</text>
+<text x="945" y="616" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">i196 2 / 1</text>
+<text x="1220" y="616" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Speaker harness</text>
+<rect x="50" y="633" width="1500" height="49" rx="0" fill="#FFFFFF"/>
+<rect x="50" y="633" width="6" height="49" rx="0" fill="#006964"/>
+<text x="73" y="665" text-anchor="start" font-size="21" font-weight="700" fill="#006964">LH front door</text>
+<text x="405" y="665" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">11 light green</text>
+<text x="670" y="665" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">26 blue</text>
+<text x="945" y="665" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Df58 1 / 2</text>
+<text x="1220" y="665" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Speaker harness</text>
+<rect x="50" y="682" width="1500" height="49" rx="0" fill="#F4F7F9"/>
+<rect x="50" y="682" width="6" height="49" rx="0" fill="#006964"/>
+<text x="73" y="714" text-anchor="start" font-size="21" font-weight="700" fill="#006964">RH front door</text>
+<text x="405" y="714" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">12 brown</text>
+<text x="670" y="714" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">27 pink</text>
+<text x="945" y="714" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Df57 1 / 2</text>
+<text x="1220" y="714" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Speaker harness</text>
+<rect x="50" y="731" width="1500" height="49" rx="0" fill="#FFFFFF"/>
+<rect x="50" y="731" width="6" height="49" rx="0" fill="#006964"/>
+<text x="73" y="763" text-anchor="start" font-size="21" font-weight="700" fill="#006964">LH dash corner</text>
+<text x="405" y="763" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">13 brown</text>
+<text x="670" y="763" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">28 gray</text>
+<text x="945" y="763" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">i198 4 / 3</text>
+<text x="1220" y="763" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Via telematics module</text>
+<rect x="50" y="780" width="1500" height="49" rx="0" fill="#F4F7F9"/>
+<rect x="50" y="780" width="6" height="49" rx="0" fill="#006964"/>
+<text x="73" y="812" text-anchor="start" font-size="21" font-weight="700" fill="#006964">LH rear door</text>
+<text x="405" y="812" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">14 sky blue</text>
+<text x="670" y="812" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">29 green</text>
+<text x="945" y="812" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Dr46 1 / 2</text>
+<text x="1220" y="812" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Speaker harness</text>
+<rect x="50" y="829" width="1500" height="49" rx="0" fill="#FFFFFF"/>
+<rect x="50" y="829" width="6" height="49" rx="0" fill="#006964"/>
+<text x="73" y="861" text-anchor="start" font-size="21" font-weight="700" fill="#006964">RH rear door</text>
+<text x="405" y="861" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">15 white</text>
+<text x="670" y="861" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">30 red</text>
+<text x="945" y="861" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Dr45 1 / 2</text>
+<text x="1220" y="861" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Speaker harness</text>
+<rect x="50" y="878" width="1500" height="49" rx="0" fill="#F4F7F9"/>
+<rect x="50" y="878" width="6" height="49" rx="0" fill="#954800"/>
+<text x="73" y="910" text-anchor="start" font-size="21" font-weight="700" fill="#954800">Battery feeds</text>
+<text x="405" y="910" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">1 beige</text>
+<text x="670" y="910" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">16 blue</text>
+<text x="945" y="910" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">R52   11 / 12</text>
+<text x="1220" y="910" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Shared upstream fuse</text>
+<rect x="50" y="927" width="1500" height="49" rx="0" fill="#FFFFFF"/>
+<rect x="50" y="927" width="6" height="49" rx="0" fill="#405F73"/>
+<text x="73" y="959" text-anchor="start" font-size="21" font-weight="700" fill="#405F73">Chassis grounds</text>
+<text x="405" y="959" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">3 black</text>
+<text x="670" y="959" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">18 black</text>
+<text x="945" y="959" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">GB3</text>
+<text x="1220" y="959" text-anchor="start" font-size="21" font-weight="400" fill="#112E46">Rear ground point</text>
+<rect x="50" y="988" width="1500" height="2" rx="0" fill="#DDE5EB"/>
+<text x="50" y="1025" text-anchor="start" font-size="21" font-weight="700" fill="#112E46">Speaker negatives use individual conductors. The two dash corners pass through the telematics module.</text>
+<text x="50" y="1061" text-anchor="start" font-size="19" font-weight="400" fill="#405F73">Source    Subaru G2610BE rev. 037   /   Audio and Navigation   /   Amplifier ET-11212   ·   See hardware/audio.md for full circuit paths.</text>
+</g></svg>

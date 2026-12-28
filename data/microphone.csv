@@ -1,0 +1,7 @@
+Roof circuit,Microphone side color,Rf3 ↔ Rf11 cavity,Between junctions,Rf2 ↔ i52 cavity,Module end,Reference
+Mic 1 signal,White,7,Green,3,DCM i106 6 violet,hardware/audio.md#dcm-and-microphone-paths
+Mic 1 return,Black,16,Red,4,DCM i106 14 sky blue,hardware/audio.md#dcm-and-microphone-paths
+Mic 1 supply from DCM,Red,5,Yellow,5,"DCM i106 8 gray, labeled 5 V",hardware/audio.md#dcm-and-microphone-paths
+Mic 2 signal,Blue,6,Pink,14,Cockpit i101 20 blue,hardware/audio.md#dcm-and-microphone-paths
+Mic 2 return,Yellow,15,Blue,15,Cockpit i101 21 red,hardware/audio.md#dcm-and-microphone-paths
+Mic 2 detect,Green,14,Light green,13,Cockpit i101 19 white,hardware/audio.md#dcm-and-microphone-paths

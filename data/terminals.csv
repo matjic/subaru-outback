@@ -1,0 +1,730 @@
+Connector,Cavity,Function,Wire color,Circuit path,Applicability and limits,Source
+Ad1,1,DCM USB ground,black,Ad1–1 ↔ Ad18–2,Telematics,hardware/audio.md#dcm-and-microphone-paths
+Ad1,2,DCM USB VBUS,red,Ad1–2 ↔ Ad18–3,Telematics,hardware/audio.md#dcm-and-microphone-paths
+Ad1,3,DCM USB D+,green,Ad1–3 ↔ Ad18–1,Telematics,hardware/audio.md#dcm-and-microphone-paths
+Ad1,4,DCM USB D−,white,Ad1–4 ↔ Ad18–4,Telematics,hardware/audio.md#dcm-and-microphone-paths
+Ad2,3,Data +,,Ad2–3 ↔ Ad51–1,,hardware/cockpit.md#instrument-panel-media-port
+Ad2,4,Data −,,Ad2–4 ↔ Ad51–4,,hardware/cockpit.md#instrument-panel-media-port
+Ad3,1,Optional CD return,,Ad3–1 ↔ Ad17–1,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+Ad3,2,Optional CD VBUS,,Ad3–2 ↔ Ad17–2,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+Ad3,3,Optional CD data +,,Ad3–3 ↔ Ad17–3,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+Ad3,4,Optional CD data −,,Ad3–4 ↔ Ad17–4,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+Ad4,1,Meter video,,Ad4–1 ↔ Ad16–1,"Shielded meter data link, LVDS function",hardware/cockpit.md#display-and-instrument-cluster
+Ad5,1,Bluetooth,,Ad5–1 ↔ Ad14–1,Bluetooth antenna path,hardware/cockpit.md#display-and-instrument-cluster
+Ad6,1,Wi-Fi,,Ad6–1 ↔ Ad13–1,Wi-Fi antenna path,hardware/cockpit.md#display-and-instrument-cluster
+Ad8,1,"CID video, Data −",,Ad8–1 ↔ Ad12–1,,hardware/cockpit.md#display-and-instrument-cluster
+Ad8,2,"CID video, data +",,Ad8–2 ↔ Ad12–2,,hardware/cockpit.md#display-and-instrument-cluster
+Ad8,3,"CID video, ground",,Ad8–3 ↔ Ad12–3,,hardware/cockpit.md#display-and-instrument-cluster
+Ad9,1,"CID feeds, Backup",,Ad9–1 ↔ Ad11–4,,hardware/cockpit.md#display-and-instrument-cluster
+Ad9,2,CID ground,,Ad9–2 ↔ Ad11–5,Supply return,hardware/cockpit.md#display-and-instrument-cluster
+Ad9,3,"CID feeds, ignition",,Ad9–3 ↔ Ad11–8,,hardware/cockpit.md#display-and-instrument-cluster
+Ad9,4,"CID illumination, Positive",,Ad9–4 ↔ Ad11–3,,hardware/cockpit.md#display-and-instrument-cluster
+Ad9,5,"CID illumination, negative",,Ad9–5 ↔ Ad11–7,,hardware/cockpit.md#display-and-instrument-cluster
+Ad9,8,CID serial,,Ad9–8 ↔ Ad11–1,UART2,hardware/cockpit.md#display-and-instrument-cluster
+Ad11,1,CID serial,,Ad9–8 ↔ Ad11–1,UART2,hardware/cockpit.md#display-and-instrument-cluster
+Ad11,3,"CID illumination, Positive",,Ad9–4 ↔ Ad11–3,,hardware/cockpit.md#display-and-instrument-cluster
+Ad11,4,"CID feeds, Backup",,Ad9–1 ↔ Ad11–4,,hardware/cockpit.md#display-and-instrument-cluster
+Ad11,5,CID ground,,Ad9–2 ↔ Ad11–5,Supply return,hardware/cockpit.md#display-and-instrument-cluster
+Ad11,7,"CID illumination, negative",,Ad9–5 ↔ Ad11–7,,hardware/cockpit.md#display-and-instrument-cluster
+Ad11,8,"CID feeds, ignition",,Ad9–3 ↔ Ad11–8,,hardware/cockpit.md#display-and-instrument-cluster
+Ad12,1,"CID video, Data −",,Ad8–1 ↔ Ad12–1,,hardware/cockpit.md#display-and-instrument-cluster
+Ad12,2,"CID video, data +",,Ad8–2 ↔ Ad12–2,,hardware/cockpit.md#display-and-instrument-cluster
+Ad12,3,"CID video, ground",,Ad8–3 ↔ Ad12–3,,hardware/cockpit.md#display-and-instrument-cluster
+Ad13,1,Wi-Fi,,Ad6–1 ↔ Ad13–1,Wi-Fi antenna path,hardware/cockpit.md#display-and-instrument-cluster
+Ad14,1,Bluetooth,,Ad5–1 ↔ Ad14–1,Bluetooth antenna path,hardware/cockpit.md#display-and-instrument-cluster
+Ad16,1,Meter video,,Ad4–1 ↔ Ad16–1,"Shielded meter data link, LVDS function",hardware/cockpit.md#display-and-instrument-cluster
+Ad17,1,Optional CD return,,Ad3–1 ↔ Ad17–1,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+Ad17,2,Optional CD VBUS,,Ad3–2 ↔ Ad17–2,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+Ad17,3,Optional CD data +,,Ad3–3 ↔ Ad17–3,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+Ad17,4,Optional CD data −,,Ad3–4 ↔ Ad17–4,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+Ad18,1,DCM USB D+,green,Ad1–3 ↔ Ad18–1,Telematics,hardware/audio.md#dcm-and-microphone-paths
+Ad18,2,DCM USB ground,black,Ad1–1 ↔ Ad18–2,Telematics,hardware/audio.md#dcm-and-microphone-paths
+Ad18,3,DCM USB VBUS,red,Ad1–2 ↔ Ad18–3,Telematics,hardware/audio.md#dcm-and-microphone-paths
+Ad18,4,DCM USB D−,white,Ad1–4 ↔ Ad18–4,Telematics,hardware/audio.md#dcm-and-microphone-paths
+Ad51,1,Data +,,Ad2–3 ↔ Ad51–1,,hardware/cockpit.md#instrument-panel-media-port
+Ad51,4,Data −,,Ad2–4 ↔ Ad51–4,,hardware/cockpit.md#instrument-panel-media-port
+An25,1,AM/FM secondary,,An41–1 ↔ An25–1,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+An25,3,AM/FM main,,An41–2 ↔ An25–3,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+An41,1,AM/FM secondary,,An41–1 ↔ An25–1,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+An41,2,AM/FM main,,An41–2 ↔ An25–3,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+An42,1,Satellite radio,,An42–1 ↔ An63–2,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+An43,1,Navigation GPS,,An43–1 ↔ An64–3,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+An63,2,Satellite radio,,An42–1 ↔ An63–2,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+An64,3,Navigation GPS,,An43–1 ↔ An64–3,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+B1,4,Cockpit battery,,Cabin fuse 37 ↔ B1–4 ↔ B8–6 ↔ i4–11 ↔ i102–9,"15 A, Battery, 11–15 V continuously",hardware/power.md#cabin-fuse-assignments
+B2,1,Converter 1 ignition,,Cabin fuse 5 ↔ B2–1 ↔ B11–12,"10 A, IG2",hardware/power.md#cabin-fuse-assignments
+B3,1,Converter 1 ACC,,Cabin fuse 9 ↔ B3–1 ↔ B11–10,"7.5 A, Accessory relay 1",hardware/power.md#cabin-fuse-assignments
+B8,6,Cockpit battery,,Cabin fuse 37 ↔ B1–4 ↔ B8–6 ↔ i4–11 ↔ i102–9,"15 A, Battery, 11–15 V continuously",hardware/power.md#cabin-fuse-assignments
+B11,7,DC/DC 1 ACC output,,B11–7,,hardware/power.md#auto-start-stop-and-audio-supplies
+B11,8,DC/DC 1 IGN output,,B11–8,,hardware/power.md#auto-start-stop-and-audio-supplies
+B11,9,LIN,,B62–17 ↔ B11–9 ↔ i16–1 ↔ B91–3 ↔ Bt52–1,"Shared circuit, no physical order implied",hardware/power.md#auto-start-stop-and-audio-supplies
+B11,10,Converter 1 ACC,,Cabin fuse 9 ↔ B3–1 ↔ B11–10,"7.5 A, Accessory relay 1",hardware/power.md#cabin-fuse-assignments
+B11,11,DDC to ISS inputs,,B62–7 ↔ B11–11 ↔ i16–3,"Shared circuit, no physical order implied",hardware/power.md#auto-start-stop-and-audio-supplies
+B11,12,Converter 1 ignition,,Cabin fuse 5 ↔ B2–1 ↔ B11–12,"10 A, IG2",hardware/power.md#cabin-fuse-assignments
+B11,14,DC/DC 1 B2 output,,B11–14 ↔ Cabin distribution,,hardware/power.md#auto-start-stop-and-audio-supplies
+B12,1,DC/DC 1 B1 output,,B12–1 ↔ B43/i23–3 ↔ i102–4,11–15 V continuously at cockpit,hardware/power.md#auto-start-stop-and-audio-supplies
+B12,3,DC/DC 1 B1 input,,B12–3 ↔ M/B fuse 34,,hardware/power.md#auto-start-stop-and-audio-supplies
+B12,4,DC/DC 1 ground,,B12–4 ↔ B152,,hardware/power.md#auto-start-stop-and-audio-supplies
+B12,5,DC/DC 1 B2 input,,B12–5 ↔ SBF-11,,hardware/power.md#auto-start-stop-and-audio-supplies
+B41,4,DC/DC 2 shared input,,SBF-10 ↔ B41/i21–4,,hardware/power.md#auto-start-stop-and-audio-supplies
+B43,3,DC/DC 1 B1 output,,B12–1 ↔ B43/i23–3 ↔ i102–4,11–15 V continuously at cockpit,hardware/power.md#auto-start-stop-and-audio-supplies
+B43,5,"Front seat, Battery",,i12–3 ↔ i23/B43–5 ↔ Main fuse 35,Without ventilation,hardware/climate.md#front-seat-heating
+B62,3,PU1 CAN H,,B62–3 ↔ PU1 CAN ↔ i88–24,"Engine control module, FB",hardware/networks.md#powertrain-and-driver-assistance
+B62,4,PU2 CAN H,,B62–4 ↔ PU2 CAN ↔ i88–7,"Engine control module, FB",hardware/networks.md#powertrain-and-driver-assistance
+B62,7,DDC to ISS inputs,,B62–7 ↔ B11–11 ↔ i16–3,"Shared circuit, no physical order implied",hardware/power.md#auto-start-stop-and-audio-supplies
+B62,14,PU1 CAN L,,B62–14 ↔ PU1 CAN ↔ i88–23,"Engine control module, FB",hardware/networks.md#powertrain-and-driver-assistance
+B62,15,PU2 CAN L,,B62–15 ↔ PU2 CAN ↔ i88–8,"Engine control module, FB",hardware/networks.md#powertrain-and-driver-assistance
+B62,17,LIN,,B62–17 ↔ B11–9 ↔ i16–1 ↔ B91–3 ↔ Bt52–1,"Shared circuit, no physical order implied",hardware/power.md#auto-start-stop-and-audio-supplies
+B66,5,PU1 CAN H,,B66–5 ↔ PU1 CAN ↔ i88–24,Vehicle dynamics control,hardware/networks.md#powertrain-and-driver-assistance
+B66,11,Chassis CAN H,,B66–11 ↔ Chassis CAN ↔ i88–26,Vehicle dynamics control,hardware/networks.md#powertrain-and-driver-assistance
+B66,19,PU1 CAN L,,B66–19 ↔ PU1 CAN ↔ i88–23,Vehicle dynamics control,hardware/networks.md#powertrain-and-driver-assistance
+B66,25,Chassis CAN L,,B66–25 ↔ Chassis CAN ↔ i88–25,Vehicle dynamics control,hardware/networks.md#powertrain-and-driver-assistance
+B68,8,Body CAN H,,B68–8 ↔ Body CAN ↔ i88–5,Front relay controller,hardware/networks.md#cabin-displays-and-diagnostic-socket
+B68,9,Body CAN L,,B68–9 ↔ Body CAN ↔ i88–6,Front relay controller,hardware/networks.md#cabin-displays-and-diagnostic-socket
+B73,17,Body CAN H,,B73–17 ↔ Body CAN ↔ i88–5,Body integrated unit,hardware/networks.md#cabin-displays-and-diagnostic-socket
+B73,19,Body CAN L,,B73–19 ↔ Body CAN ↔ i88–6,Body integrated unit,hardware/networks.md#cabin-displays-and-diagnostic-socket
+B77,2,Advanced Safety CAN H,,B77–2 ↔ Advanced Safety CAN ↔ i88–34,Electric power steering,hardware/networks.md#powertrain-and-driver-assistance
+B77,3,Advanced Safety CAN L,,B77–3 ↔ Advanced Safety CAN ↔ i88–33,Electric power steering,hardware/networks.md#powertrain-and-driver-assistance
+B77,5,Chassis CAN L,,B77–5 ↔ Chassis CAN ↔ i88–25,Electric power steering,hardware/networks.md#powertrain-and-driver-assistance
+B77,6,Chassis CAN H,,B77–6 ↔ Chassis CAN ↔ i88–26,Electric power steering,hardware/networks.md#powertrain-and-driver-assistance
+B78,15,Body CAN H,,B78–15 ↔ Body CAN ↔ i88–5,"Automatic headlight leveling, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
+B78,16,Body CAN L,,B78–16 ↔ Body CAN ↔ i88–6,"Automatic headlight leveling, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
+B79,5,"Rear camera, Camera supply",,Db37–2 ↔ B79–5,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+B79,7,NTSC +,,B79–7 ↔ i101–28,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+B79,13,"Rear camera, Video return",,Db37–3 ↔ B79–13,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+B79,14,"Rear camera, Video data",,Db37–4 ↔ B79–14,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+B79,20,Advanced Safety CAN H,,B79–20 ↔ Advanced Safety CAN ↔ i88–34,"Front view camera controller, if fitted",hardware/networks.md#powertrain-and-driver-assistance
+B79,25,"Rear camera, Camera ground",,Db37–1 ↔ B79–25,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+B79,27,NTSC −,,B79–27 ↔ i101–29,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+B79,40,Advanced Safety CAN L,,B79–40 ↔ Advanced Safety CAN ↔ i88–33,"Front view camera controller, if fitted",hardware/networks.md#powertrain-and-driver-assistance
+B91,3,LIN,,B62–17 ↔ B11–9 ↔ i16–1 ↔ B91–3 ↔ Bt52–1,"Shared circuit, no physical order implied",hardware/power.md#auto-start-stop-and-audio-supplies
+B98,1,Refrigerant pressure sensor return,,B98–1 ↔ i108–7,Shared circuit,hardware/climate.md#sensor-channels
+B98,2,Refrigerant pressure sensor reference,,B98–2 ↔ i107–6,Shared circuit,hardware/climate.md#sensor-channels
+B98,3,Refrigerant pressure,,B98–3 ↔ i107–24,"At module, ignition on, 0.5–4.9 V",hardware/climate.md#sensor-channels
+Bt41,1,Flow sensor reference,,Bt41–1 ↔ i107–6,Shared circuit,hardware/climate.md#sensor-channels
+Bt41,2,Flow sensor return,,Bt41–2 ↔ i108–7,Shared circuit,hardware/climate.md#sensor-channels
+Bt41,3,Flow,,Bt41–3 ↔ i108–18,"At module, ignition on, 0.3–4.7 V with blower and A/C on",hardware/climate.md#sensor-channels
+Bt52,1,LIN,,B62–17 ↔ B11–9 ↔ i16–1 ↔ B91–3 ↔ Bt52–1,"Shared circuit, no physical order implied",hardware/power.md#auto-start-stop-and-audio-supplies
+C2,1,Console USB power module supply,,C62–5 ↔ FB-51 ↔ i62/C2–1,"Option, vehicle supply side",hardware/power.md#accessory-sockets-and-console-charging
+C2,2,Console socket supply,,C61–2 ↔ FB-37 ↔ i62/C2–2,120 W combined across sockets,hardware/power.md#accessory-sockets-and-console-charging
+C2,4,Console USB power module return,,C62–1 ↔ GB1 ↔ i62/C2–4,,hardware/power.md#accessory-sockets-and-console-charging
+C2,5,Console socket return,,C61–1 ↔ GB1 ↔ i62/C2–5,,hardware/power.md#accessory-sockets-and-console-charging
+C3,1,"LH rear heater, High indicator",,C34–8 ↔ R58/C3–1 ↔ R84–14,If fitted,hardware/climate.md#rear-seat-heating
+C3,2,"LH rear heater, Switch input",,C34–6 ↔ R58/C3–2 ↔ R84–6,If fitted,hardware/climate.md#rear-seat-heating
+C3,3,"RH rear heater, Low indicator",,C33–7 ↔ R58/C3–3 ↔ R84–2,If fitted,hardware/climate.md#rear-seat-heating
+C3,4,"RH rear heater, Switch input",,C33–6 ↔ R58/C3–4 ↔ R84–8,If fitted,hardware/climate.md#rear-seat-heating
+C3,5,"RH rear heater, High indicator",,C33–8 ↔ R58/C3–5 ↔ R84–4,If fitted,hardware/climate.md#rear-seat-heating
+C3,6,"LH rear heater, Low indicator",,C34–7 ↔ R58/C3–6 ↔ R84–16,If fitted,hardware/climate.md#rear-seat-heating
+C3,10,LH rear switch ground,,C34–4 ↔ R58/C3–10 ↔ GB3,If fitted,hardware/climate.md#rear-seat-heating
+C3,10,RH rear switch ground,,C33–4 ↔ R58/C3–10 ↔ GB3,If fitted,hardware/climate.md#rear-seat-heating
+C33,4,RH rear switch ground,,C33–4 ↔ R58/C3–10 ↔ GB3,If fitted,hardware/climate.md#rear-seat-heating
+C33,6,"RH rear heater, Switch input",,C33–6 ↔ R58/C3–4 ↔ R84–8,If fitted,hardware/climate.md#rear-seat-heating
+C33,7,"RH rear heater, Low indicator",,C33–7 ↔ R58/C3–3 ↔ R84–2,If fitted,hardware/climate.md#rear-seat-heating
+C33,8,"RH rear heater, High indicator",,C33–8 ↔ R58/C3–5 ↔ R84–4,If fitted,hardware/climate.md#rear-seat-heating
+C34,4,LH rear switch ground,,C34–4 ↔ R58/C3–10 ↔ GB3,If fitted,hardware/climate.md#rear-seat-heating
+C34,6,"LH rear heater, Switch input",,C34–6 ↔ R58/C3–2 ↔ R84–6,If fitted,hardware/climate.md#rear-seat-heating
+C34,7,"LH rear heater, Low indicator",,C34–7 ↔ R58/C3–6 ↔ R84–16,If fitted,hardware/climate.md#rear-seat-heating
+C34,8,"LH rear heater, High indicator",,C34–8 ↔ R58/C3–1 ↔ R84–14,If fitted,hardware/climate.md#rear-seat-heating
+C61,1,Console socket return,black,C61–1 ↔ GB1 ↔ i62/C2–5,,hardware/power.md#accessory-sockets-and-console-charging
+C61,2,Console socket supply,yellow,C61–2 ↔ FB-37 ↔ i62/C2–2,120 W combined across sockets,hardware/power.md#accessory-sockets-and-console-charging
+C62,1,Console USB power module return,black,C62–1 ↔ GB1 ↔ i62/C2–4,,hardware/power.md#accessory-sockets-and-console-charging
+C62,5,Console USB power module supply,yellow,C62–5 ↔ FB-51 ↔ i62/C2–1,"Option, vehicle supply side",hardware/power.md#accessory-sockets-and-console-charging
+Db37,1,"Rear camera, Camera ground",,Db37–1 ↔ i101–26,Without front-view monitor,hardware/cockpit.md#rear-camera-variants
+Db37,1,"Rear camera, Camera ground",,Db37–1 ↔ B79–25,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+Db37,2,"Rear camera, Camera supply",,Db37–2 ↔ i101–27,Without front-view monitor,hardware/cockpit.md#rear-camera-variants
+Db37,2,"Rear camera, Camera supply",,Db37–2 ↔ B79–5,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+Db37,3,"Rear camera, Video return",,Db37–3 ↔ i101–29,Without front-view monitor,hardware/cockpit.md#rear-camera-variants
+Db37,3,"Rear camera, Video return",,Db37–3 ↔ B79–13,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+Db37,4,"Rear camera, Video data",,Db37–4 ↔ i101–28,Without front-view monitor,hardware/cockpit.md#rear-camera-variants
+Db37,4,"Rear camera, Video data",,Db37–4 ↔ B79–14,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+Df11,3,RH front door +,,R81–12 ↔ R52/i32–1 ↔ i29/Df11–3 ↔ Df57–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+Df11,4,RH front door −,,R81–27 ↔ R52/i32–2 ↔ i29/Df11–4 ↔ Df57–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+Df12,5,LH front door +,,R81–11 ↔ R52/i32–3 ↔ i30/Df12–5 ↔ Df58–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+Df12,6,LH front door −,,R81–26 ↔ R52/i32–4 ↔ i30/Df12–6 ↔ Df58–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+Df22,3,Body CAN H,,Df22–3 ↔ Body CAN ↔ i88–5,"Left mirror, with seat memory",hardware/networks.md#cabin-displays-and-diagnostic-socket
+Df22,4,Body CAN L,,Df22–4 ↔ Body CAN ↔ i88–6,"Left mirror, with seat memory",hardware/networks.md#cabin-displays-and-diagnostic-socket
+Df24,3,Body CAN H,,Df24–3 ↔ Body CAN ↔ i88–5,"Right mirror, with seat memory",hardware/networks.md#cabin-displays-and-diagnostic-socket
+Df24,4,Body CAN L,,Df24–4 ↔ Body CAN ↔ i88–6,"Right mirror, with seat memory",hardware/networks.md#cabin-displays-and-diagnostic-socket
+Df57,1,RH front door +,violet,R81–12 ↔ R52/i32–1 ↔ i29/Df11–3 ↔ Df57–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+Df57,2,RH front door −,gray,R81–27 ↔ R52/i32–2 ↔ i29/Df11–4 ↔ Df57–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+Df58,1,LH front door +,violet,R81–11 ↔ R52/i32–3 ↔ i30/Df12–5 ↔ Df58–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+Df58,2,LH front door −,gray,R81–26 ↔ R52/i32–4 ↔ i30/Df12–6 ↔ Df58–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+Dr1,6,RH rear door −,,R81–30 ↔ R56/Dr1–6 ↔ Dr45–2,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+Dr1,12,RH rear door +,,R81–15 ↔ R56/Dr1–12 ↔ Dr45–1,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+Dr2,6,LH rear door −,,R81–29 ↔ R60/L21–2 ↔ L56/Dr2–6 ↔ Dr46–2,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+Dr2,12,LH rear door +,,R81–14 ↔ R60/L21–1 ↔ L56/Dr2–12 ↔ Dr46–1,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+Dr45,1,RH rear door +,brown,R81–15 ↔ R56/Dr1–12 ↔ Dr45–1,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+Dr45,2,RH rear door −,white,R81–30 ↔ R56/Dr1–6 ↔ Dr45–2,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+Dr46,1,LH rear door +,brown,R81–14 ↔ R60/L21–1 ↔ L56/Dr2–12 ↔ Dr46–1,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+Dr46,2,LH rear door −,white,R81–29 ↔ R60/L21–2 ↔ L56/Dr2–6 ↔ Dr46–2,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+i2,21,Optional CD battery,,Cabin fuse 30 ↔ i2–21 ↔ i104–1,"7.5 A, Battery",hardware/power.md#cabin-fuse-assignments
+i4,11,Cockpit battery,,Cabin fuse 37 ↔ B1–4 ↔ B8–6 ↔ i4–11 ↔ i102–9,"15 A, Battery, 11–15 V continuously",hardware/power.md#cabin-fuse-assignments
+i5,1,Converter 2 ignition,,Cabin fuse 5 ↔ i5–1 ↔ i16–4,"10 A, IG2",hardware/power.md#cabin-fuse-assignments
+i6,3,Amplifier ACC,,Cabin fuse 4 ↔ i6–3 ↔ i32/R52–31 ↔ R82–12,"15 A, Accessory relay 1, 11–15 V with ACC on",hardware/power.md#cabin-fuse-assignments
+i6,4,Cockpit ignition,,Cabin fuse 8 ↔ i6–4 ↔ i102–3,"10 A, IG1, 11–15 V with ignition on",hardware/power.md#cabin-fuse-assignments
+i6,6,Console supply,,Cabin fuse 7 ↔ i6–6 ↔ FB-37,"20 A, Accessory relay 2",hardware/power.md#cabin-fuse-assignments
+i6,9,Socket supply,,Cabin fuse 2 ↔ i6–9 ↔ FB-36,"20 A, Accessory relay 2",hardware/power.md#cabin-fuse-assignments
+i12,1,"Front seat, Accessory",,i12–1 ↔ Cabin fuse 9,Without ventilation,hardware/climate.md#front-seat-heating
+i12,2,"Front seat, Ground",,i12–2 ↔ GB2,Without ventilation,hardware/climate.md#front-seat-heating
+i12,3,"Front seat, Battery",,i12–3 ↔ i23/B43–5 ↔ Main fuse 35,Without ventilation,hardware/climate.md#front-seat-heating
+i12,4,"Driver cushion, Supply",,i12–4 ↔ i35/L51–4 ↔ L57/St2–9 ↔ St28/St10–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+i12,4,"Passenger cushion, Supply",,i12–4 ↔ i31/R51–6 ↔ R57/St1–9 ↔ St27/St9–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+i15,1,DC/DC 2 B1 input,,i15–1 ↔ SBF-10,,hardware/power.md#auto-start-stop-and-audio-supplies
+i15,2,Converter 2 ground,,i15–2 ↔ GB1,,hardware/power.md#ground-locations
+i15,3,"Amplifier battery, DC/DC 2 B1 output",light green,i15–3 ↔ i32/R52–11 ↔ R81–1,Battery voltage continuously at amplifier,hardware/power.md#auto-start-stop-and-audio-supplies
+i15,4,DC/DC 2 B2 input,,i15–4 ↔ SBF-10,,hardware/power.md#auto-start-stop-and-audio-supplies
+i15,5,Converter 2 ground,,i15–5 ↔ GB1,,hardware/power.md#ground-locations
+i15,6,"Amplifier battery, DC/DC 2 B2 output",pink,i15–6 ↔ i32/R52–12 ↔ R81–16,Battery voltage continuously at amplifier,hardware/power.md#auto-start-stop-and-audio-supplies
+i16,1,LIN,,B62–17 ↔ B11–9 ↔ i16–1 ↔ B91–3 ↔ Bt52–1,"Shared circuit, no physical order implied",hardware/power.md#auto-start-stop-and-audio-supplies
+i16,3,DDC to ISS inputs,,B62–7 ↔ B11–11 ↔ i16–3,"Shared circuit, no physical order implied",hardware/power.md#auto-start-stop-and-audio-supplies
+i16,4,Converter 2 ignition,,Cabin fuse 5 ↔ i5–1 ↔ i16–4,"10 A, IG2",hardware/power.md#cabin-fuse-assignments
+i21,4,DC/DC 2 shared input,,SBF-10 ↔ B41/i21–4,,hardware/power.md#auto-start-stop-and-audio-supplies
+i23,3,DC/DC 1 B1 output,,B12–1 ↔ B43/i23–3 ↔ i102–4,11–15 V continuously at cockpit,hardware/power.md#auto-start-stop-and-audio-supplies
+i23,5,"Front seat, Battery",,i12–3 ↔ i23/B43–5 ↔ Main fuse 35,Without ventilation,hardware/climate.md#front-seat-heating
+i29,3,RH front door +,blue,R81–12 ↔ R52/i32–1 ↔ i29/Df11–3 ↔ Df57–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+i29,4,RH front door −,white,R81–27 ↔ R52/i32–2 ↔ i29/Df11–4 ↔ Df57–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+i30,5,LH front door +,violet,R81–11 ↔ R52/i32–3 ↔ i30/Df12–5 ↔ Df58–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+i30,6,LH front door −,gray,R81–26 ↔ R52/i32–4 ↔ i30/Df12–6 ↔ Df58–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+i31,1,RH dash corner +,,R81–9 ↔ R51/i31–1 ↔ i197–4,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+i31,1,"RH dash corner +, DCM input",,R81–9 ↔ R51/i31–1 ↔ i106–11,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i31,2,RH dash corner −,,R81–24 ↔ R51/i31–2 ↔ i197–3,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+i31,2,"RH dash corner −, DCM input",,R81–24 ↔ R51/i31–2 ↔ i106–3,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i31,3,LH dash corner +,,R81–13 ↔ R51/i31–3 ↔ i198–4,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+i31,3,"LH dash corner +, DCM input",,R81–13 ↔ R51/i31–3 ↔ i106–9,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i31,4,LH dash corner −,,R81–28 ↔ R51/i31–4 ↔ i198–3,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+i31,4,"LH dash corner −, DCM input",,R81–28 ↔ R51/i31–4 ↔ i106–1,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i31,5,"Passenger cushion, Heater",,i108–5 ↔ i31/R51–5 ↔ R57/St1–15 ↔ St27/St9–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+i31,6,"Passenger cushion, Supply",,i12–4 ↔ i31/R51–6 ↔ R57/St1–9 ↔ St27/St9–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+i31,7,"Rear heater, Ignition",,R83–5 ↔ i31/R51–7 ↔ Cabin fuse 19,If fitted,hardware/climate.md#rear-seat-heating
+i31,20,"Passenger cushion, Sensor return",,i108–7 ↔ i31/R51–20 ↔ R57/St1–10 ↔ St27/St9–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+i31,21,"Passenger cushion, Temperature",,i107–14 ↔ i31/R51–21 ↔ R57/St1–16 ↔ St27/St9–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+i32,1,RH front door +,blue,R81–12 ↔ R52/i32–1 ↔ i29/Df11–3 ↔ Df57–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+i32,2,RH front door −,white,R81–27 ↔ R52/i32–2 ↔ i29/Df11–4 ↔ Df57–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+i32,3,LH front door +,violet,R81–11 ↔ R52/i32–3 ↔ i30/Df12–5 ↔ Df58–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+i32,4,LH front door −,gray,R81–26 ↔ R52/i32–4 ↔ i30/Df12–6 ↔ Df58–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+i32,5,Dash center +,,R81–10 ↔ R52/i32–5 ↔ i196–2,Speaker DC range 6.16–9.24 Ω,hardware/audio.md#amplifier-outputs
+i32,6,Dash center −,,R81–25 ↔ R52/i32–6 ↔ i196–1,Speaker DC range 6.16–9.24 Ω,hardware/audio.md#amplifier-outputs
+i32,8,"Rear heater, Battery",,R83–14 ↔ i32/R52–8 ↔ Cabin fuse 27,If fitted,hardware/climate.md#rear-seat-heating
+i32,9,Cargo socket supply,,R152–2 ↔ FB-36 ↔ i32/R52–9,120 W combined across sockets,hardware/power.md#accessory-sockets-and-console-charging
+i32,11,"Amplifier battery, DC/DC 2 B1 output",,i15–3 ↔ i32/R52–11 ↔ R81–1,Battery voltage continuously at amplifier,hardware/power.md#auto-start-stop-and-audio-supplies
+i32,12,"Amplifier battery, DC/DC 2 B2 output",,i15–6 ↔ i32/R52–12 ↔ R81–16,Battery voltage continuously at amplifier,hardware/power.md#auto-start-stop-and-audio-supplies
+i32,14,Right audio +,,i102–1 ↔ i32/R52–14 ↔ R82–5,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i32,15,Right audio −,,i102–5 ↔ i32/R52–15 ↔ R82–4,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i32,16,Left audio +,,i102–2 ↔ i32/R52–16 ↔ R82–3,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i32,17,Left audio −,,i102–6 ↔ i32/R52–17 ↔ R82–2,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i32,18,Main audio shield,,i103–4 ↔ i32/R52–18 ↔ R82–6,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i32,19,Amplifier mute,,i101–13 ↔ i32/R52–19 ↔ R82–1,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i32,31,Amplifier ACC,yellow,Cabin fuse 4 ↔ i6–3 ↔ i32/R52–31 ↔ R82–12,"15 A, Accessory relay 1, 11–15 V with ACC on",hardware/power.md#cabin-fuse-assignments
+i32,32,Local amplifier CAN H,,i101–14 ↔ i32/R52–32 ↔ R82–8,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i32,33,Local amplifier CAN L,,i101–15 ↔ i32/R52–33 ↔ R82–7,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i32,34,Interrupt audio −,,i103–6 ↔ i32/R52–34 ↔ R82–14,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i32,35,Interrupt audio +,,i103–2 ↔ i32/R52–35 ↔ R82–15,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i32,36,Interrupt audio shield,,i103–4 ↔ i32/R52–36 ↔ R82–18,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i35,1,"Driver cushion, Sensor return",,i108–7 ↔ i35/L51–1 ↔ L57/St2–10 ↔ St28/St10–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+i35,2,"Driver cushion, Temperature",,i107–15 ↔ i35/L51–2 ↔ L57/St2–16 ↔ St28/St10–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+i35,3,"Driver cushion, Heater",,i108–1 ↔ i35/L51–3 ↔ L57/St2–15 ↔ St28/St10–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+i35,4,"Driver cushion, Supply",,i12–4 ↔ i35/L51–4 ↔ L57/St2–9 ↔ St28/St10–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+i51,20,"EyeSight Input 1, Cruise Main and Lane Centering",,Rf21–14 ↔ Rf1/i51–20 ↔ i95–12 ↔ Sg21–4,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+i51,21,"EyeSight Input 2, Resume, Set and following distance",,Rf21–16 ↔ Rf1/i51–21 ↔ i95–11 ↔ Sg21–3,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+i51,22,"EyeSight Common return, Both input groups",,Rf21–15 ↔ Rf1/i51–22 ↔ i95–4 ↔ Sg21–9,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+i51,25,Battery feed,,Rf21–8 ↔ Rf1/i51–25 ↔ Cabin fuse 22,9–16 V to chassis with ignition off or on,hardware/camera.md#supply-and-return-circuits
+i52,3,Mic 1 signal,,Rf3/Rf11–7 ↔ Rf2/i52–3 ↔ i106–6,"Mic side white, between junctions green",hardware/audio.md#dcm-and-microphone-paths
+i52,4,Mic 1 return,,Rf3/Rf11–16 ↔ Rf2/i52–4 ↔ i106–14,"Mic side black, between junctions red",hardware/audio.md#dcm-and-microphone-paths
+i52,5,Mic 1 supply from DCM,,Rf3/Rf11–5 ↔ Rf2/i52–5 ↔ i106–8,"Mic side red, between junctions yellow, 5 V",hardware/audio.md#dcm-and-microphone-paths
+i52,6,Ignition feed,,Rf21–6 ↔ Rf2/i52–6 ↔ Cabin fuse 11,"Below 1 V off, 9–16 V on, relative to chassis",hardware/camera.md#supply-and-return-circuits
+i52,7,Power Unit 1 CAN (PU1) H,,Rf21–10 ↔ Rf2/i52–7 ↔ i88–24,EyeSight,hardware/camera.md#camera-network-pairs
+i52,8,Power Unit 1 CAN (PU1) L,,Rf21–9 ↔ Rf2/i52–8 ↔ i88–23,EyeSight,hardware/camera.md#camera-network-pairs
+i52,13,Mic 2 detect,,Rf3/Rf11–14 ↔ Rf2/i52–13 ↔ i101–19,"Mic side green, between junctions light green",hardware/audio.md#dcm-and-microphone-paths
+i52,14,Mic 2 signal,,Rf3/Rf11–6 ↔ Rf2/i52–14 ↔ i101–20,"Mic side blue, between junctions pink",hardware/audio.md#dcm-and-microphone-paths
+i52,15,Mic 2 return,,Rf3/Rf11–15 ↔ Rf2/i52–15 ↔ i101–21,"Mic side yellow, between junctions blue",hardware/audio.md#dcm-and-microphone-paths
+i52,17,Advanced Safety CAN H,,Rf21–1 ↔ Rf2/i52–17 ↔ i88–34,EyeSight,hardware/camera.md#camera-network-pairs
+i52,18,Advanced Safety CAN L,,Rf21–2 ↔ Rf2/i52–18 ↔ i88–33,EyeSight,hardware/camera.md#camera-network-pairs
+i52,19,Camera ground,,Rf21–7 ↔ Rf2/i52–19 ↔ i232 ↔ GB2,Below 1 Ω to chassis,hardware/camera.md#supply-and-return-circuits
+i62,1,Console USB power module supply,,C62–5 ↔ FB-51 ↔ i62/C2–1,"Option, vehicle supply side",hardware/power.md#accessory-sockets-and-console-charging
+i62,2,Console socket supply,,C61–2 ↔ FB-37 ↔ i62/C2–2,120 W combined across sockets,hardware/power.md#accessory-sockets-and-console-charging
+i62,3,Wireless charging WPC,,i62–3 ↔ i91–24,"Push-button start, if fitted",hardware/power.md#accessory-sockets-and-console-charging
+i62,4,Console USB power module return,,C62–1 ↔ GB1 ↔ i62/C2–4,,hardware/power.md#accessory-sockets-and-console-charging
+i62,5,Console socket return,,C61–1 ↔ GB1 ↔ i62/C2–5,,hardware/power.md#accessory-sockets-and-console-charging
+i86,4,Advanced Safety CAN H,,i86–4 ↔ Advanced Safety CAN ↔ i88–34,EyeSight Assist Monitor,hardware/networks.md#powertrain-and-driver-assistance
+i86,5,Advanced Safety CAN L,,i86–5 ↔ Advanced Safety CAN ↔ i88–33,EyeSight Assist Monitor,hardware/networks.md#powertrain-and-driver-assistance
+i87,3,Body CAN H,,i87–3 ↔ Body CAN ↔ i88–5,"Driver monitoring, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
+i87,4,Body CAN L,,i87–4 ↔ Body CAN ↔ i88–6,"Driver monitoring, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
+i88,1,Battery supply,,i88–1 ↔ Fuse box 38,8–16 V,hardware/networks.md#central-gateway
+i88,2,Accessory supply,,i88–2 ↔ Fuse box 9,8–16 V with ACC on,hardware/networks.md#central-gateway
+i88,5,Body CAN H,,i88–5,"Combination meter, climate, body electronics, lighting and comfort modules",hardware/networks.md#central-gateway
+i88,6,Body CAN L,,i88–6,"Combination meter, climate, body electronics, lighting and comfort modules",hardware/networks.md#central-gateway
+i88,7,Power Unit 2 CAN H,,i88–7,Engine and transmission,hardware/networks.md#central-gateway
+i88,8,Power Unit 2 CAN L,,i88–8,Engine and transmission,hardware/networks.md#central-gateway
+i88,12,E/C termination pair CAN H,,i88–12,Same electrical network as i88 36 and 35,hardware/networks.md#central-gateway
+i88,13,E/C termination pair CAN L,,i88–13,Same electrical network as i88 36 and 35,hardware/networks.md#central-gateway
+i88,16,Diagnostic CAN H,,i88–16,Data link connector,hardware/networks.md#central-gateway
+i88,17,Diagnostic CAN L,,i88–17,Data link connector,hardware/networks.md#central-gateway
+i88,18,Ground returns,,i88–18 ↔ GB1,At most 1 Ω to chassis,hardware/networks.md#central-gateway
+i88,19,Ignition supply,,i88–19 ↔ Fuse box 5,8–16 V with ignition on,hardware/networks.md#central-gateway
+i88,22,Ground returns,,i88–22 ↔ GB1,At most 1 Ω to chassis,hardware/networks.md#central-gateway
+i88,23,Power Unit 1 CAN (PU1) L,,Rf21–9 ↔ Rf2/i52–8 ↔ i88–23,EyeSight,hardware/camera.md#camera-network-pairs
+i88,23,Power Unit 1 CAN L,,i88–23,"Stereo camera, engine, transmission, vehicle dynamics, optional reverse automatic braking",hardware/networks.md#central-gateway
+i88,24,Power Unit 1 CAN (PU1) H,,Rf21–10 ↔ Rf2/i52–7 ↔ i88–24,EyeSight,hardware/camera.md#camera-network-pairs
+i88,24,Power Unit 1 CAN H,,i88–24,"Stereo camera, engine, transmission, vehicle dynamics, optional reverse automatic braking",hardware/networks.md#central-gateway
+i88,25,Chassis CAN L,,i88–25,"Electric power steering, steering angle, vehicle dynamics, tire pressure monitoring, airbag controller",hardware/networks.md#central-gateway
+i88,26,Chassis CAN H,,i88–26,"Electric power steering, steering angle, vehicle dynamics, tire pressure monitoring, airbag controller",hardware/networks.md#central-gateway
+i88,33,Advanced Safety CAN L,,i88–33,"Stereo camera, electric power steering, EyeSight Assist Monitor, optional parking and radar equipment",hardware/networks.md#central-gateway
+i88,33,Advanced Safety CAN L,,Rf21–2 ↔ Rf2/i52–18 ↔ i88–33,EyeSight,hardware/camera.md#camera-network-pairs
+i88,34,Advanced Safety CAN H,,i88–34,"Stereo camera, electric power steering, EyeSight Assist Monitor, optional parking and radar equipment",hardware/networks.md#central-gateway
+i88,34,Advanced Safety CAN H,,Rf21–1 ↔ Rf2/i52–17 ↔ i88–34,EyeSight,hardware/camera.md#camera-network-pairs
+i88,35,Vehicle External Connection CAN L,,i88–35,"Cockpit controller, optional telematics and remote start",hardware/networks.md#central-gateway
+i88,36,Vehicle External Connection CAN H,,i88–36,"Cockpit controller, optional telematics and remote start",hardware/networks.md#central-gateway
+i91,16,ACCD,,i91–16 ↔ Accessory relays 1 and 2,Push-button start,hardware/power.md#cabin-fuse-assignments
+i91,24,Wireless charging WPC,,i62–3 ↔ i91–24,"Push-button start, if fitted",hardware/power.md#accessory-sockets-and-console-charging
+i91,27,IG2D,,i91–27 ↔ IG2 relay,Push-button start,hardware/power.md#cabin-fuse-assignments
+i91,28,IG1D,,i91–28 ↔ IG1 relay,Push-button start,hardware/power.md#cabin-fuse-assignments
+i95,4,"EyeSight Common return, Both input groups",gray,Rf21–15 ↔ Rf1/i51–22 ↔ i95–4 ↔ Sg21–9,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+i95,7,"Media switch, Source, phone and voice",,Sg21–12 ↔ i95–7 ↔ i101–10,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+i95,10,"Media switch, Common signal return",,Sg21–2 ↔ i95–10 ↔ i101–12,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+i95,11,"EyeSight Input 2, Resume, Set and following distance",yellow,Rf21–16 ↔ Rf1/i51–21 ↔ i95–11 ↔ Sg21–3,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+i95,12,"EyeSight Input 1, Cruise Main and Lane Centering",blue,Rf21–14 ↔ Rf1/i51–20 ↔ i95–12 ↔ Sg21–4,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+i95,14,"Media switch, Seek and volume",,Sg21–6 ↔ i95–14 ↔ i101–9,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+i97,6,Body CAN H,,i97–6 ↔ Body CAN ↔ i88–5,Combination meter,hardware/networks.md#cabin-displays-and-diagnostic-socket
+i97,7,Body CAN L,,i97–7 ↔ Body CAN ↔ i88–6,Combination meter,hardware/networks.md#cabin-displays-and-diagnostic-socket
+i97,12,Meter serial,,i101–5 ↔ i97–12,UART2,hardware/cockpit.md#display-and-instrument-cluster
+i101,4,USB accessory return,,i101–4 ↔ i223–1,,hardware/cockpit.md#instrument-panel-media-port
+i101,5,Meter serial,,i101–5 ↔ i97–12,UART2,hardware/cockpit.md#display-and-instrument-cluster
+i101,6,USB accessory supply,,i101–6 ↔ i223–5,,hardware/cockpit.md#instrument-panel-media-port
+i101,8,Reverse indication,,i101–8 ↔ Back-up lamp circuit,"Discrete signal, separate from camera video",hardware/cockpit.md#power-and-vehicle-network
+i101,9,"Media switch, Seek and volume",,Sg21–6 ↔ i95–14 ↔ i101–9,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+i101,10,"Media switch, Source, phone and voice",,Sg21–12 ↔ i95–7 ↔ i101–10,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+i101,12,"Media switch, Common signal return",,Sg21–2 ↔ i95–10 ↔ i101–12,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+i101,13,Amplifier mute,black,i101–13 ↔ i32/R52–19 ↔ R82–1,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i101,14,Local amplifier CAN H,blue,i101–14 ↔ i32/R52–32 ↔ R82–8,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i101,15,Local amplifier CAN L,brown,i101–15 ↔ i32/R52–33 ↔ R82–7,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i101,17,Mic 1 signal,green,i106–5 ↔ i101–17,Telematics,hardware/audio.md#dcm-and-microphone-paths
+i101,18,Mic 1 return,orange,i106–13 ↔ i101–18,Telematics,hardware/audio.md#dcm-and-microphone-paths
+i101,19,Mic 2 detect,white,Rf3/Rf11–14 ↔ Rf2/i52–13 ↔ i101–19,"Mic side green, between junctions light green",hardware/audio.md#dcm-and-microphone-paths
+i101,20,Mic 2 signal,blue,Rf3/Rf11–6 ↔ Rf2/i52–14 ↔ i101–20,"Mic side blue, between junctions pink",hardware/audio.md#dcm-and-microphone-paths
+i101,21,Mic 2 return,red,Rf3/Rf11–15 ↔ Rf2/i52–15 ↔ i101–21,"Mic side yellow, between junctions blue",hardware/audio.md#dcm-and-microphone-paths
+i101,26,"Rear camera, Camera ground",,Db37–1 ↔ i101–26,Without front-view monitor,hardware/cockpit.md#rear-camera-variants
+i101,27,"Rear camera, Camera supply",,Db37–2 ↔ i101–27,Without front-view monitor,hardware/cockpit.md#rear-camera-variants
+i101,28,NTSC +,,B79–7 ↔ i101–28,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+i101,28,"Rear camera, Video data",,Db37–4 ↔ i101–28,Without front-view monitor,hardware/cockpit.md#rear-camera-variants
+i101,29,NTSC −,,B79–27 ↔ i101–29,With front-view monitor,hardware/cockpit.md#rear-camera-variants
+i101,29,"Rear camera, Video return",,Db37–3 ↔ i101–29,Without front-view monitor,hardware/cockpit.md#rear-camera-variants
+i101,30,E/C CAN H,,i101–30 ↔ E/C CAN ↔ i88–36,Cockpit control module,hardware/networks.md#cabin-displays-and-diagnostic-socket
+i101,31,E/C CAN L,,i101–31 ↔ E/C CAN ↔ i88–35,Cockpit control module,hardware/networks.md#cabin-displays-and-diagnostic-socket
+i101,32,Analog return,,i101–32 ↔ i223–3,,hardware/cockpit.md#instrument-panel-media-port
+i101,33,Analog right,,i101–33 ↔ i223–7,,hardware/cockpit.md#instrument-panel-media-port
+i101,34,Analog left,,i101–34 ↔ i223–8,,hardware/cockpit.md#instrument-panel-media-port
+i101,35,Plug detection,,i101–35 ↔ i223–4,,hardware/cockpit.md#instrument-panel-media-port
+i101,38,DCM mute,light green,i105–19 ↔ i101–38,Telematics,hardware/audio.md#dcm-and-microphone-paths
+i102,1,Right audio +,red,i102–1 ↔ i32/R52–14 ↔ R82–5,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i102,2,Left audio +,white,i102–2 ↔ i32/R52–16 ↔ R82–3,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i102,3,Cockpit ignition,,Cabin fuse 8 ↔ i6–4 ↔ i102–3,"10 A, IG1, 11–15 V with ignition on",hardware/power.md#cabin-fuse-assignments
+i102,4,DC/DC 1 B1 output,,B12–1 ↔ B43/i23–3 ↔ i102–4,11–15 V continuously at cockpit,hardware/power.md#auto-start-stop-and-audio-supplies
+i102,5,Right audio −,green,i102–5 ↔ i32/R52–15 ↔ R82–4,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i102,6,Left audio −,black,i102–6 ↔ i32/R52–17 ↔ R82–2,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i102,7,Power ground,,i102–7 ↔ Ground point GR,Chassis reference for the three checks above,hardware/cockpit.md#power-and-vehicle-network
+i102,8,Antenna amplifier power,,i102–8 ↔ R105–2,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+i102,9,Cockpit battery,,Cabin fuse 37 ↔ B1–4 ↔ B8–6 ↔ i4–11 ↔ i102–9,"15 A, Battery, 11–15 V continuously",hardware/power.md#cabin-fuse-assignments
+i103,2,Interrupt audio +,white,i103–2 ↔ i32/R52–35 ↔ R82–15,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i103,4,Interrupt audio shield,,i103–4 ↔ i32/R52–36 ↔ R82–18,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i103,4,Main audio shield,,i103–4 ↔ i32/R52–18 ↔ R82–6,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i103,6,Interrupt audio −,orange,i103–6 ↔ i32/R52–34 ↔ R82–14,External amplifier,hardware/audio.md#cockpit-to-amplifier
+i104,1,Optional CD battery,,Cabin fuse 30 ↔ i2–21 ↔ i104–1,"7.5 A, Battery",hardware/power.md#cabin-fuse-assignments
+i104,2,Optional CD ground,,i104–2 ↔ GR,,hardware/power.md#ground-locations
+i105,7,E/C CAN L,,i105–7 ↔ E/C CAN ↔ i88–35,"Telematics data communication module, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
+i105,17,E/C CAN H,,i105–17 ↔ E/C CAN ↔ i88–36,"Telematics data communication module, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
+i105,19,DCM mute,light green,i105–19 ↔ i101–38,Telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,1,"LH dash corner −, DCM input",orange,R81–28 ↔ R51/i31–4 ↔ i106–1,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,2,"LH dash corner −, DCM output",pink,i106–2 ↔ i198–3,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,3,"RH dash corner −, DCM input",yellow,R81–24 ↔ R51/i31–2 ↔ i106–3,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,4,"RH dash corner −, DCM output",brown,i106–4 ↔ i197–3,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,5,Mic 1 signal,green,i106–5 ↔ i101–17,Telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,6,Mic 1 signal,violet,Rf3/Rf11–7 ↔ Rf2/i52–3 ↔ i106–6,"Mic side white, between junctions green",hardware/audio.md#dcm-and-microphone-paths
+i106,8,Mic 1 supply from DCM,gray,Rf3/Rf11–5 ↔ Rf2/i52–5 ↔ i106–8,"Mic side red, between junctions yellow, 5 V",hardware/audio.md#dcm-and-microphone-paths
+i106,9,"LH dash corner +, DCM input",green,R81–13 ↔ R51/i31–3 ↔ i106–9,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,10,"LH dash corner +, DCM output",blue,i106–10 ↔ i198–4,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,11,"RH dash corner +, DCM input",red,R81–9 ↔ R51/i31–1 ↔ i106–11,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,12,"RH dash corner +, DCM output",light green,i106–12 ↔ i197–4,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,13,Mic 1 return,orange,i106–13 ↔ i101–18,Telematics,hardware/audio.md#dcm-and-microphone-paths
+i106,14,Mic 1 return,sky blue,Rf3/Rf11–16 ↔ Rf2/i52–4 ↔ i106–14,"Mic side black, between junctions red",hardware/audio.md#dcm-and-microphone-paths
+i107,1,Ignition supply,,i107–1 ↔ Cabin fuse 21,,hardware/climate.md#climate-controller
+i107,2,Body CAN H,,i107–2 ↔ Body CAN ↔ i88–5,Climate controller,hardware/networks.md#cabin-displays-and-diagnostic-socket
+i107,3,Body CAN L,,i107–3 ↔ Body CAN ↔ i88–6,Climate controller,hardware/networks.md#cabin-displays-and-diagnostic-socket
+i107,5,Module ground,,i107–5 ↔ GB1,,hardware/climate.md#climate-controller
+i107,6,Cabin temperature and humidity sensor reference,,i154–4 ↔ i107–6,Shared circuit,hardware/climate.md#sensor-channels
+i107,6,Flow sensor reference,,Bt41–1 ↔ i107–6,Shared circuit,hardware/climate.md#sensor-channels
+i107,6,Intake door reference,,i188–1 ↔ i107–6,,hardware/climate.md#air-distribution-and-compressor
+i107,6,LH mix door reference,,i189–3 ↔ i107–6,,hardware/climate.md#air-distribution-and-compressor
+i107,6,Mode door reference,,i187–3 ↔ i107–6,,hardware/climate.md#air-distribution-and-compressor
+i107,6,RH mix door reference,,i190–1 ↔ i107–6,,hardware/climate.md#air-distribution-and-compressor
+i107,6,Refrigerant pressure sensor reference,,B98–2 ↔ i107–6,Shared circuit,hardware/climate.md#sensor-channels
+i107,6,Sensor and actuator reference,,i107–6,5 V with ignition on,hardware/climate.md#climate-controller
+i107,6,Sunload sensor reference,,i158–1 ↔ i107–6,Shared circuit,hardware/climate.md#sensor-channels
+i107,7,Mode door motor,,i187–5 ↔ i107–7,,hardware/climate.md#air-distribution-and-compressor
+i107,8,Constant battery supply,,i107–8 ↔ Cabin fuse 25,,hardware/climate.md#climate-controller
+i107,11,Intake door motor,,i188–4 ↔ i107–11,,hardware/climate.md#air-distribution-and-compressor
+i107,13,Cabin humidity,,i154–3 ↔ i107–13,"At module, ignition on, 1–4.5 V",hardware/climate.md#sensor-channels
+i107,14,"Passenger cushion, Temperature",,i107–14 ↔ i31/R51–21 ↔ R57/St1–16 ↔ St27/St9–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+i107,15,"Driver cushion, Temperature",,i107–15 ↔ i35/L51–2 ↔ L57/St2–16 ↔ St28/St10–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+i107,16,RH mix door position,,i190–2 ↔ i107–16,"RH mix, hot / cool, 0.5 / 4.5 V",hardware/climate.md#air-distribution-and-compressor
+i107,17,LH mix door position,,i189–2 ↔ i107–17,"LH mix, hot / cool, 0.5 / 4.5 V",hardware/climate.md#air-distribution-and-compressor
+i107,18,Mode door motor,,i187–4 ↔ i107–18,,hardware/climate.md#air-distribution-and-compressor
+i107,20,Accessory supply,,i107–20 ↔ Cabin fuse 24,,hardware/climate.md#climate-controller
+i107,21,Intake door motor,,i188–5 ↔ i107–21,,hardware/climate.md#air-distribution-and-compressor
+i107,22,Evaporator temperature,,i155–1 ↔ i107–22,"At module, ignition on, 1–4.5 V",hardware/climate.md#sensor-channels
+i107,23,Cabin temperature,,i154–1 ↔ i107–23,"At module, ignition on, Approx. 1.5 V at 25 °C, 1 V at 40 °C",hardware/climate.md#sensor-channels
+i107,24,Refrigerant pressure,,B98–3 ↔ i107–24,"At module, ignition on, 0.5–4.9 V",hardware/climate.md#sensor-channels
+i107,25,Air temperature downstream of heater core,,i156–1 ↔ i107–25,"At module, ignition on, 0–5 V",hardware/climate.md#sensor-channels
+i107,26,Sunload,,i158–2 ↔ i107–26,"At module, ignition on, 0 V without sunlight, below 4.9 V in sunlight",hardware/climate.md#sensor-channels
+i108,1,"Driver cushion, Heater",,i108–1 ↔ i35/L51–3 ↔ L57/St2–15 ↔ St28/St10–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+i108,2,"Front seat, Driver heater ground",,i108–2 ↔ GB1,Without ventilation,hardware/climate.md#front-seat-heating
+i108,3,Blower voltage feedback,,i108–3,"Ignition on, At least 4.5 V at minimum airflow",hardware/climate.md#air-distribution-and-compressor
+i108,4,Blower control,,i108–4,"Ignition on, 1–5 V at minimum airflow",hardware/climate.md#air-distribution-and-compressor
+i108,5,"Passenger cushion, Heater",,i108–5 ↔ i31/R51–5 ↔ R57/St1–15 ↔ St27/St9–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+i108,6,"Front seat, Passenger heater ground",,i108–6 ↔ GB1,Without ventilation,hardware/climate.md#front-seat-heating
+i108,7,Air temperature downstream of heater core sensor return,,i156–2 ↔ i108–7,Shared circuit,hardware/climate.md#sensor-channels
+i108,7,Cabin temperature and humidity sensor return,,i154–2 ↔ i108–7,Shared circuit,hardware/climate.md#sensor-channels
+i108,7,"Driver cushion, Sensor return",,i108–7 ↔ i35/L51–1 ↔ L57/St2–10 ↔ St28/St10–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+i108,7,Evaporator temperature sensor return,,i155–2 ↔ i108–7,Shared circuit,hardware/climate.md#sensor-channels
+i108,7,Flow sensor return,,Bt41–2 ↔ i108–7,Shared circuit,hardware/climate.md#sensor-channels
+i108,7,Intake door return,,i188–3 ↔ i108–7,,hardware/climate.md#air-distribution-and-compressor
+i108,7,LH mix door return,,i189–1 ↔ i108–7,,hardware/climate.md#air-distribution-and-compressor
+i108,7,Mode door return,,i187–1 ↔ i108–7,,hardware/climate.md#air-distribution-and-compressor
+i108,7,"Passenger cushion, Sensor return",,i108–7 ↔ i31/R51–20 ↔ R57/St1–10 ↔ St27/St9–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+i108,7,RH mix door return,,i190–3 ↔ i108–7,,hardware/climate.md#air-distribution-and-compressor
+i108,7,Refrigerant pressure sensor return,,B98–1 ↔ i108–7,Shared circuit,hardware/climate.md#sensor-channels
+i108,7,Sensor return,,i108–7,"Shared by climate sensors, position sensors and front seat temperature sensors",hardware/climate.md#climate-controller
+i108,8,Variable compressor solenoid,,i108–8,"Ignition on, Duty-controlled output, 2–12 V with blower and A/C on",hardware/climate.md#air-distribution-and-compressor
+i108,16,RH mix door motor,,i190–5 ↔ i108–16,,hardware/climate.md#air-distribution-and-compressor
+i108,17,Mode door position,,i187–2 ↔ i108–17,"Mode, vent / defrost, 4.5 / 0.5 V",hardware/climate.md#air-distribution-and-compressor
+i108,18,Flow,,Bt41–3 ↔ i108–18,"At module, ignition on, 0.3–4.7 V with blower and A/C on",hardware/climate.md#sensor-channels
+i108,19,Intake door position,,i188–2 ↔ i108–19,"Intake, recirculate / fresh, 4 / 1 V",hardware/climate.md#air-distribution-and-compressor
+i108,21,Blower relay control,,i108–21,"Ignition on, At most 0.7 V with blower on",hardware/climate.md#air-distribution-and-compressor
+i108,22,LH mix door motor,,i189–4 ↔ i108–22,,hardware/climate.md#air-distribution-and-compressor
+i108,23,LH mix door motor,,i189–5 ↔ i108–23,,hardware/climate.md#air-distribution-and-compressor
+i108,24,RH mix door motor,,i190–4 ↔ i108–24,,hardware/climate.md#air-distribution-and-compressor
+i109,3,E/C CAN L,,i109–3 ↔ E/C CAN ↔ i88–35,Remote-start option connector,hardware/networks.md#cabin-displays-and-diagnostic-socket
+i109,9,E/C CAN H,,i109–9 ↔ E/C CAN ↔ i88–36,Remote-start option connector,hardware/networks.md#cabin-displays-and-diagnostic-socket
+i151,2,Chassis CAN L,,i151–2 ↔ Chassis CAN ↔ i88–25,Steering angle sensor,hardware/networks.md#powertrain-and-driver-assistance
+i151,3,Chassis CAN H,,i151–3 ↔ Chassis CAN ↔ i88–26,Steering angle sensor,hardware/networks.md#powertrain-and-driver-assistance
+i154,1,Cabin temperature,,i154–1 ↔ i107–23,"At module, ignition on, Approx. 1.5 V at 25 °C, 1 V at 40 °C",hardware/climate.md#sensor-channels
+i154,2,Cabin temperature and humidity sensor return,,i154–2 ↔ i108–7,Shared circuit,hardware/climate.md#sensor-channels
+i154,3,Cabin humidity,,i154–3 ↔ i107–13,"At module, ignition on, 1–4.5 V",hardware/climate.md#sensor-channels
+i154,4,Cabin temperature and humidity sensor reference,,i154–4 ↔ i107–6,Shared circuit,hardware/climate.md#sensor-channels
+i155,1,Evaporator temperature,,i155–1 ↔ i107–22,"At module, ignition on, 1–4.5 V",hardware/climate.md#sensor-channels
+i155,2,Evaporator temperature sensor return,,i155–2 ↔ i108–7,Shared circuit,hardware/climate.md#sensor-channels
+i156,1,Air temperature downstream of heater core,,i156–1 ↔ i107–25,"At module, ignition on, 0–5 V",hardware/climate.md#sensor-channels
+i156,2,Air temperature downstream of heater core sensor return,,i156–2 ↔ i108–7,Shared circuit,hardware/climate.md#sensor-channels
+i158,1,Sunload sensor reference,,i158–1 ↔ i107–6,Shared circuit,hardware/climate.md#sensor-channels
+i158,2,Sunload,,i158–2 ↔ i107–26,"At module, ignition on, 0 V without sunlight, below 4.9 V in sunlight",hardware/climate.md#sensor-channels
+i187,1,Mode door return,,i187–1 ↔ i108–7,,hardware/climate.md#air-distribution-and-compressor
+i187,2,Mode door position,,i187–2 ↔ i108–17,"Mode, vent / defrost, 4.5 / 0.5 V",hardware/climate.md#air-distribution-and-compressor
+i187,3,Mode door reference,,i187–3 ↔ i107–6,,hardware/climate.md#air-distribution-and-compressor
+i187,4,Mode door motor,,i187–4 ↔ i107–18,,hardware/climate.md#air-distribution-and-compressor
+i187,5,Mode door motor,,i187–5 ↔ i107–7,,hardware/climate.md#air-distribution-and-compressor
+i188,1,Intake door reference,,i188–1 ↔ i107–6,,hardware/climate.md#air-distribution-and-compressor
+i188,2,Intake door position,,i188–2 ↔ i108–19,"Intake, recirculate / fresh, 4 / 1 V",hardware/climate.md#air-distribution-and-compressor
+i188,3,Intake door return,,i188–3 ↔ i108–7,,hardware/climate.md#air-distribution-and-compressor
+i188,4,Intake door motor,,i188–4 ↔ i107–11,,hardware/climate.md#air-distribution-and-compressor
+i188,5,Intake door motor,,i188–5 ↔ i107–21,,hardware/climate.md#air-distribution-and-compressor
+i189,1,LH mix door return,,i189–1 ↔ i108–7,,hardware/climate.md#air-distribution-and-compressor
+i189,2,LH mix door position,,i189–2 ↔ i107–17,"LH mix, hot / cool, 0.5 / 4.5 V",hardware/climate.md#air-distribution-and-compressor
+i189,3,LH mix door reference,,i189–3 ↔ i107–6,,hardware/climate.md#air-distribution-and-compressor
+i189,4,LH mix door motor,,i189–4 ↔ i108–22,,hardware/climate.md#air-distribution-and-compressor
+i189,5,LH mix door motor,,i189–5 ↔ i108–23,,hardware/climate.md#air-distribution-and-compressor
+i190,1,RH mix door reference,,i190–1 ↔ i107–6,,hardware/climate.md#air-distribution-and-compressor
+i190,2,RH mix door position,,i190–2 ↔ i107–16,"RH mix, hot / cool, 0.5 / 4.5 V",hardware/climate.md#air-distribution-and-compressor
+i190,3,RH mix door return,,i190–3 ↔ i108–7,,hardware/climate.md#air-distribution-and-compressor
+i190,4,RH mix door motor,,i190–4 ↔ i108–24,,hardware/climate.md#air-distribution-and-compressor
+i190,5,RH mix door motor,,i190–5 ↔ i108–16,,hardware/climate.md#air-distribution-and-compressor
+i196,1,Dash center −,yellow,R81–25 ↔ R52/i32–6 ↔ i196–1,Speaker DC range 6.16–9.24 Ω,hardware/audio.md#amplifier-outputs
+i196,2,Dash center +,light green,R81–10 ↔ R52/i32–5 ↔ i196–2,Speaker DC range 6.16–9.24 Ω,hardware/audio.md#amplifier-outputs
+i197,3,RH dash corner −,yellow,R81–24 ↔ R51/i31–2 ↔ i197–3,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+i197,3,"RH dash corner −, DCM output",brown,i106–4 ↔ i197–3,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i197,4,RH dash corner +,red,R81–9 ↔ R51/i31–1 ↔ i197–4,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+i197,4,"RH dash corner +, DCM output",light green,i106–12 ↔ i197–4,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i198,3,LH dash corner −,orange,R81–28 ↔ R51/i31–4 ↔ i198–3,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+i198,3,"LH dash corner −, DCM output",pink,i106–2 ↔ i198–3,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i198,4,LH dash corner +,green,R81–13 ↔ R51/i31–3 ↔ i198–4,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+i198,4,"LH dash corner +, DCM output",blue,i106–10 ↔ i198–4,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+i221,6,Diagnostic CAN H,,i221–6 ↔ Diagnostic CAN ↔ i88–16,Data link connector,hardware/networks.md#cabin-displays-and-diagnostic-socket
+i221,14,Diagnostic CAN L,,i221–14 ↔ Diagnostic CAN ↔ i88–17,Data link connector,hardware/networks.md#cabin-displays-and-diagnostic-socket
+i222,1,Front socket below climate controls return,black,i222–1 ↔ GB1,,hardware/power.md#accessory-sockets-and-console-charging
+i222,2,Front socket below climate controls supply,yellow,i222–2 ↔ FB-36,120 W combined across sockets,hardware/power.md#accessory-sockets-and-console-charging
+i223,1,USB accessory return,,i101–4 ↔ i223–1,,hardware/cockpit.md#instrument-panel-media-port
+i223,3,Analog return,,i101–32 ↔ i223–3,,hardware/cockpit.md#instrument-panel-media-port
+i223,4,Plug detection,,i101–35 ↔ i223–4,,hardware/cockpit.md#instrument-panel-media-port
+i223,5,USB accessory supply,,i101–6 ↔ i223–5,,hardware/cockpit.md#instrument-panel-media-port
+i223,7,Analog right,,i101–33 ↔ i223–7,,hardware/cockpit.md#instrument-panel-media-port
+i223,8,Analog left,,i101–34 ↔ i223–8,,hardware/cockpit.md#instrument-panel-media-port
+i226,1,Audio case ground,,i226–1 ↔ GR,,hardware/power.md#ground-locations
+L21,1,LH rear door +,sky blue,R81–14 ↔ R60/L21–1 ↔ L56/Dr2–12 ↔ Dr46–1,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+L21,2,LH rear door −,green,R81–29 ↔ R60/L21–2 ↔ L56/Dr2–6 ↔ Dr46–2,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+L21,5,LH cargo woofer +,,R81–8 ↔ R60/L21–5 ↔ L135–1,Speaker DC range 2.75–4.75 Ω,hardware/audio.md#amplifier-outputs
+L21,6,LH cargo woofer −,,R81–23 ↔ R60/L21–6 ↔ L135–2,Speaker DC range 2.75–4.75 Ω,hardware/audio.md#amplifier-outputs
+L21,13,"LH rear heater, Controller to seat",,R83–1 ↔ R60/L21–13 ↔ L137–1,If fitted,hardware/climate.md#rear-seat-heating
+L21,14,"LH rear heater, Seat to cushion harness",,L137–2 ↔ R60/L21–14 ↔ R22/St33–1,If fitted,hardware/climate.md#rear-seat-heating
+L21,15,"LH rear heater, Seat to cushion harness",,L137–3 ↔ R60/L21–15 ↔ R22/St33–3,If fitted,hardware/climate.md#rear-seat-heating
+L51,1,"Driver cushion, Sensor return",,i108–7 ↔ i35/L51–1 ↔ L57/St2–10 ↔ St28/St10–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+L51,2,"Driver cushion, Temperature",,i107–15 ↔ i35/L51–2 ↔ L57/St2–16 ↔ St28/St10–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+L51,3,"Driver cushion, Heater",,i108–1 ↔ i35/L51–3 ↔ L57/St2–15 ↔ St28/St10–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+L51,4,"Driver cushion, Supply",,i12–4 ↔ i35/L51–4 ↔ L57/St2–9 ↔ St28/St10–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+L56,6,LH rear door −,green,R81–29 ↔ R60/L21–2 ↔ L56/Dr2–6 ↔ Dr46–2,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+L56,12,LH rear door +,sky blue,R81–14 ↔ R60/L21–1 ↔ L56/Dr2–12 ↔ Dr46–1,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+L57,9,"Driver cushion, Supply",,i12–4 ↔ i35/L51–4 ↔ L57/St2–9 ↔ St28/St10–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+L57,10,"Driver cushion, Sensor return",,i108–7 ↔ i35/L51–1 ↔ L57/St2–10 ↔ St28/St10–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+L57,15,"Driver cushion, Heater",,i108–1 ↔ i35/L51–3 ↔ L57/St2–15 ↔ St28/St10–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+L57,16,"Driver cushion, Temperature",,i107–15 ↔ i35/L51–2 ↔ L57/St2–16 ↔ St28/St10–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+L81,1,Advanced Safety CAN L,,L81–1 ↔ Advanced Safety CAN ↔ i88–33,"Reverse automatic braking, if fitted",hardware/networks.md#powertrain-and-driver-assistance
+L81,2,Advanced Safety CAN H,,L81–2 ↔ Advanced Safety CAN ↔ i88–34,"Reverse automatic braking, if fitted",hardware/networks.md#powertrain-and-driver-assistance
+L82,2,PU1 CAN L,,L82–2 ↔ PU1 CAN ↔ i88–23,"Reverse automatic braking, if fitted",hardware/networks.md#powertrain-and-driver-assistance
+L82,3,PU1 CAN H,,L82–3 ↔ PU1 CAN ↔ i88–24,"Reverse automatic braking, if fitted",hardware/networks.md#powertrain-and-driver-assistance
+L83,1,Chassis CAN L,,L83–1 ↔ Chassis CAN ↔ i88–25,"Tire pressure monitoring, push-button start",hardware/networks.md#powertrain-and-driver-assistance
+L83,2,Chassis CAN H,,L83–2 ↔ Chassis CAN ↔ i88–26,"Tire pressure monitoring, push-button start",hardware/networks.md#powertrain-and-driver-assistance
+L84,2,Body CAN L,,L84–2 ↔ Body CAN ↔ i88–6,"Power liftgate, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
+L84,10,Body CAN H,,L84–10 ↔ Body CAN ↔ i88–5,"Power liftgate, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
+L107,2,Advanced Safety CAN H,,L107–2 ↔ Advanced Safety CAN ↔ i88–34,"Left master radar, blind spot / rear cross-traffic system",hardware/networks.md#powertrain-and-driver-assistance
+L107,7,Advanced Safety CAN L,,L107–7 ↔ Advanced Safety CAN ↔ i88–33,"Left master radar, blind spot / rear cross-traffic system",hardware/networks.md#powertrain-and-driver-assistance
+L135,1,LH cargo woofer +,sky blue,R81–8 ↔ R60/L21–5 ↔ L135–1,Speaker DC range 2.75–4.75 Ω,hardware/audio.md#amplifier-outputs
+L135,2,LH cargo woofer −,red,R81–23 ↔ R60/L21–6 ↔ L135–2,Speaker DC range 2.75–4.75 Ω,hardware/audio.md#amplifier-outputs
+L137,1,"LH rear heater, Controller to seat",,R83–1 ↔ R60/L21–13 ↔ L137–1,If fitted,hardware/climate.md#rear-seat-heating
+L137,2,"LH rear heater, Seat to cushion harness",,L137–2 ↔ R60/L21–14 ↔ R22/St33–1,If fitted,hardware/climate.md#rear-seat-heating
+L137,3,"LH rear heater, Seat to cushion harness",,L137–3 ↔ R60/L21–15 ↔ R22/St33–3,If fitted,hardware/climate.md#rear-seat-heating
+R22,1,"LH rear heater, Seat to cushion harness",,L137–2 ↔ R60/L21–14 ↔ R22/St33–1,If fitted,hardware/climate.md#rear-seat-heating
+R22,2,"LH rear heater, Controller to cushion harness",,R83–8 ↔ R22/St33–2,If fitted,hardware/climate.md#rear-seat-heating
+R22,3,"LH rear heater, Seat to cushion harness",,L137–3 ↔ R60/L21–15 ↔ R22/St33–3,If fitted,hardware/climate.md#rear-seat-heating
+R22,4,"RH rear heater, Seat to cushion harness",,R133–3 ↔ R22/St33–4,If fitted,hardware/climate.md#rear-seat-heating
+R22,5,"RH rear heater, Controller to cushion harness",,R83–10 ↔ R22/St33–5,If fitted,hardware/climate.md#rear-seat-heating
+R22,6,"RH rear heater, Seat to cushion harness",,R133–2 ↔ R22/St33–6,If fitted,hardware/climate.md#rear-seat-heating
+R51,1,RH dash corner +,,R81–9 ↔ R51/i31–1 ↔ i197–4,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+R51,1,"RH dash corner +, DCM input",,R81–9 ↔ R51/i31–1 ↔ i106–11,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+R51,2,RH dash corner −,,R81–24 ↔ R51/i31–2 ↔ i197–3,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+R51,2,"RH dash corner −, DCM input",,R81–24 ↔ R51/i31–2 ↔ i106–3,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+R51,3,LH dash corner +,,R81–13 ↔ R51/i31–3 ↔ i198–4,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+R51,3,"LH dash corner +, DCM input",,R81–13 ↔ R51/i31–3 ↔ i106–9,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+R51,4,LH dash corner −,,R81–28 ↔ R51/i31–4 ↔ i198–3,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+R51,4,"LH dash corner −, DCM input",,R81–28 ↔ R51/i31–4 ↔ i106–1,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+R51,5,"Passenger cushion, Heater",,i108–5 ↔ i31/R51–5 ↔ R57/St1–15 ↔ St27/St9–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+R51,6,"Passenger cushion, Supply",,i12–4 ↔ i31/R51–6 ↔ R57/St1–9 ↔ St27/St9–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+R51,7,"Rear heater, Ignition",,R83–5 ↔ i31/R51–7 ↔ Cabin fuse 19,If fitted,hardware/climate.md#rear-seat-heating
+R51,20,"Passenger cushion, Sensor return",,i108–7 ↔ i31/R51–20 ↔ R57/St1–10 ↔ St27/St9–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+R51,21,"Passenger cushion, Temperature",,i107–14 ↔ i31/R51–21 ↔ R57/St1–16 ↔ St27/St9–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+R52,1,RH front door +,,R81–12 ↔ R52/i32–1 ↔ i29/Df11–3 ↔ Df57–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+R52,2,RH front door −,,R81–27 ↔ R52/i32–2 ↔ i29/Df11–4 ↔ Df57–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+R52,3,LH front door +,,R81–11 ↔ R52/i32–3 ↔ i30/Df12–5 ↔ Df58–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+R52,4,LH front door −,,R81–26 ↔ R52/i32–4 ↔ i30/Df12–6 ↔ Df58–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+R52,5,Dash center +,,R81–10 ↔ R52/i32–5 ↔ i196–2,Speaker DC range 6.16–9.24 Ω,hardware/audio.md#amplifier-outputs
+R52,6,Dash center −,,R81–25 ↔ R52/i32–6 ↔ i196–1,Speaker DC range 6.16–9.24 Ω,hardware/audio.md#amplifier-outputs
+R52,8,"Rear heater, Battery",,R83–14 ↔ i32/R52–8 ↔ Cabin fuse 27,If fitted,hardware/climate.md#rear-seat-heating
+R52,9,Cargo socket supply,,R152–2 ↔ FB-36 ↔ i32/R52–9,120 W combined across sockets,hardware/power.md#accessory-sockets-and-console-charging
+R52,11,"Amplifier battery, DC/DC 2 B1 output",,i15–3 ↔ i32/R52–11 ↔ R81–1,Battery voltage continuously at amplifier,hardware/power.md#auto-start-stop-and-audio-supplies
+R52,12,"Amplifier battery, DC/DC 2 B2 output",,i15–6 ↔ i32/R52–12 ↔ R81–16,Battery voltage continuously at amplifier,hardware/power.md#auto-start-stop-and-audio-supplies
+R52,14,Right audio +,,i102–1 ↔ i32/R52–14 ↔ R82–5,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R52,15,Right audio −,,i102–5 ↔ i32/R52–15 ↔ R82–4,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R52,16,Left audio +,,i102–2 ↔ i32/R52–16 ↔ R82–3,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R52,17,Left audio −,,i102–6 ↔ i32/R52–17 ↔ R82–2,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R52,18,Main audio shield,,i103–4 ↔ i32/R52–18 ↔ R82–6,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R52,19,Amplifier mute,,i101–13 ↔ i32/R52–19 ↔ R82–1,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R52,31,Amplifier ACC,,Cabin fuse 4 ↔ i6–3 ↔ i32/R52–31 ↔ R82–12,"15 A, Accessory relay 1, 11–15 V with ACC on",hardware/power.md#cabin-fuse-assignments
+R52,32,Local amplifier CAN H,,i101–14 ↔ i32/R52–32 ↔ R82–8,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R52,33,Local amplifier CAN L,,i101–15 ↔ i32/R52–33 ↔ R82–7,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R52,34,Interrupt audio −,,i103–6 ↔ i32/R52–34 ↔ R82–14,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R52,35,Interrupt audio +,,i103–2 ↔ i32/R52–35 ↔ R82–15,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R52,36,Interrupt audio shield,,i103–4 ↔ i32/R52–36 ↔ R82–18,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R56,6,RH rear door −,red,R81–30 ↔ R56/Dr1–6 ↔ Dr45–2,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+R56,12,RH rear door +,white,R81–15 ↔ R56/Dr1–12 ↔ Dr45–1,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+R57,9,"Passenger cushion, Supply",,i12–4 ↔ i31/R51–6 ↔ R57/St1–9 ↔ St27/St9–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+R57,10,"Passenger cushion, Sensor return",,i108–7 ↔ i31/R51–20 ↔ R57/St1–10 ↔ St27/St9–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+R57,15,"Passenger cushion, Heater",,i108–5 ↔ i31/R51–5 ↔ R57/St1–15 ↔ St27/St9–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+R57,16,"Passenger cushion, Temperature",,i107–14 ↔ i31/R51–21 ↔ R57/St1–16 ↔ St27/St9–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+R58,1,"LH rear heater, High indicator",,C34–8 ↔ R58/C3–1 ↔ R84–14,If fitted,hardware/climate.md#rear-seat-heating
+R58,2,"LH rear heater, Switch input",,C34–6 ↔ R58/C3–2 ↔ R84–6,If fitted,hardware/climate.md#rear-seat-heating
+R58,3,"RH rear heater, Low indicator",,C33–7 ↔ R58/C3–3 ↔ R84–2,If fitted,hardware/climate.md#rear-seat-heating
+R58,4,"RH rear heater, Switch input",,C33–6 ↔ R58/C3–4 ↔ R84–8,If fitted,hardware/climate.md#rear-seat-heating
+R58,5,"RH rear heater, High indicator",,C33–8 ↔ R58/C3–5 ↔ R84–4,If fitted,hardware/climate.md#rear-seat-heating
+R58,6,"LH rear heater, Low indicator",,C34–7 ↔ R58/C3–6 ↔ R84–16,If fitted,hardware/climate.md#rear-seat-heating
+R58,10,LH rear switch ground,,C34–4 ↔ R58/C3–10 ↔ GB3,If fitted,hardware/climate.md#rear-seat-heating
+R58,10,RH rear switch ground,,C33–4 ↔ R58/C3–10 ↔ GB3,If fitted,hardware/climate.md#rear-seat-heating
+R60,1,LH rear door +,,R81–14 ↔ R60/L21–1 ↔ L56/Dr2–12 ↔ Dr46–1,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+R60,2,LH rear door −,,R81–29 ↔ R60/L21–2 ↔ L56/Dr2–6 ↔ Dr46–2,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+R60,5,LH cargo woofer +,,R81–8 ↔ R60/L21–5 ↔ L135–1,Speaker DC range 2.75–4.75 Ω,hardware/audio.md#amplifier-outputs
+R60,6,LH cargo woofer −,,R81–23 ↔ R60/L21–6 ↔ L135–2,Speaker DC range 2.75–4.75 Ω,hardware/audio.md#amplifier-outputs
+R60,13,"LH rear heater, Controller to seat",,R83–1 ↔ R60/L21–13 ↔ L137–1,If fitted,hardware/climate.md#rear-seat-heating
+R60,14,"LH rear heater, Seat to cushion harness",,L137–2 ↔ R60/L21–14 ↔ R22/St33–1,If fitted,hardware/climate.md#rear-seat-heating
+R60,15,"LH rear heater, Seat to cushion harness",,L137–3 ↔ R60/L21–15 ↔ R22/St33–3,If fitted,hardware/climate.md#rear-seat-heating
+R81,1,"Amplifier battery, DC/DC 2 B1 output",beige,i15–3 ↔ i32/R52–11 ↔ R81–1,Battery voltage continuously at amplifier,hardware/power.md#auto-start-stop-and-audio-supplies
+R81,2,Unassigned,,R81–2,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R81,3,Amplifier ground,black,R81–3 ↔ GB3,0 V to chassis,hardware/audio.md#supply-and-ground
+R81,4,Unassigned,,R81–4,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R81,5,Unassigned,,R81–5,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R81,6,Unassigned,,R81–6,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R81,7,Unassigned,,R81–7,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R81,8,LH cargo woofer +,sky blue,R81–8 ↔ R60/L21–5 ↔ L135–1,Speaker DC range 2.75–4.75 Ω,hardware/audio.md#amplifier-outputs
+R81,9,RH dash corner +,pink,R81–9 ↔ R51/i31–1 ↔ i197–4,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+R81,9,"RH dash corner +, DCM input",pink,R81–9 ↔ R51/i31–1 ↔ i106–11,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+R81,10,Dash center +,blue,R81–10 ↔ R52/i32–5 ↔ i196–2,Speaker DC range 6.16–9.24 Ω,hardware/audio.md#amplifier-outputs
+R81,11,LH front door +,light green,R81–11 ↔ R52/i32–3 ↔ i30/Df12–5 ↔ Df58–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+R81,12,RH front door +,brown,R81–12 ↔ R52/i32–1 ↔ i29/Df11–3 ↔ Df57–1,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+R81,13,LH dash corner +,brown,R81–13 ↔ R51/i31–3 ↔ i198–4,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+R81,13,"LH dash corner +, DCM input",brown,R81–13 ↔ R51/i31–3 ↔ i106–9,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+R81,14,LH rear door +,sky blue,R81–14 ↔ R60/L21–1 ↔ L56/Dr2–12 ↔ Dr46–1,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+R81,15,RH rear door +,white,R81–15 ↔ R56/Dr1–12 ↔ Dr45–1,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+R81,16,"Amplifier battery, DC/DC 2 B2 output",blue,i15–6 ↔ i32/R52–12 ↔ R81–16,Battery voltage continuously at amplifier,hardware/power.md#auto-start-stop-and-audio-supplies
+R81,17,Unassigned,,R81–17,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R81,18,Amplifier ground,black,R81–18 ↔ GB3,0 V to chassis,hardware/audio.md#supply-and-ground
+R81,19,Unassigned,,R81–19,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R81,20,Unassigned,,R81–20,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R81,21,Unassigned,,R81–21,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R81,22,Unassigned,,R81–22,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R81,23,LH cargo woofer −,red,R81–23 ↔ R60/L21–6 ↔ L135–2,Speaker DC range 2.75–4.75 Ω,hardware/audio.md#amplifier-outputs
+R81,24,RH dash corner −,violet,R81–24 ↔ R51/i31–2 ↔ i197–3,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+R81,24,"RH dash corner −, DCM input",violet,R81–24 ↔ R51/i31–2 ↔ i106–3,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+R81,25,Dash center −,beige,R81–25 ↔ R52/i32–6 ↔ i196–1,Speaker DC range 6.16–9.24 Ω,hardware/audio.md#amplifier-outputs
+R81,26,LH front door −,blue,R81–26 ↔ R52/i32–4 ↔ i30/Df12–6 ↔ Df58–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+R81,27,RH front door −,pink,R81–27 ↔ R52/i32–2 ↔ i29/Df11–4 ↔ Df57–2,Speaker DC range 4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+R81,28,LH dash corner −,gray,R81–28 ↔ R51/i31–4 ↔ i198–3,Amplified without telematics,hardware/audio.md#dcm-and-microphone-paths
+R81,28,"LH dash corner −, DCM input",gray,R81–28 ↔ R51/i31–4 ↔ i106–1,Amplified with telematics,hardware/audio.md#dcm-and-microphone-paths
+R81,29,LH rear door −,green,R81–29 ↔ R60/L21–2 ↔ L56/Dr2–6 ↔ Dr46–2,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+R81,30,RH rear door −,red,R81–30 ↔ R56/Dr1–6 ↔ Dr45–2,Speaker DC range 2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+R82,1,Amplifier mute,brown,i101–13 ↔ i32/R52–19 ↔ R82–1,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,2,Left audio −,green,i102–6 ↔ i32/R52–17 ↔ R82–2,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,3,Left audio +,red,i102–2 ↔ i32/R52–16 ↔ R82–3,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,4,Right audio −,white,i102–5 ↔ i32/R52–15 ↔ R82–4,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,5,Right audio +,black,i102–1 ↔ i32/R52–14 ↔ R82–5,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,6,Main audio shield,,i103–4 ↔ i32/R52–18 ↔ R82–6,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,7,Local amplifier CAN L,violet,i101–15 ↔ i32/R52–33 ↔ R82–7,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,8,Local amplifier CAN H,white,i101–14 ↔ i32/R52–32 ↔ R82–8,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,9,Unassigned,,R82–9,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,10,Unassigned,,R82–10,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,11,Unassigned,,R82–11,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,12,Amplifier ACC,light green,Cabin fuse 4 ↔ i6–3 ↔ i32/R52–31 ↔ R82–12,"15 A, Accessory relay 1, 11–15 V with ACC on",hardware/power.md#cabin-fuse-assignments
+R82,13,Unassigned,,R82–13,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,14,Interrupt audio −,red,i103–6 ↔ i32/R52–34 ↔ R82–14,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,15,Interrupt audio +,green,i103–2 ↔ i32/R52–35 ↔ R82–15,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,16,Unassigned,,R82–16,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,17,Unassigned,,R82–17,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,18,Interrupt audio shield,,i103–4 ↔ i32/R52–36 ↔ R82–18,External amplifier,hardware/audio.md#cockpit-to-amplifier
+R82,19,Unassigned,,R82–19,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,20,Unassigned,,R82–20,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,21,Unassigned,,R82–21,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,22,Unassigned,,R82–22,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,23,Unassigned,,R82–23,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R82,24,Unassigned,,R82–24,No electrical rating established,hardware/audio.md#cockpit-to-amplifier
+R83,1,"LH rear heater, Controller to seat",,R83–1 ↔ R60/L21–13 ↔ L137–1,If fitted,hardware/climate.md#rear-seat-heating
+R83,3,"RH rear heater, Controller to seat",,R83–3 ↔ R133–1,If fitted,hardware/climate.md#rear-seat-heating
+R83,5,"Rear heater, Ignition",,R83–5 ↔ i31/R51–7 ↔ Cabin fuse 19,If fitted,hardware/climate.md#rear-seat-heating
+R83,7,"Rear heater, Ground",,R83–7 ↔ R151,If fitted,hardware/climate.md#rear-seat-heating
+R83,8,"LH rear heater, Controller to cushion harness",,R83–8 ↔ R22/St33–2,If fitted,hardware/climate.md#rear-seat-heating
+R83,10,"RH rear heater, Controller to cushion harness",,R83–10 ↔ R22/St33–5,If fitted,hardware/climate.md#rear-seat-heating
+R83,14,"Rear heater, Battery",,R83–14 ↔ i32/R52–8 ↔ Cabin fuse 27,If fitted,hardware/climate.md#rear-seat-heating
+R84,2,"RH rear heater, Low indicator",,C33–7 ↔ R58/C3–3 ↔ R84–2,If fitted,hardware/climate.md#rear-seat-heating
+R84,4,"RH rear heater, High indicator",,C33–8 ↔ R58/C3–5 ↔ R84–4,If fitted,hardware/climate.md#rear-seat-heating
+R84,6,"LH rear heater, Switch input",,C34–6 ↔ R58/C3–2 ↔ R84–6,If fitted,hardware/climate.md#rear-seat-heating
+R84,8,"RH rear heater, Switch input",,C33–6 ↔ R58/C3–4 ↔ R84–8,If fitted,hardware/climate.md#rear-seat-heating
+R84,14,"LH rear heater, High indicator",,C34–8 ↔ R58/C3–1 ↔ R84–14,If fitted,hardware/climate.md#rear-seat-heating
+R84,16,"LH rear heater, Low indicator",,C34–7 ↔ R58/C3–6 ↔ R84–16,If fitted,hardware/climate.md#rear-seat-heating
+R105,2,Antenna amplifier power,,i102–8 ↔ R105–2,,hardware/cockpit.md#antenna-and-optional-disc-interfaces
+R133,1,"RH rear heater, Controller to seat",,R83–3 ↔ R133–1,If fitted,hardware/climate.md#rear-seat-heating
+R133,2,"RH rear heater, Seat to cushion harness",,R133–2 ↔ R22/St33–6,If fitted,hardware/climate.md#rear-seat-heating
+R133,3,"RH rear heater, Seat to cushion harness",,R133–3 ↔ R22/St33–4,If fitted,hardware/climate.md#rear-seat-heating
+R152,1,Cargo socket return,black,R152–1 ↔ GB3,,hardware/power.md#accessory-sockets-and-console-charging
+R152,2,Cargo socket supply,red,R152–2 ↔ FB-36 ↔ i32/R52–9,120 W combined across sockets,hardware/power.md#accessory-sockets-and-console-charging
+Rf1,20,"EyeSight Input 1, Cruise Main and Lane Centering",,Rf21–14 ↔ Rf1/i51–20 ↔ i95–12 ↔ Sg21–4,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+Rf1,21,"EyeSight Input 2, Resume, Set and following distance",,Rf21–16 ↔ Rf1/i51–21 ↔ i95–11 ↔ Sg21–3,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+Rf1,22,"EyeSight Common return, Both input groups",,Rf21–15 ↔ Rf1/i51–22 ↔ i95–4 ↔ Sg21–9,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+Rf1,25,Battery feed,,Rf21–8 ↔ Rf1/i51–25 ↔ Cabin fuse 22,9–16 V to chassis with ignition off or on,hardware/camera.md#supply-and-return-circuits
+Rf2,3,Mic 1 signal,,Rf3/Rf11–7 ↔ Rf2/i52–3 ↔ i106–6,"Mic side white, between junctions green",hardware/audio.md#dcm-and-microphone-paths
+Rf2,4,Mic 1 return,,Rf3/Rf11–16 ↔ Rf2/i52–4 ↔ i106–14,"Mic side black, between junctions red",hardware/audio.md#dcm-and-microphone-paths
+Rf2,5,Mic 1 supply from DCM,,Rf3/Rf11–5 ↔ Rf2/i52–5 ↔ i106–8,"Mic side red, between junctions yellow, 5 V",hardware/audio.md#dcm-and-microphone-paths
+Rf2,6,Ignition feed,,Rf21–6 ↔ Rf2/i52–6 ↔ Cabin fuse 11,"Below 1 V off, 9–16 V on, relative to chassis",hardware/camera.md#supply-and-return-circuits
+Rf2,7,Power Unit 1 CAN (PU1) H,,Rf21–10 ↔ Rf2/i52–7 ↔ i88–24,EyeSight,hardware/camera.md#camera-network-pairs
+Rf2,8,Power Unit 1 CAN (PU1) L,,Rf21–9 ↔ Rf2/i52–8 ↔ i88–23,EyeSight,hardware/camera.md#camera-network-pairs
+Rf2,13,Mic 2 detect,,Rf3/Rf11–14 ↔ Rf2/i52–13 ↔ i101–19,"Mic side green, between junctions light green",hardware/audio.md#dcm-and-microphone-paths
+Rf2,14,Mic 2 signal,,Rf3/Rf11–6 ↔ Rf2/i52–14 ↔ i101–20,"Mic side blue, between junctions pink",hardware/audio.md#dcm-and-microphone-paths
+Rf2,15,Mic 2 return,,Rf3/Rf11–15 ↔ Rf2/i52–15 ↔ i101–21,"Mic side yellow, between junctions blue",hardware/audio.md#dcm-and-microphone-paths
+Rf2,17,Advanced Safety CAN H,,Rf21–1 ↔ Rf2/i52–17 ↔ i88–34,EyeSight,hardware/camera.md#camera-network-pairs
+Rf2,18,Advanced Safety CAN L,,Rf21–2 ↔ Rf2/i52–18 ↔ i88–33,EyeSight,hardware/camera.md#camera-network-pairs
+Rf2,19,Camera ground,,Rf21–7 ↔ Rf2/i52–19 ↔ i232 ↔ GB2,Below 1 Ω to chassis,hardware/camera.md#supply-and-return-circuits
+Rf3,5,Mic 1 supply from DCM,,Rf3/Rf11–5 ↔ Rf2/i52–5 ↔ i106–8,"Mic side red, between junctions yellow, 5 V",hardware/audio.md#dcm-and-microphone-paths
+Rf3,6,Mic 2 signal,,Rf3/Rf11–6 ↔ Rf2/i52–14 ↔ i101–20,"Mic side blue, between junctions pink",hardware/audio.md#dcm-and-microphone-paths
+Rf3,7,Mic 1 signal,,Rf3/Rf11–7 ↔ Rf2/i52–3 ↔ i106–6,"Mic side white, between junctions green",hardware/audio.md#dcm-and-microphone-paths
+Rf3,14,Mic 2 detect,,Rf3/Rf11–14 ↔ Rf2/i52–13 ↔ i101–19,"Mic side green, between junctions light green",hardware/audio.md#dcm-and-microphone-paths
+Rf3,15,Mic 2 return,,Rf3/Rf11–15 ↔ Rf2/i52–15 ↔ i101–21,"Mic side yellow, between junctions blue",hardware/audio.md#dcm-and-microphone-paths
+Rf3,16,Mic 1 return,,Rf3/Rf11–16 ↔ Rf2/i52–4 ↔ i106–14,"Mic side black, between junctions red",hardware/audio.md#dcm-and-microphone-paths
+Rf11,5,Mic 1 supply from DCM,,Rf3/Rf11–5 ↔ Rf2/i52–5 ↔ i106–8,"Mic side red, between junctions yellow, 5 V",hardware/audio.md#dcm-and-microphone-paths
+Rf11,6,Mic 2 signal,,Rf3/Rf11–6 ↔ Rf2/i52–14 ↔ i101–20,"Mic side blue, between junctions pink",hardware/audio.md#dcm-and-microphone-paths
+Rf11,7,Mic 1 signal,,Rf3/Rf11–7 ↔ Rf2/i52–3 ↔ i106–6,"Mic side white, between junctions green",hardware/audio.md#dcm-and-microphone-paths
+Rf11,14,Mic 2 detect,,Rf3/Rf11–14 ↔ Rf2/i52–13 ↔ i101–19,"Mic side green, between junctions light green",hardware/audio.md#dcm-and-microphone-paths
+Rf11,15,Mic 2 return,,Rf3/Rf11–15 ↔ Rf2/i52–15 ↔ i101–21,"Mic side yellow, between junctions blue",hardware/audio.md#dcm-and-microphone-paths
+Rf11,16,Mic 1 return,,Rf3/Rf11–16 ↔ Rf2/i52–4 ↔ i106–14,"Mic side black, between junctions red",hardware/audio.md#dcm-and-microphone-paths
+Rf21,1,Advanced Safety CAN H,green,Rf21–1 ↔ Rf2/i52–17 ↔ i88–34,EyeSight,hardware/camera.md#camera-network-pairs
+Rf21,2,Advanced Safety CAN L,brown,Rf21–2 ↔ Rf2/i52–18 ↔ i88–33,EyeSight,hardware/camera.md#camera-network-pairs
+Rf21,3,No assignment shown,,Rf21–3,No accessory function established,hardware/camera.md#supply-and-return-circuits
+Rf21,4,No assignment shown,,Rf21–4,No accessory function established,hardware/camera.md#supply-and-return-circuits
+Rf21,5,No assignment shown,,Rf21–5,No accessory function established,hardware/camera.md#supply-and-return-circuits
+Rf21,6,Ignition feed,white,Rf21–6 ↔ Rf2/i52–6 ↔ Cabin fuse 11,"Below 1 V off, 9–16 V on, relative to chassis",hardware/camera.md#supply-and-return-circuits
+Rf21,7,Camera ground,black,Rf21–7 ↔ Rf2/i52–19 ↔ i232 ↔ GB2,Below 1 Ω to chassis,hardware/camera.md#supply-and-return-circuits
+Rf21,8,Battery feed,sky blue,Rf21–8 ↔ Rf1/i51–25 ↔ Cabin fuse 22,9–16 V to chassis with ignition off or on,hardware/camera.md#supply-and-return-circuits
+Rf21,9,Power Unit 1 CAN (PU1) L,blue,Rf21–9 ↔ Rf2/i52–8 ↔ i88–23,EyeSight,hardware/camera.md#camera-network-pairs
+Rf21,10,Power Unit 1 CAN (PU1) H,red,Rf21–10 ↔ Rf2/i52–7 ↔ i88–24,EyeSight,hardware/camera.md#camera-network-pairs
+Rf21,11,No assignment shown,,Rf21–11,No accessory function established,hardware/camera.md#supply-and-return-circuits
+Rf21,12,No assignment shown,,Rf21–12,No accessory function established,hardware/camera.md#supply-and-return-circuits
+Rf21,13,No assignment shown,,Rf21–13,No accessory function established,hardware/camera.md#supply-and-return-circuits
+Rf21,14,"EyeSight Input 1, Cruise Main and Lane Centering",yellow with black stripe,Rf21–14 ↔ Rf1/i51–20 ↔ i95–12 ↔ Sg21–4,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+Rf21,15,"EyeSight Common return, Both input groups",beige,Rf21–15 ↔ Rf1/i51–22 ↔ i95–4 ↔ Sg21–9,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+Rf21,16,"EyeSight Input 2, Resume, Set and following distance",gray,Rf21–16 ↔ Rf1/i51–21 ↔ i95–11 ↔ Sg21–3,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+Sg21,2,"Media switch, Common signal return",,Sg21–2 ↔ i95–10 ↔ i101–12,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+Sg21,3,"EyeSight Input 2, Resume, Set and following distance",green,Rf21–16 ↔ Rf1/i51–21 ↔ i95–11 ↔ Sg21–3,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+Sg21,4,"EyeSight Input 1, Cruise Main and Lane Centering",white,Rf21–14 ↔ Rf1/i51–20 ↔ i95–12 ↔ Sg21–4,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+Sg21,6,"Media switch, Seek and volume",,Sg21–6 ↔ i95–14 ↔ i101–9,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+Sg21,9,"EyeSight Common return, Both input groups",gray,Rf21–15 ↔ Rf1/i51–22 ↔ i95–4 ↔ Sg21–9,Both switch groups use Rf21–15 as reference,hardware/camera.md#steering-switch-connections
+Sg21,10,Switch illumination positive,,Sg21–10,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+Sg21,11,Switch illumination negative,,Sg21–11,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+Sg21,12,"Media switch, Source, phone and voice",,Sg21–12 ↔ i95–7 ↔ i101–10,,hardware/cockpit.md#steering-wheel-media-and-phone-controls
+St1,9,"Passenger cushion, Supply",,i12–4 ↔ i31/R51–6 ↔ R57/St1–9 ↔ St27/St9–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+St1,10,"Passenger cushion, Sensor return",,i108–7 ↔ i31/R51–20 ↔ R57/St1–10 ↔ St27/St9–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+St1,15,"Passenger cushion, Heater",,i108–5 ↔ i31/R51–5 ↔ R57/St1–15 ↔ St27/St9–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+St1,16,"Passenger cushion, Temperature",,i107–14 ↔ i31/R51–21 ↔ R57/St1–16 ↔ St27/St9–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+St2,9,"Driver cushion, Supply",,i12–4 ↔ i35/L51–4 ↔ L57/St2–9 ↔ St28/St10–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+St2,10,"Driver cushion, Sensor return",,i108–7 ↔ i35/L51–1 ↔ L57/St2–10 ↔ St28/St10–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+St2,15,"Driver cushion, Heater",,i108–1 ↔ i35/L51–3 ↔ L57/St2–15 ↔ St28/St10–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+St2,16,"Driver cushion, Temperature",,i107–15 ↔ i35/L51–2 ↔ L57/St2–16 ↔ St28/St10–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+St9,1,"Passenger cushion, Supply",,i12–4 ↔ i31/R51–6 ↔ R57/St1–9 ↔ St27/St9–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+St9,2,"Passenger cushion, Heater",,i108–5 ↔ i31/R51–5 ↔ R57/St1–15 ↔ St27/St9–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+St9,3,"Passenger cushion, Temperature",,i107–14 ↔ i31/R51–21 ↔ R57/St1–16 ↔ St27/St9–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+St9,4,"Passenger cushion, Sensor return",,i108–7 ↔ i31/R51–20 ↔ R57/St1–10 ↔ St27/St9–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+St10,1,"Driver cushion, Supply",,i12–4 ↔ i35/L51–4 ↔ L57/St2–9 ↔ St28/St10–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+St10,2,"Driver cushion, Heater",,i108–1 ↔ i35/L51–3 ↔ L57/St2–15 ↔ St28/St10–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+St10,3,"Driver cushion, Temperature",,i107–15 ↔ i35/L51–2 ↔ L57/St2–16 ↔ St28/St10–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+St10,4,"Driver cushion, Sensor return",,i108–7 ↔ i35/L51–1 ↔ L57/St2–10 ↔ St28/St10–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+St11,1,Passenger seatback heater,black,St29/St11–1,Without ventilation,hardware/climate.md#front-seat-heating
+St11,2,Passenger seatback heater,red,St29/St11–2,Without ventilation,hardware/climate.md#front-seat-heating
+St12,1,Driver seatback heater,black,St30/St12–1,Without ventilation,hardware/climate.md#front-seat-heating
+St12,2,Driver seatback heater,red,St30/St12–2,Without ventilation,hardware/climate.md#front-seat-heating
+St14,2,Driver extension heater,red,St32/St14–2,Without ventilation,hardware/climate.md#front-seat-heating
+St14,3,Driver extension heater,black,St32/St14–3,Without ventilation,hardware/climate.md#front-seat-heating
+St27,1,"Passenger cushion, Supply",,i12–4 ↔ i31/R51–6 ↔ R57/St1–9 ↔ St27/St9–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+St27,2,"Passenger cushion, Heater",,i108–5 ↔ i31/R51–5 ↔ R57/St1–15 ↔ St27/St9–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+St27,3,"Passenger cushion, Temperature",,i107–14 ↔ i31/R51–21 ↔ R57/St1–16 ↔ St27/St9–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+St27,4,"Passenger cushion, Sensor return",,i108–7 ↔ i31/R51–20 ↔ R57/St1–10 ↔ St27/St9–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+St28,1,"Driver cushion, Supply",,i12–4 ↔ i35/L51–4 ↔ L57/St2–9 ↔ St28/St10–1,"Without ventilation, cushion end yellow",hardware/climate.md#front-seat-heating
+St28,2,"Driver cushion, Heater",,i108–1 ↔ i35/L51–3 ↔ L57/St2–15 ↔ St28/St10–2,"Without ventilation, cushion end black",hardware/climate.md#front-seat-heating
+St28,3,"Driver cushion, Temperature",,i107–15 ↔ i35/L51–2 ↔ L57/St2–16 ↔ St28/St10–3,"Without ventilation, cushion end gray, 0–5 V with ignition on",hardware/climate.md#front-seat-heating
+St28,4,"Driver cushion, Sensor return",,i108–7 ↔ i35/L51–1 ↔ L57/St2–10 ↔ St28/St10–4,"Without ventilation, cushion end gray",hardware/climate.md#front-seat-heating
+St29,1,Passenger seatback heater,black,St29/St11–1,Without ventilation,hardware/climate.md#front-seat-heating
+St29,2,Passenger seatback heater,red,St29/St11–2,Without ventilation,hardware/climate.md#front-seat-heating
+St30,1,Driver seatback heater,black,St30/St12–1,Without ventilation,hardware/climate.md#front-seat-heating
+St30,2,Driver seatback heater,red,St30/St12–2,Without ventilation,hardware/climate.md#front-seat-heating
+St32,2,Driver extension heater,red,St32/St14–2,Without ventilation,hardware/climate.md#front-seat-heating
+St32,3,Driver extension heater,black,St32/St14–3,Without ventilation,hardware/climate.md#front-seat-heating
+St33,1,"LH rear heater, Seat to cushion harness",,L137–2 ↔ R60/L21–14 ↔ R22/St33–1,If fitted,hardware/climate.md#rear-seat-heating
+St33,2,"LH rear heater, Controller to cushion harness",,R83–8 ↔ R22/St33–2,If fitted,hardware/climate.md#rear-seat-heating
+St33,3,"LH rear heater, Seat to cushion harness",,L137–3 ↔ R60/L21–15 ↔ R22/St33–3,If fitted,hardware/climate.md#rear-seat-heating
+St33,4,"RH rear heater, Seat to cushion harness",,R133–3 ↔ R22/St33–4,If fitted,hardware/climate.md#rear-seat-heating
+St33,5,"RH rear heater, Controller to cushion harness",,R83–10 ↔ R22/St33–5,If fitted,hardware/climate.md#rear-seat-heating
+St33,6,"RH rear heater, Seat to cushion harness",,R133–2 ↔ R22/St33–6,If fitted,hardware/climate.md#rear-seat-heating
+St42,15,Body CAN L,,St42–15 ↔ Body CAN ↔ i88–6,"Seat memory, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
+St42,16,Body CAN H,,St42–16 ↔ Body CAN ↔ i88–5,"Seat memory, if fitted",hardware/networks.md#cabin-displays-and-diagnostic-socket
+T21,9,PU2 CAN H,,T21–9 ↔ PU2 CAN ↔ i88–7,"Transmission control module, FB",hardware/networks.md#powertrain-and-driver-assistance
+T21,10,PU2 CAN L,,T21–10 ↔ PU2 CAN ↔ i88–8,"Transmission control module, FB",hardware/networks.md#powertrain-and-driver-assistance
+T21,43,PU1 CAN H,,T21–43 ↔ PU1 CAN ↔ i88–24,"Transmission control module, FB",hardware/networks.md#powertrain-and-driver-assistance
+T21,44,PU1 CAN L,,T21–44 ↔ PU1 CAN ↔ i88–23,"Transmission control module, FB",hardware/networks.md#powertrain-and-driver-assistance

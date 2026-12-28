@@ -1,0 +1,6 @@
+Position,Nominal assembly,Fit constraint,Reference
+Front doors,7 × 10 in woofers,Window and regulator travel constrain rear depth.,hardware/audio.md#mechanical-and-acoustic-reference
+Dash corners,80 mm and 25 mm coaxial elements per side,"One input pair per assembly, routed through the DCM.",hardware/audio.md#mechanical-and-acoustic-reference
+Dash center,80 mm driver,Dedicated amplifier pair.,hardware/audio.md#mechanical-and-acoustic-reference
+Rear doors,170 mm full-range drivers,Trim and glass clearance are separate from nominal driver size.,hardware/audio.md#mechanical-and-acoustic-reference
+Cargo quarter,"200 mm woofer, nominal 10 L molded enclosure, assembly 86301AN74A","Left cargo trim behind wheel arch. Four enclosure mounts do not define the driver bolt pattern. Net acoustic volume, flange clearance, opening diameter and moving clearance at the grille are unspecified.",hardware/audio.md#mechanical-and-acoustic-reference

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="940" viewBox="0 0 1360 940" role="img" aria-labelledby="title desc"><title id="title">Speaker and amplifier locations</title><desc id="desc">Cabin concept viewed from above, front at top. Connector pairs at each speaker are listed in positive and negative order.</desc>
+<rect x="0" y="0" width="1360" height="940" fill="#FFFFFF" stroke="none" stroke-width="1" rx="0"/>
+<rect x="0" y="0" width="1360" height="122" fill="#112F43" stroke="none" stroke-width="1" rx="0"/>
+<rect x="0" y="0" width="10" height="122" fill="#53CEC0" stroke="none" stroke-width="1" rx="0"/>
+<text x="42" y="38" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A7DDDA" text-anchor="start">2022 OUTBACK LIMITED     /     U.S.     /     HARMAN KARDON + TELEMATICS</text>
+<text x="40" y="91" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" text-anchor="start">Speaker and amplifier locations</text>
+<text x="1318" y="89" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="end">AUDIO    /    CABIN</text>
+<rect x="0" y="877" width="1360" height="63" fill="#EDF3F7" stroke="none" stroke-width="1" rx="0"/>
+<text x="40" y="915" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">Schematic positions only. Nominal driver dimensions do not establish cutouts, mounting depth or grille clearance.</text>
+<text x="680" y="166" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="middle">▲   FRONT</text>
+<path d="M503 271 Q510 205 557 199 Q680 178 803 199 Q850 205 857 271 L885 425 L885 683 Q880 816 845 830 Q680 860 515 830 Q480 816 475 683 L475 425 Z" fill="#EDF3F7" stroke="#112F43" stroke-width="3"/>
+<path d="M543 223 Q680 189 817 223 L838 299 Q680 270 522 299 Z" fill="#D4E6ED" stroke="#BACED9" stroke-width="2"/>
+<path d="M501 320 Q680 291 859 320" fill="none" stroke="#4A6576" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="534" y="366" width="115" height="135" fill="#FFFFFF" stroke="#BACED9" stroke-width="2" rx="24"/>
+<rect x="541" y="450" width="101" height="41" fill="#EDF3F7" stroke="#BACED9" stroke-width="2" rx="13"/>
+<rect x="560" y="461" width="63" height="38" fill="#FFFFFF" stroke="#BACED9" stroke-width="2" rx="10"/>
+<rect x="711" y="366" width="115" height="135" fill="#FFFFFF" stroke="#BACED9" stroke-width="2" rx="24"/>
+<rect x="718" y="450" width="101" height="41" fill="#EDF3F7" stroke="#BACED9" stroke-width="2" rx="13"/>
+<rect x="737" y="461" width="63" height="38" fill="#FFFFFF" stroke="#BACED9" stroke-width="2" rx="10"/>
+<rect x="533" y="546" width="294" height="112" fill="#FFFFFF" stroke="#BACED9" stroke-width="2" rx="20"/>
+<rect x="542" y="601" width="86" height="48" fill="#EDF3F7" stroke="#BACED9" stroke-width="1" rx="9"/>
+<rect x="556" y="621" width="58" height="33" fill="#FFFFFF" stroke="#BACED9" stroke-width="2" rx="10"/>
+<rect x="637" y="601" width="86" height="48" fill="#EDF3F7" stroke="#BACED9" stroke-width="1" rx="9"/>
+<rect x="651" y="621" width="58" height="33" fill="#FFFFFF" stroke="#BACED9" stroke-width="2" rx="10"/>
+<rect x="732" y="601" width="86" height="48" fill="#EDF3F7" stroke="#BACED9" stroke-width="1" rx="9"/>
+<rect x="746" y="621" width="58" height="33" fill="#FFFFFF" stroke="#BACED9" stroke-width="2" rx="10"/>
+<path d="M492 343 v150 m0 45 v92" fill="none" stroke="#BACED9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M868 343 v150 m0 45 v92" fill="none" stroke="#BACED9" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M510 680 H850" fill="none" stroke="#BACED9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="580" y="701" width="200" height="98" fill="#FFFFFF" stroke="#BACED9" stroke-width="2" rx="16"/>
+<text x="680" y="756" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="middle">CARGO</text>
+<circle cx="589" cy="336" r="21" fill="#FFFFFF" stroke="#4A6576" stroke-width="3"/>
+<path d="M569 332 H609 M589 332 v23" fill="none" stroke="#4A6576" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="721" y="391" width="95" height="42" fill="#285B92" stroke="none" stroke-width="1" rx="7"/>
+<text x="768" y="418" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">AMP</text>
+<path d="M395 291 H489 L524 278" fill="none" stroke="#974500" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="40" y="243" width="355" height="96" fill="#FFF0DC" stroke="none" stroke-width="1" rx="10"/>
+<text x="56" y="270" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#974500" text-anchor="start">LH dash corner</text>
+<text x="56" y="296" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">80 + 25 mm coaxial   ·   via DCM</text>
+<text x="56" y="322" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">i198   4 / 3</text>
+<text x="214" y="322" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">R81   13 / 28</text>
+<circle cx="524" cy="278" r="18" fill="#FFFFFF" stroke="#974500" stroke-width="3"/>
+<circle cx="524" cy="278" r="13" fill="#974500" stroke="none" stroke-width="1"/>
+<circle cx="524" cy="278" r="5" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M963 291 H871 L836 278" fill="none" stroke="#974500" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="963" y="243" width="355" height="96" fill="#FFF0DC" stroke="none" stroke-width="1" rx="10"/>
+<text x="979" y="270" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#974500" text-anchor="start">RH dash corner</text>
+<text x="979" y="296" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">80 + 25 mm coaxial   ·   via DCM</text>
+<text x="979" y="322" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">i197   4 / 3</text>
+<text x="1137" y="322" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">R81   9 / 24</text>
+<circle cx="836" cy="278" r="18" fill="#FFFFFF" stroke="#974500" stroke-width="3"/>
+<circle cx="836" cy="278" r="13" fill="#974500" stroke="none" stroke-width="1"/>
+<circle cx="836" cy="278" r="5" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M395 403 H463 L498 403" fill="none" stroke="#006E70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="40" y="355" width="355" height="96" fill="#E6F5F2" stroke="none" stroke-width="1" rx="10"/>
+<text x="56" y="382" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006E70" text-anchor="start">LH front door</text>
+<text x="56" y="408" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">7 × 10 in woofer</text>
+<text x="56" y="434" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">Df58   1 / 2</text>
+<text x="214" y="434" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">R81   11 / 26</text>
+<circle cx="498" cy="403" r="18" fill="#FFFFFF" stroke="#006E70" stroke-width="3"/>
+<circle cx="498" cy="403" r="13" fill="#006E70" stroke="none" stroke-width="1"/>
+<circle cx="498" cy="403" r="5" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M963 403 H897 L862 403" fill="none" stroke="#006E70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="963" y="355" width="355" height="96" fill="#E6F5F2" stroke="none" stroke-width="1" rx="10"/>
+<text x="979" y="382" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006E70" text-anchor="start">RH front door</text>
+<text x="979" y="408" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">7 × 10 in woofer</text>
+<text x="979" y="434" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">Df57   1 / 2</text>
+<text x="1137" y="434" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">R81   12 / 27</text>
+<circle cx="862" cy="403" r="18" fill="#FFFFFF" stroke="#006E70" stroke-width="3"/>
+<circle cx="862" cy="403" r="13" fill="#006E70" stroke="none" stroke-width="1"/>
+<circle cx="862" cy="403" r="5" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M395 568 H463 L498 568" fill="none" stroke="#006E70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="40" y="520" width="355" height="96" fill="#E6F5F2" stroke="none" stroke-width="1" rx="10"/>
+<text x="56" y="547" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006E70" text-anchor="start">LH rear door</text>
+<text x="56" y="573" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">170 mm full range</text>
+<text x="56" y="599" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">Dr46   1 / 2</text>
+<text x="214" y="599" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">R81   14 / 29</text>
+<circle cx="498" cy="568" r="18" fill="#FFFFFF" stroke="#006E70" stroke-width="3"/>
+<circle cx="498" cy="568" r="13" fill="#006E70" stroke="none" stroke-width="1"/>
+<circle cx="498" cy="568" r="5" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M963 568 H897 L862 568" fill="none" stroke="#006E70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="963" y="520" width="355" height="96" fill="#E6F5F2" stroke="none" stroke-width="1" rx="10"/>
+<text x="979" y="547" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006E70" text-anchor="start">RH rear door</text>
+<text x="979" y="573" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">170 mm full range</text>
+<text x="979" y="599" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">Dr45   1 / 2</text>
+<text x="1137" y="599" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">R81   15 / 30</text>
+<circle cx="862" cy="568" r="18" fill="#FFFFFF" stroke="#006E70" stroke-width="3"/>
+<circle cx="862" cy="568" r="13" fill="#006E70" stroke="none" stroke-width="1"/>
+<circle cx="862" cy="568" r="5" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M395 745 H494 L529 745" fill="none" stroke="#006E70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="40" y="697" width="355" height="96" fill="#E6F5F2" stroke="none" stroke-width="1" rx="10"/>
+<text x="56" y="724" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006E70" text-anchor="start">LH cargo woofer</text>
+<text x="56" y="750" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">200 mm woofer</text>
+<text x="56" y="776" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">L135   1 / 2</text>
+<text x="214" y="776" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">R81   8 / 23</text>
+<circle cx="529" cy="745" r="26" fill="#FFFFFF" stroke="#006E70" stroke-width="3"/>
+<circle cx="529" cy="745" r="21" fill="#006E70" stroke="none" stroke-width="1"/>
+<circle cx="529" cy="745" r="5" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<path d="M395 186 H535 L561 219 H638 L680 253" fill="none" stroke="#006E70" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<rect x="40" y="138" width="355" height="96" fill="#E6F5F2" stroke="none" stroke-width="1" rx="10"/>
+<text x="56" y="165" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#006E70" text-anchor="start">Dash center</text>
+<text x="56" y="191" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">80 mm driver</text>
+<text x="56" y="217" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">i196   2 / 1</text>
+<text x="214" y="217" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">R81   10 / 25</text>
+<circle cx="680" cy="253" r="18" fill="#FFFFFF" stroke="#006E70" stroke-width="3"/>
+<circle cx="680" cy="253" r="13" fill="#006E70" stroke="none" stroke-width="1"/>
+<circle cx="680" cy="253" r="5" fill="#FFFFFF" stroke="none" stroke-width="1"/>
+<rect x="963" y="697" width="355" height="96" fill="#EDF3F7" stroke="none" stroke-width="1" rx="10"/>
+<text x="979" y="724" font-family="Arial, Helvetica, sans-serif" font-size="21" font-weight="700" fill="#285B92" text-anchor="start">Factory amplifier</text>
+<text x="979" y="750" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#112F43" text-anchor="start">Under front passenger seat</text>
+<text x="979" y="776" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#112F43" text-anchor="start">R81 outputs   ·   R82 inputs</text>
+<path d="M816 412 H836 V505 H921 V745 H963" fill="none" stroke="#285B92" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 4"/>
+<text x="964" y="184" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#4A6576" text-anchor="start">PAIR ORDER    + / −</text>
+<text x="964" y="211" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">Speaker end first, then amplifier</text>
+</svg>

@@ -2,6 +2,8 @@
 
 [Vehicle reference](../README.md) · [Factory speaker sizes, wiring and service limits](audio.md) · [Amplifier integration](audio-integration.md)
 
+[Amplifier clearance model](../cad/README.md) · [Woofer dimensions](../data/woofer-candidates.csv)
+
 **U.S. 2022 Outback Limited with Harman Kardon and telematics.** The factory mounting locations are documented. The replacement components below are dimensional examples. None has verified clearance in the assembled vehicle. All linear dimensions are in millimeters unless marked otherwise.
 
 ## Cargo woofer mounting

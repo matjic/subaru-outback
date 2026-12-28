@@ -4,6 +4,8 @@ Independent interface specification for the **U.S. Outback Limited 2.5 L CVT** w
 
 **[CAN message index](can/inventory.md)** · **[Connector index](#connector-index)** · **[Signal values](can/values.md)** · **[Sources and applicability](sources.md)**
 
+[Excel workbook](data/outback-2022.xlsx) · [CSV tables](data/README.md) · [Interface diagrams](diagrams/README.md) · [CAN bit maps](diagrams/bits/README.md) · [Amplifier STEP model](cad/README.md)
+
 ## Integration guides
 
 | Task | Start here | Check against |

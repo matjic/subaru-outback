@@ -1,0 +1,9 @@
+Load,R81 + / −,Intermediate cavities + / −,Speaker end + / −,DC resistance at speaker,Reference
+LH dash corner,13 brown / 28 gray,"R51 ↔ i31 3 / 4, then DCM",i198 4 blue / 3 pink,3.05–4.65 Ω,hardware/audio.md#amplifier-outputs
+RH dash corner,9 pink / 24 violet,"R51 ↔ i31 1 / 2, then DCM",i197 4 light green / 3 brown,3.05–4.65 Ω,hardware/audio.md#amplifier-outputs
+Dash center,10 blue / 25 beige,R52 ↔ i32 5 / 6,i196 2 light green / 1 yellow,6.16–9.24 Ω,hardware/audio.md#amplifier-outputs
+LH front door,11 light green / 26 blue,"R52 ↔ i32 3 / 4, then i30 ↔ Df12 5 / 6",Df58 1 violet / 2 gray,4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+RH front door,12 brown / 27 pink,"R52 ↔ i32 1 / 2, then i29 ↔ Df11 3 / 4",Df57 1 violet / 2 gray,4.0–6.0 Ω,hardware/audio.md#amplifier-outputs
+LH rear door,14 sky blue / 29 green,"R60 ↔ L21 1 / 2, then L56 ↔ Dr2 12 / 6",Dr46 1 brown / 2 white,2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+RH rear door,15 white / 30 red,R56 ↔ Dr1 12 / 6,Dr45 1 brown / 2 white,2.6–4.4 Ω,hardware/audio.md#amplifier-outputs
+LH cargo woofer,8 sky blue / 23 red,R60 ↔ L21 5 / 6,L135 1 sky blue / 2 red,2.75–4.75 Ω,hardware/audio.md#amplifier-outputs

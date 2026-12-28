@@ -1,0 +1,6 @@
+Parameter,Specification,Reference
+Engine,"FB25, 2,498 cm³, naturally aspirated, direct injection",systems/vehicle.md#powertrain
+Rated output,"182 hp at 5,800 rpm, peak torque 176 lb-ft at 4,400 rpm",systems/vehicle.md#powertrain
+Transmission,TR580 continuously variable transmission with eight selectable manual-mode ratios,systems/vehicle.md#powertrain
+Final reduction,3.900:1,systems/vehicle.md#powertrain
+AWD,Variable transfer clutch with active torque split. Fixed front and rear torque fractions are unspecified.,systems/vehicle.md#powertrain

@@ -1,0 +1,4 @@
+Point,Harness location and grid,Factory returns,Reference
+GB1,"Instrument panel RH, C-5","Front and console sockets, console USB module, converter 2 i15–2 and i15–5",hardware/power.md#ground-locations
+GR,"Instrument panel center, C-2","Cockpit i102–7, audio case i226–1, optional CD deck i104–2",hardware/power.md#ground-locations
+GB3,"Rear RH, front section, C-3","Amplifier R81–3 and R81–18, cargo socket R152–1",hardware/power.md#ground-locations

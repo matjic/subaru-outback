@@ -2,6 +2,8 @@
 
 US 2022 Outback, FB engine, push-button start, external Harman Kardon amplifier and telematics. Console equipment and the CD deck vary by option. F/B identifies the cabin fuse box, M/B the engine compartment main box and S/B the sub box. A branch label such as FB-51 identifies a circuit. Use the fuse position column to locate its protection. Connector notation i6–3 means cavity 3 of connector i6.
 
+[Power distribution diagram](../diagrams/power.svg) · [Fuse table](../data/fuses.csv)
+
 ## Cabin fuse assignments
 
 The keyless access module drives both accessory relays from ACCD at i91–16. IG1D at i91–28 drives the IG1 relay and IG2D at i91–27 drives the IG2 relay. The separate contacts matter when tracing a loss of power. For example, the amplifier can lose its accessory input while the front socket still has power.

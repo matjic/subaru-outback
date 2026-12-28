@@ -1,0 +1,73 @@
+Point,CAN ID,Function,Captures,Frames,Rate Hz,p50 ms,p95 ms,Profile,Breaks,First ms,p99 ms,p99.9 ms,Max ms,Repeats,Reference
+AS camera,0x121,Assistance status,6,273254,50.1,19.9,20.8,A,5,168.7,21.1,30.1,45.4,0,can/inventory.md#advanced-safety-camera-side
+AS camera,0x122,Lateral request report,6,273254,50.1,19.9,20.8,A,5,168.7,21.1,30.1,45.4,0,can/inventory.md#advanced-safety-camera-side
+AS camera,0x22A,High beam assist,6,109298,20.0,50.0,50.8,A,4,198.4,59.9,60.4,103.4,0,can/inventory.md#advanced-safety-camera-side
+AS camera,0x24B,Unassigned,5,15,,,,—,,,,,,,can/inventory.md#advanced-safety-camera-side
+AS camera,0x321,Cruise display,6,54971,10.0,100.0,100.7,A,1,249.5,101.2,110.0,201.7,0,can/inventory.md#advanced-safety-camera-side
+AS camera,0x322,Lane display and settings,6,54873,10.0,100.0,100.7,A,1,258.4,106.8,110.0,201.7,0,can/inventory.md#advanced-safety-camera-side
+AS camera,0x323,Center warnings and settings,6,54657,10.0,100.0,100.7,A,1,258.4,109.3,110.3,201.7,0,can/inventory.md#advanced-safety-camera-side
+AS camera,0x325,Sonar and reverse braking,6,54693,10.0,100.0,100.7,A,2,198.4,103.1,110.2,202.0,0,can/inventory.md#advanced-safety-camera-side
+AS camera,0x6B6,Unassigned,5,5,,,,—,,,,,,,can/inventory.md#advanced-safety-camera-side
+AS vehicle,0x002,Steering angle A,6,546305,100.6,9.9,10.9,—,,109.1,19.5,20.4,45.4,0,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x040,Engine and pedal demand,6,546422,100.6,9.9,10.9,A,29,49.1,19.5,20.5,35.9,0,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x048,Range and shaft speed,6,546268,100.6,9.9,10.9,A,29,168.7,19.4,20.4,35.9,0,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x110,Unassigned,6,273220,50.1,19.9,20.8,A,21,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x111,Unassigned,6,109287,20.0,50.0,50.8,A,8,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x112,Unassigned,6,54692,10.0,100.0,100.8,A,4,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x118,Steering feedback B,6,273239,50.1,19.9,20.8,A,18,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x119,Steering feedback A,6,273234,50.1,19.9,20.8,A,20,208.3,29.6,30.3,45.4,0,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x11A,Fine steering angle,6,273232,50.1,19.9,20.8,A,22,208.3,29.6,30.3,47.7,0,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x138,Angle and brake channels,6,273224,50.1,19.9,20.8,A,23,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x139,Pedal and speed,6,273224,50.1,19.9,20.8,A,23,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x174,Stop/start state,6,273135,50.1,19.9,20.9,A,21,168.7,29.8,30.3,43.8,0,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x228,Adjacent and approaching traffic,6,91033,16.7,60.0,69.5,A,8,688.8,70.3,70.9,126.4,0,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x328,Unassigned,6,54649,10.0,100.0,100.8,A,3,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x32B,Parking brake and AVH candidates,6,55072,10.0,100.0,100.8,A,40,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x390,Instrument indicators,6,58455,10.0,99.9,109.5,A,1,149.0,110.4,110.8,197.1,0,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x393,Unassigned,6,54659,10.0,100.0,109.6,A,3,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x3AC,Openings and lighting,6,61121,10.0,99.9,100.7,A,5,138.8,109.4,110.3,202.1,0,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x3AD,Unassigned,6,54761,10.0,100.0,100.8,A,5,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x546,Unassigned,6,5466,1.0,1000.0,1000.8,—,,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x551,Unassigned,6,5468,1.0,1000.0,1000.7,—,,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x651,Unassigned,6,4559,0.8,1200.0,1200.7,A,1,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x660,Unassigned,6,10927,2.0,500.0,500.8,—,,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x68D,Secondary units report,6,4574,0.8,1200.0,1200.9,A,0,1188.8,1210.2,1210.7,1210.9,0,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x6B1,Unassigned,6,4557,0.8,1200.0,1200.8,A,0,,,,,,can/inventory.md#advanced-safety-vehicle-side
+AS vehicle,0x6BB,Unassigned,6,4664,0.8,1200.0,1200.7,A,2,,,,,,can/inventory.md#advanced-safety-vehicle-side
+PU1,0x040,Engine and pedal demand,6,545220,100.6,9.9,10.9,A,22,,,,,,can/inventory.md#power-unit-1
+PU1,0x041,Unassigned,6,545220,100.6,9.9,10.9,A,22,,,,,,can/inventory.md#power-unit-1
+PU1,0x048,Range and shaft speed,6,545063,100.6,9.9,10.9,A,24,,,,,,can/inventory.md#power-unit-1
+PU1,0x049,CVT report,6,545064,100.6,9.9,10.9,A,23,168.7,19.3,20.4,2241.7,1,can/inventory.md#power-unit-1
+PU1,0x118,Steering feedback B,6,272590,50.1,19.9,20.8,A,15,198.4,29.7,30.3,2245.8,4,can/inventory.md#power-unit-1
+PU1,0x138,Angle and brake channels,6,272579,50.1,19.9,20.8,A,13,128.7,29.3,30.4,2266.2,2,can/inventory.md#power-unit-1
+PU1,0x139,Pedal and speed,6,272579,50.1,19.9,20.8,A,13,128.7,29.3,30.3,2266.2,2,can/inventory.md#power-unit-1
+PU1,0x13A,Individual wheel speeds,6,272580,50.1,19.9,20.8,A,12,128.7,29.2,30.2,2266.2,2,can/inventory.md#power-unit-1
+PU1,0x13B,Acceleration,6,272579,50.1,19.9,20.8,A,13,128.7,29.0,30.2,2266.2,2,can/inventory.md#power-unit-1
+PU1,0x13C,Brake indications,6,272579,50.1,19.9,20.8,A,13,128.7,25.8,30.2,2266.2,2,can/inventory.md#power-unit-1
+PU1,0x146,Cruise switch report,6,272610,50.1,19.9,20.8,A,15,49.1,29.5,30.3,2266.2,3,can/inventory.md#power-unit-1
+PU1,0x174,Stop/start state,6,272533,50.1,19.9,20.8,A,16,,,,,,can/inventory.md#power-unit-1
+PU1,0x220,EyeSight brake status,6,109037,20.0,50.0,50.8,A,10,198.4,51.1,60.1,2305.9,0,can/inventory.md#power-unit-1
+PU1,0x221,Following and switch data,6,109036,20.0,50.0,50.8,A,10,198.4,59.3,60.3,2305.9,0,can/inventory.md#power-unit-1
+PU1,0x222,Cruise and hold feedback,6,109036,20.0,50.0,50.8,A,10,208.3,59.6,60.5,2305.9,0,can/inventory.md#power-unit-1
+PU1,0x22D,Unassigned,6,109034,20.0,50.0,59.2,A,10,,,,,,can/inventory.md#power-unit-1
+PU1,0x240,Cruise availability,6,109045,20.0,50.0,50.8,A,11,88.9,59.9,60.6,2305.0,0,can/inventory.md#power-unit-1
+PU1,0x241,Cruise target and state,6,109045,20.0,50.0,50.8,A,11,88.9,59.9,60.6,2305.0,0,can/inventory.md#power-unit-1
+PU1,0x2D2,Air conditioning,6,181725,33.3,30.0,30.8,A,14,208.3,39.6,40.3,2257.0,0,can/inventory.md#power-unit-1
+PU1,0x328,Unassigned,6,54519,10.0,100.0,100.7,A,10,,,,,,can/inventory.md#power-unit-1
+PU1,0x32B,Parking brake and AVH candidates,6,54947,10.0,100.0,100.8,A,48,69.9,109.7,110.6,2375.0,0,can/inventory.md#power-unit-1
+PU1,0x33A,Unassigned,6,45407,8.3,120.0,120.8,A,10,,,,,,can/inventory.md#power-unit-1
+PU1,0x345,Unassigned,6,54523,10.0,100.0,100.8,A,10,,,,,,can/inventory.md#power-unit-1
+PU1,0x346,Unassigned,6,54523,10.0,100.0,100.8,A,10,,,,,,can/inventory.md#power-unit-1
+PU1,0x347,Unassigned,6,45437,8.3,120.0,120.9,A,10,,,,,,can/inventory.md#power-unit-1
+PU1,0x34A,Unassigned,6,54507,10.0,100.0,100.8,A,11,,,,,,can/inventory.md#power-unit-1
+PU1,0x390,Instrument indicators,6,58340,10.0,99.9,109.6,A,13,,,,,,can/inventory.md#power-unit-1
+PU1,0x393,Unassigned,6,54539,10.0,100.0,109.7,A,11,,,,,,can/inventory.md#power-unit-1
+PU1,0x3AB,Unassigned,6,58294,10.0,99.9,109.5,A,11,,,,,,can/inventory.md#power-unit-1
+PU1,0x3AC,Openings and lighting,6,60990,10.0,99.9,100.7,A,18,,,,,,can/inventory.md#power-unit-1
+PU1,0x500,Unassigned,6,10906,2.0,500.0,500.8,—,,,,,,,can/inventory.md#power-unit-1
+PU1,0x501,Unassigned,6,10902,2.0,500.0,500.7,—,,,,,,,can/inventory.md#power-unit-1
+PU1,0x54F,Unassigned,6,5451,1.0,1000.0,1000.8,—,,,,,,,can/inventory.md#power-unit-1
+PU1,0x660,Unassigned,6,10906,2.0,500.0,500.8,—,,,,,,,can/inventory.md#power-unit-1
+PU1,0x66D,Unassigned,6,5443,1.0,1000.1,1010.2,A,5,,,,,,can/inventory.md#power-unit-1
+PU1,0x68D,Secondary units report,6,4562,0.8,1200.0,1200.9,A,5,,,,,,can/inventory.md#power-unit-1
+PU1,0x6BB,Unassigned,6,4653,0.8,1200.0,1200.8,A,6,,,,,,can/inventory.md#power-unit-1

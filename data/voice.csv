@@ -1,0 +1,4 @@
+Function,Source,Destination,Reference
+Telematics mute,i105 19 light green,"Cockpit i101 38 light green, distinct from amplifier mute at i101 13",hardware/audio.md#dcm-and-microphone-paths
+Microphone 1 signal / return to cockpit,DCM i106 5 green / 13 orange,Cockpit i101 17 green / 18 orange,hardware/audio.md#dcm-and-microphone-paths
+"DCM USB, VBUS / ground / D+ / D−",Cockpit Ad1 2 red / 1 black / 3 green / 4 white,DCM Ad18 3 red / 2 black / 1 green / 4 white,hardware/audio.md#dcm-and-microphone-paths

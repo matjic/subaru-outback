@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1550" viewBox="0 0 1440 1550" role="img" aria-labelledby="title description">
+<title id="title">Audio and accessory power distribution</title>
+<desc id="description">Selected factory supply paths and returns for 2022 US Subaru Outback with FB engine, push-button start and external amplifier. Both amplifier battery inputs share SBF-10. All accessory sockets share a 120 watt combined maximum.</desc>
+<rect width="1440" height="1550" fill="#f4f7fa"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1440" height="145" rx="0" fill="#102d43" stroke="none" stroke-width="1.5"/>
+<text x="44" y="38" font-size="18" fill="#a4e6d3" font-weight="700" text-anchor="start">SUBARU OUTBACK    /    U.S. 2022    /    FB 2.5 L    /    PUSH-BUTTON START</text>
+<text x="42" y="93" font-size="44" fill="#fff" font-weight="700" text-anchor="start">Audio and accessory power distribution</text>
+<text x="44" y="126" font-size="20" fill="#c5dbe6" font-weight="400" text-anchor="start">Selected factory paths  •  Read left to right  •  R81–1 means connector R81, cavity 1  •  F/B denotes the cabin fuse box</text>
+<rect x="42" y="171" width="47" height="37" rx="6" fill="#006959" stroke="none" stroke-width="1.5"/>
+<text x="65" y="197" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">01</text>
+<text x="104" y="198" font-size="26" fill="#102d43" font-weight="700" text-anchor="start">Harman Kardon amplifier</text>
+<text x="1395" y="196" font-size="18" fill="#465e71" font-weight="400" text-anchor="end">Both battery feeds share SBF-10. The accessory input has a separate fuse.</text>
+<rect x="44" y="263" width="260" height="70" rx="10" fill="#e4f5f1" stroke="#006959" stroke-width="1.5"/>
+<text x="60" y="294" font-size="20" fill="#006959" font-weight="700" text-anchor="start">SBF-10  ·  MB-36</text>
+<text x="60" y="319" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">B41 ↔ i21  /  cavity 4</text>
+<path d="M304 298 h26 M330 253 v90" fill="none" stroke="#006959" stroke-width="3"/><circle cx="330" cy="298" r="5" fill="#006959"/>
+<path d="M330 253 H359" fill="none" stroke="#006959" stroke-width="3"/><path d="M353 247 l12 6 -12 6 Z" fill="#006959"/>
+<path d="M330 343 H359" fill="none" stroke="#006959" stroke-width="3"/><path d="M353 337 l12 6 -12 6 Z" fill="#006959"/>
+<rect x="365" y="218" width="298" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="381" y="249" font-size="20" fill="#006959" font-weight="700" text-anchor="start">DC/DC converter 2  ·  B1</text>
+<text x="381" y="274" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">i15–1  →  i15–3</text>
+<path d="M663 253 H704" fill="none" stroke="#006959" stroke-width="3"/><path d="M698 247 l12 6 -12 6 Z" fill="#006959"/>
+<rect x="710" y="218" width="275" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="726" y="249" font-size="20" fill="#006959" font-weight="700" text-anchor="start">i32 ↔ R52  /  cavity 11</text>
+<text x="726" y="274" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">Light green feed</text>
+<path d="M985 253 H1027" fill="none" stroke="#006959" stroke-width="3"/><path d="M1021 247 l12 6 -12 6 Z" fill="#006959"/>
+<rect x="1033" y="218" width="363" height="70" rx="10" fill="#e4f5f1" stroke="#006959" stroke-width="1.5"/>
+<text x="1049" y="249" font-size="20" fill="#006959" font-weight="700" text-anchor="start">R81–1  ·  beige</text>
+<text x="1049" y="274" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">Continuous battery voltage</text>
+<rect x="365" y="308" width="298" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="381" y="339" font-size="20" fill="#006959" font-weight="700" text-anchor="start">DC/DC converter 2  ·  B2</text>
+<text x="381" y="364" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">i15–4  →  i15–6</text>
+<path d="M663 343 H704" fill="none" stroke="#006959" stroke-width="3"/><path d="M698 337 l12 6 -12 6 Z" fill="#006959"/>
+<rect x="710" y="308" width="275" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="726" y="339" font-size="20" fill="#006959" font-weight="700" text-anchor="start">i32 ↔ R52  /  cavity 12</text>
+<text x="726" y="364" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">Pink feed</text>
+<path d="M985 343 H1027" fill="none" stroke="#006959" stroke-width="3"/><path d="M1021 337 l12 6 -12 6 Z" fill="#006959"/>
+<rect x="1033" y="308" width="363" height="70" rx="10" fill="#e4f5f1" stroke="#006959" stroke-width="1.5"/>
+<text x="1049" y="339" font-size="20" fill="#006959" font-weight="700" text-anchor="start">R81–16  ·  blue</text>
+<text x="1049" y="364" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">Continuous battery voltage</text>
+<rect x="44" y="398" width="260" height="70" rx="10" fill="#e7effc" stroke="#2157a0" stroke-width="1.5"/>
+<text x="60" y="429" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">Accessory relay 1</text>
+<text x="60" y="454" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">ACCD control  ·  i91–16</text>
+<path d="M304 433 H359" fill="none" stroke="#2157a0" stroke-width="3"/><path d="M353 427 l12 6 -12 6 Z" fill="#2157a0"/>
+<rect x="365" y="398" width="298" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="381" y="429" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">F/B 4   ·   15 A</text>
+<text x="381" y="454" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">FB-51  /  i6–3</text>
+<path d="M663 433 H704" fill="none" stroke="#2157a0" stroke-width="3"/><path d="M698 427 l12 6 -12 6 Z" fill="#2157a0"/>
+<rect x="710" y="398" width="275" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="726" y="429" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">i32 ↔ R52  /  cavity 31</text>
+<text x="726" y="454" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">Yellow feed</text>
+<path d="M985 433 H1027" fill="none" stroke="#2157a0" stroke-width="3"/><path d="M1021 427 l12 6 -12 6 Z" fill="#2157a0"/>
+<rect x="1033" y="398" width="363" height="70" rx="10" fill="#e7effc" stroke="#2157a0" stroke-width="1.5"/>
+<text x="1049" y="429" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">R82–12  ·  light green</text>
+<text x="1049" y="454" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">11–15 V with ACC on</text>
+<text x="44" y="503" font-size="19" fill="#102d43" font-weight="700" text-anchor="start">Returns</text>
+<text x="143" y="503" font-size="19" fill="#465e71" font-weight="400" text-anchor="start">Converter 2   i15–2 and i15–5 → GB1</text>
+<text x="586" y="503" font-size="19" fill="#465e71" font-weight="400" text-anchor="start">Amplifier   R81–3 and R81–18 → GB3</text>
+<text x="1394" y="503" font-size="19" fill="#465e71" font-weight="400" text-anchor="end">Converter 2 IG2   F/B 5 → i16–4</text>
+<rect x="42" y="546" width="47" height="37" rx="6" fill="#2157a0" stroke="none" stroke-width="1.5"/>
+<text x="65" y="572" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">02</text>
+<text x="104" y="573" font-size="26" fill="#102d43" font-weight="700" text-anchor="start">Accessory sockets and console charger</text>
+<text x="1395" y="571" font-size="18" fill="#465e71" font-weight="400" text-anchor="end">Socket supply  •  12 V DC in ACC or ON</text>
+<rect x="44" y="638" width="260" height="70" rx="10" fill="#e7effc" stroke="#2157a0" stroke-width="1.5"/>
+<text x="60" y="669" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">Accessory relay 2</text>
+<text x="60" y="694" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">ACCD control  ·  i91–16</text>
+<path d="M304 673 H359" fill="none" stroke="#2157a0" stroke-width="3"/><path d="M353 667 l12 6 -12 6 Z" fill="#2157a0"/>
+<rect x="365" y="638" width="298" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="381" y="669" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">F/B 2   ·   20 A</text>
+<text x="381" y="694" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">FB-36  /  i6–9</text>
+<path d="M663 673 h26 M689 628 v90" fill="none" stroke="#2157a0" stroke-width="3"/><circle cx="689" cy="673" r="5" fill="#2157a0"/>
+<path d="M689 628 H725" fill="none" stroke="#2157a0" stroke-width="3"/><path d="M719 622 l12 6 -12 6 Z" fill="#2157a0"/>
+<path d="M689 718 H725" fill="none" stroke="#2157a0" stroke-width="3"/><path d="M719 712 l12 6 -12 6 Z" fill="#2157a0"/>
+<rect x="731" y="593" width="346" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="747" y="624" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">Front socket  ·  i222–2</text>
+<text x="747" y="649" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">i222–1 → GB1</text>
+<rect x="731" y="683" width="346" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="747" y="714" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">Cargo socket  ·  R152–2</text>
+<text x="747" y="739" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">R152–1 → GB3</text>
+<rect x="44" y="773" width="260" height="70" rx="10" fill="#e7effc" stroke="#2157a0" stroke-width="1.5"/>
+<text x="60" y="804" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">Accessory relay 2</text>
+<text x="60" y="829" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">ACCD control  ·  i91–16</text>
+<path d="M304 808 H359" fill="none" stroke="#2157a0" stroke-width="3"/><path d="M353 802 l12 6 -12 6 Z" fill="#2157a0"/>
+<rect x="365" y="773" width="298" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="381" y="804" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">F/B 7   ·   20 A</text>
+<text x="381" y="829" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">FB-37  /  i6–6</text>
+<path d="M663 808 H725" fill="none" stroke="#2157a0" stroke-width="3"/><path d="M719 802 l12 6 -12 6 Z" fill="#2157a0"/>
+<rect x="731" y="773" width="346" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="747" y="804" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">Console socket  ·  C61–2</text>
+<text x="747" y="829" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">C61–1 → GB1</text>
+<rect x="44" y="863" width="260" height="70" rx="10" fill="#e7effc" stroke="#2157a0" stroke-width="1.5"/>
+<text x="60" y="894" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">Accessory relay 1</text>
+<text x="60" y="919" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">ACCD control  ·  i91–16</text>
+<path d="M304 898 H359" fill="none" stroke="#2157a0" stroke-width="3"/><path d="M353 892 l12 6 -12 6 Z" fill="#2157a0"/>
+<rect x="365" y="863" width="298" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="381" y="894" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">F/B 4   ·   15 A</text>
+<text x="381" y="919" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">FB-51  /  i6–3</text>
+<path d="M663 898 H725" fill="none" stroke="#2157a0" stroke-width="3"/><path d="M719 892 l12 6 -12 6 Z" fill="#2157a0"/>
+<rect x="731" y="863" width="346" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="747" y="894" font-size="20" fill="#2157a0" font-weight="700" text-anchor="start">Console USB  ·  C62–5</text>
+<text x="747" y="919" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">C62–1 → GB1</text>
+<rect x="1106" y="593" width="290" height="250" rx="10" fill="#ffefdc" stroke="#f1d0aa" stroke-width="1.5"/>
+<text x="1128" y="648" font-size="42" fill="#994714" font-weight="700" text-anchor="start">120 W</text>
+<text x="1128" y="679" font-size="21" fill="#994714" font-weight="700" text-anchor="start">Combined maximum</text>
+<text x="1128" y="709" font-size="19" fill="#102d43" font-weight="400" text-anchor="start">All accessory sockets</text>
+<text x="1128" y="734" font-size="19" fill="#102d43" font-weight="400" text-anchor="start">share this limit, including</text>
+<text x="1128" y="759" font-size="19" fill="#102d43" font-weight="400" text-anchor="start">the console socket.</text>
+<text x="1128" y="784" font-size="19" fill="#102d43" font-weight="400" text-anchor="start">Observe individual</text>
+<text x="1128" y="809" font-size="19" fill="#102d43" font-weight="400" text-anchor="start">socket limits as well.</text>
+<text x="1108" y="892" font-size="19" fill="#465e71" font-weight="400" text-anchor="start">USB charger supply shares</text>
+<text x="1108" y="918" font-size="19" fill="#465e71" font-weight="400" text-anchor="start">F/B 4 with amplifier ACC.</text>
+<rect x="42" y="975" width="47" height="37" rx="6" fill="#994714" stroke="none" stroke-width="1.5"/>
+<text x="65" y="1001" font-size="19" fill="#fff" font-weight="700" text-anchor="middle">03</text>
+<text x="104" y="1002" font-size="26" fill="#102d43" font-weight="700" text-anchor="start">Cockpit control unit</text>
+<text x="1395" y="1000" font-size="18" fill="#465e71" font-weight="400" text-anchor="end">M/B denotes the engine compartment main box. The backup path uses converter 1.</text>
+<rect x="44" y="1022" width="300" height="70" rx="10" fill="#fff1e5" stroke="#994714" stroke-width="1.5"/>
+<text x="60" y="1053" font-size="20" fill="#994714" font-weight="700" text-anchor="start">M/B fuse 34</text>
+<text x="60" y="1078" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">MB-37</text>
+<path d="M344 1057 H411" fill="none" stroke="#994714" stroke-width="3"/><path d="M405 1051 l12 6 -12 6 Z" fill="#994714"/>
+<rect x="417" y="1022" width="421" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="433" y="1053" font-size="20" fill="#994714" font-weight="700" text-anchor="start">DC/DC converter 1  ·  B1</text>
+<text x="433" y="1078" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">B12–3  →  B12–1</text>
+<path d="M838 1057 H908" fill="none" stroke="#994714" stroke-width="3"/><path d="M902 1051 l12 6 -12 6 Z" fill="#994714"/>
+<rect x="914" y="1022" width="482" height="70" rx="10" fill="#fff1e5" stroke="#994714" stroke-width="1.5"/>
+<text x="930" y="1053" font-size="20" fill="#994714" font-weight="700" text-anchor="start">i102–4  ·  backup</text>
+<text x="930" y="1078" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">Via B43 ↔ i23 cavity 3</text>
+<rect x="44" y="1112" width="300" height="70" rx="10" fill="#fff1e5" stroke="#994714" stroke-width="1.5"/>
+<text x="60" y="1143" font-size="20" fill="#994714" font-weight="700" text-anchor="start">Battery</text>
+<text x="60" y="1168" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">Direct supply</text>
+<path d="M344 1147 H411" fill="none" stroke="#994714" stroke-width="3"/><path d="M405 1141 l12 6 -12 6 Z" fill="#994714"/>
+<rect x="417" y="1112" width="421" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="433" y="1143" font-size="20" fill="#994714" font-weight="700" text-anchor="start">F/B 37   ·   15 A</text>
+<text x="433" y="1168" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">FB-1  /  B1–4</text>
+<path d="M838 1147 H908" fill="none" stroke="#994714" stroke-width="3"/><path d="M902 1141 l12 6 -12 6 Z" fill="#994714"/>
+<rect x="914" y="1112" width="482" height="70" rx="10" fill="#fff1e5" stroke="#994714" stroke-width="1.5"/>
+<text x="930" y="1143" font-size="20" fill="#994714" font-weight="700" text-anchor="start">i102–9  ·  direct</text>
+<text x="930" y="1168" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">Via B8–6 and i4–11</text>
+<rect x="44" y="1202" width="300" height="70" rx="10" fill="#fff1e5" stroke="#994714" stroke-width="1.5"/>
+<text x="60" y="1233" font-size="20" fill="#994714" font-weight="700" text-anchor="start">Ignition relay 1</text>
+<text x="60" y="1258" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">IG1D control  ·  i91–28</text>
+<path d="M344 1237 H411" fill="none" stroke="#994714" stroke-width="3"/><path d="M405 1231 l12 6 -12 6 Z" fill="#994714"/>
+<rect x="417" y="1202" width="421" height="70" rx="10" fill="#ffffff" stroke="#b9cbd6" stroke-width="1.5"/>
+<text x="433" y="1233" font-size="20" fill="#994714" font-weight="700" text-anchor="start">F/B 8   ·   10 A</text>
+<text x="433" y="1258" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">FB-40  /  i6–4</text>
+<path d="M838 1237 H908" fill="none" stroke="#994714" stroke-width="3"/><path d="M902 1231 l12 6 -12 6 Z" fill="#994714"/>
+<rect x="914" y="1202" width="482" height="70" rx="10" fill="#fff1e5" stroke="#994714" stroke-width="1.5"/>
+<text x="930" y="1233" font-size="20" fill="#994714" font-weight="700" text-anchor="start">i102–3  ·  ignition</text>
+<text x="930" y="1258" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">IG1</text>
+<text x="44" y="1310" font-size="19" fill="#102d43" font-weight="700" text-anchor="start">Returns</text>
+<text x="143" y="1310" font-size="19" fill="#465e71" font-weight="400" text-anchor="start">Cockpit   i102–7 → GR</text>
+<text x="490" y="1310" font-size="19" fill="#465e71" font-weight="400" text-anchor="start">Audio case   i226–1 → GR</text>
+<text x="1396" y="1310" font-size="19" fill="#465e71" font-weight="400" text-anchor="end">Converter 1   B12–4 via junction B152</text>
+<rect x="43" y="1350" width="1353" height="88" rx="10" fill="#e5edf3" stroke="none" stroke-width="1.5"/>
+<text x="65" y="1385" font-size="21" fill="#102d43" font-weight="700" text-anchor="start">GB1</text>
+<text x="65" y="1416" font-size="20" fill="#465e71" font-weight="400" text-anchor="start">Instrument panel RH  ·  C-5</text>
+<text x="495" y="1385" font-size="21" fill="#102d43" font-weight="700" text-anchor="start">GB3</text>
+<text x="495" y="1416" font-size="20" fill="#465e71" font-weight="400" text-anchor="start">Rear RH, front section  ·  C-3</text>
+<text x="950" y="1385" font-size="21" fill="#102d43" font-weight="700" text-anchor="start">GR</text>
+<text x="950" y="1416" font-size="20" fill="#465e71" font-weight="400" text-anchor="start">Instrument panel center  ·  C-2</text>
+<text x="44" y="1482" font-size="19" fill="#102d43" font-weight="700" text-anchor="start">Fuse ratings describe circuit protection. Available capacity for added loads and minimum voltage during restart are unspecified.</text>
+<text x="44" y="1520" font-size="18" fill="#465e71" font-weight="400" text-anchor="start">Reference   /   hardware/power.md   •   hardware/audio.md   /   Supply paths only. Other loads and control circuits are omitted.</text>
+</g></svg>

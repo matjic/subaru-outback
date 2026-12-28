@@ -1,0 +1,5 @@
+Manufacturer reference,Volume basis,Implication for the empty shell,Reference
+Audiofrog GS8ND2,"7.1 L net sealed example, 0.566 L driver displacement",7.666 L plus other internal hardware,hardware/fitment.md#sealed-volume
+Audison APS 10 S4S,"Sealed applications from 10 L, 1.12 L driver displacement",For a 10 L net target allow 11.12 L plus other internal hardware,hardware/fitment.md#sealed-volume
+Wāvtech thinPRO10-4,9.9 L net preferred for the 4 Ω model,Add driver displacement and other intrusions,hardware/fitment.md#sealed-volume
+Kicker CompRT,Sealed minima of 5.66 L for CWRT8 and 11.3 L for CWRT10 include driver displacement,Add only other intrusions to those figures,hardware/fitment.md#sealed-volume

@@ -2,6 +2,8 @@
 
 [Outback interfaces](../README.md) · [Message inventory](inventory.md) · [Signal relationships](relationships.md) · [Value tables](values.md)
 
+[Signal CSV](../data/signals.csv) · [Code CSV](../data/codes.csv) · [Payload maps](../diagrams/bits/README.md) · [Network topology](../diagrams/network-topology.svg)
+
 | Interface | Network | High / low at stereo camera | Receiver configuration |
 |---|---|---|---|
 | AS | Advanced Safety | Rf21 1 / 2 | Classical CAN, 500 kbit/s |

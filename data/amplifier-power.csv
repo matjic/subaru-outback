@@ -1,0 +1,5 @@
+Amplifier end,R52 ↔ i32 cavity,Circuit on vehicle side,Reference condition to chassis,Reference
+R81 1 beige,11,"Battery feed, light green",Battery voltage continuously,hardware/audio.md#supply-and-ground
+R81 16 blue,12,"Second battery feed, pink",Battery voltage continuously,hardware/audio.md#supply-and-ground
+R81 3 black and 18 black,—,Both terminate at GB3,0 V,hardware/audio.md#supply-and-ground
+R82 12 light green,31,"ACC, yellow",11–15 V with ACC on,hardware/audio.md#supply-and-ground

@@ -1,0 +1,5 @@
+Door and endpoint order,Actuator,Reference / return cavities,Motor cavities,Motor lines at module,Position input,Endpoint voltages,Reference
+"LH mix, hot / cool",i189,3 / 1,4 / 5,i108–22 / 23,i107–17,0.5 / 4.5 V,hardware/climate.md#air-distribution-and-compressor
+"RH mix, hot / cool",i190,1 / 3,5 / 4,i108–16 / 24,i107–16,0.5 / 4.5 V,hardware/climate.md#air-distribution-and-compressor
+"Mode, vent / defrost",i187,3 / 1,5 / 4,i107–7 / 18,i108–17,4.5 / 0.5 V,hardware/climate.md#air-distribution-and-compressor
+"Intake, recirculate / fresh",i188,1 / 3,4 / 5,i107–11 / 21,i108–19,4 / 1 V,hardware/climate.md#air-distribution-and-compressor

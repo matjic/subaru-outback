@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1360" height="940" viewBox="0 0 1360 940" role="img" aria-labelledby="title desc"><title id="title">Factory audio paths</title><desc id="desc">The cockpit has separate main and interrupt pairs. The factory amplifier sends the corner channels through the telematics module and the remaining channels to the speakers.</desc>
+<rect x="0" y="0" width="1360" height="940" fill="#FFFFFF" stroke="none" stroke-width="1" rx="0"/>
+<rect x="0" y="0" width="1360" height="122" fill="#112F43" stroke="none" stroke-width="1" rx="0"/>
+<rect x="0" y="0" width="10" height="122" fill="#53CEC0" stroke="none" stroke-width="1" rx="0"/>
+<text x="42" y="38" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#A7DDDA" text-anchor="start">2022 OUTBACK LIMITED     /     U.S.     /     HARMAN KARDON + TELEMATICS</text>
+<text x="40" y="91" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700" fill="#FFFFFF" text-anchor="start">Factory audio paths</text>
+<text x="1318" y="89" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="end">AUDIO    /    FACTORY</text>
+<rect x="0" y="877" width="1360" height="63" fill="#EDF3F7" stroke="none" stroke-width="1" rx="0"/>
+<text x="40" y="915" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">Each solid audio line represents a separate pair in + / − order. Shields, supply and ground are listed in the audio tables.</text>
+<text x="42" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">CP1 HIGH</text>
+<text x="286" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">i32 / R52</text>
+<text x="420" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">R82</text>
+<text x="593" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">R81</text>
+<text x="708" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">SPEAKER PATH</text>
+<text x="1140" y="167" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#4A6576" text-anchor="start">ENDPOINT</text>
+<rect x="40" y="188" width="208" height="449" fill="#EDF3F7" stroke="none" stroke-width="1" rx="8"/>
+<rect x="403" y="188" width="248" height="556" fill="#112F43" stroke="none" stroke-width="1" rx="8"/>
+<text x="527" y="228" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF" text-anchor="middle">Harman Kardon</text>
+<text x="527" y="254" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ACDCD9" text-anchor="middle">Factory amplifier</text>
+<text x="59" y="289" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">Left audio</text>
+<text x="59" y="314" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">i102   2 / 6</text>
+<path d="M248 299 H398" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M402 299 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
+<rect x="281" y="283" width="87" height="32" fill="#FFFFFF" stroke="#BACED9" stroke-width="1" rx="5"/>
+<text x="324" y="305" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#006E70" text-anchor="middle">16 / 17</text>
+<text x="448" y="305" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">3 / 2</text>
+<text x="59" y="360" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">Right audio</text>
+<text x="59" y="385" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">i102   1 / 5</text>
+<path d="M248 370 H398" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M402 370 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
+<rect x="281" y="354" width="87" height="32" fill="#FFFFFF" stroke="#BACED9" stroke-width="1" rx="5"/>
+<text x="324" y="376" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#006E70" text-anchor="middle">14 / 15</text>
+<text x="448" y="376" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">5 / 4</text>
+<text x="59" y="431" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">Interrupt</text>
+<text x="59" y="456" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">i103   2 / 6</text>
+<path d="M248 441 H398" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M402 441 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
+<rect x="281" y="425" width="87" height="32" fill="#FFFFFF" stroke="#BACED9" stroke-width="1" rx="5"/>
+<text x="324" y="447" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#006E70" text-anchor="middle">35 / 34</text>
+<text x="448" y="447" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">15 / 14</text>
+<text x="59" y="502" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#285B92" text-anchor="start">Local CAN H / L</text>
+<text x="59" y="527" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">i101   14 / 15</text>
+<path d="M248 512 H402" fill="none" stroke="#285B92" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="281" y="496" width="87" height="32" fill="#FFFFFF" stroke="#BACED9" stroke-width="1" rx="5"/>
+<text x="324" y="518" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#285B92" text-anchor="middle">32 / 33</text>
+<text x="448" y="518" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">8 / 7</text>
+<text x="59" y="573" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#285B92" text-anchor="start">Amplifier mute</text>
+<text x="59" y="598" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">i101   13</text>
+<path d="M248 583 H402" fill="none" stroke="#285B92" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+<rect x="281" y="567" width="87" height="32" fill="#FFFFFF" stroke="#BACED9" stroke-width="1" rx="5"/>
+<text x="324" y="589" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#285B92" text-anchor="middle">19</text>
+<text x="448" y="589" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<path d="M500 285 V666" fill="none" stroke="#517082" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<text x="597" y="298" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">13 / 28</text>
+<path d="M651 292 H1119" fill="none" stroke="#974500" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M1123 292 l-10 -5 v10 z" fill="#974500" stroke="none" stroke-width="1"/>
+<rect x="690" y="275" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
+<text x="702" y="298" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#974500" text-anchor="start">LH corner</text>
+<rect x="903" y="271" width="186" height="42" fill="#FFF0DC" stroke="none" stroke-width="1" rx="6"/>
+<text x="996" y="298" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#974500" text-anchor="middle">9 / 1  →  10 / 2</text>
+<rect x="1127" y="271" width="192" height="42" fill="#FFF0DC" stroke="none" stroke-width="1" rx="6"/>
+<text x="1223" y="298" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#974500" text-anchor="middle">i198    4 / 3</text>
+<text x="597" y="355" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">9 / 24</text>
+<path d="M651 349 H1119" fill="none" stroke="#974500" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M1123 349 l-10 -5 v10 z" fill="#974500" stroke="none" stroke-width="1"/>
+<rect x="690" y="332" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
+<text x="702" y="355" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#974500" text-anchor="start">RH corner</text>
+<rect x="903" y="328" width="186" height="42" fill="#FFF0DC" stroke="none" stroke-width="1" rx="6"/>
+<text x="996" y="355" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#974500" text-anchor="middle">11 / 3  →  12 / 4</text>
+<rect x="1127" y="328" width="192" height="42" fill="#FFF0DC" stroke="none" stroke-width="1" rx="6"/>
+<text x="1223" y="355" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#974500" text-anchor="middle">i197    4 / 3</text>
+<text x="597" y="412" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">10 / 25</text>
+<path d="M651 406 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M1123 406 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
+<rect x="690" y="389" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
+<text x="702" y="412" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">Dash center</text>
+<rect x="1127" y="385" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
+<text x="1223" y="412" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">i196    2 / 1</text>
+<text x="597" y="469" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">11 / 26</text>
+<path d="M651 463 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M1123 463 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
+<rect x="690" y="446" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
+<text x="702" y="469" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">LH front door</text>
+<rect x="1127" y="442" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
+<text x="1223" y="469" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">Df58    1 / 2</text>
+<text x="597" y="526" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">12 / 27</text>
+<path d="M651 520 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M1123 520 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
+<rect x="690" y="503" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
+<text x="702" y="526" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">RH front door</text>
+<rect x="1127" y="499" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
+<text x="1223" y="526" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">Df57    1 / 2</text>
+<text x="597" y="583" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">14 / 29</text>
+<path d="M651 577 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M1123 577 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
+<rect x="690" y="560" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
+<text x="702" y="583" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">LH rear door</text>
+<rect x="1127" y="556" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
+<text x="1223" y="583" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">Dr46    1 / 2</text>
+<text x="597" y="640" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">15 / 30</text>
+<path d="M651 634 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M1123 634 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
+<rect x="690" y="617" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
+<text x="702" y="640" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">RH rear door</text>
+<rect x="1127" y="613" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
+<text x="1223" y="640" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">Dr45    1 / 2</text>
+<text x="597" y="697" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#FFFFFF" text-anchor="middle">8 / 23</text>
+<path d="M651 691 H1119" fill="none" stroke="#006E70" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="none"/>
+<path d="M1123 691 l-10 -5 v10 z" fill="#006E70" stroke="none" stroke-width="1"/>
+<rect x="690" y="674" width="188" height="34" fill="#EDF3F7" stroke="none" stroke-width="1" rx="5"/>
+<text x="702" y="697" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="start">LH cargo woofer</text>
+<rect x="1127" y="670" width="192" height="42" fill="#E6F5F2" stroke="none" stroke-width="1" rx="6"/>
+<text x="1223" y="697" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#006E70" text-anchor="middle">L135    1 / 2</text>
+<text x="996" y="221" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#974500" text-anchor="middle">TELEMATICS</text>
+<text x="996" y="246" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" fill="#974500" text-anchor="middle">i106    IN  →  OUT</text>
+<text x="527" y="729" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="400" fill="#ACDCD9" text-anchor="middle">Under passenger seat</text>
+<rect x="40" y="759" width="1279" height="94" fill="#EDF3F7" stroke="none" stroke-width="1" rx="8"/>
+<text x="60" y="793" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="700" fill="#112F43" text-anchor="start">Telematics module (DCM)</text>
+<text x="60" y="825" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#112F43" text-anchor="start">Emergency voice uses the dash corners. The DCM can request cockpit mute independently of the amplifier mute line.</text>
+<text x="780" y="793" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#285B92" text-anchor="start">Mute    i105 19  →  i101 38</text>
+<text x="60" y="223" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#112F43" text-anchor="start">Head unit</text>
+</svg>

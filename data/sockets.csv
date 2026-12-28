@@ -1,0 +1,5 @@
+Equipment,Positive terminal and wire at load,Return terminal and point,Intermediate connection,Reference
+Front socket below climate controls,i222–2 yellow,"i222–1 black, GB1",FB-36,hardware/power.md#accessory-sockets-and-console-charging
+Cargo socket,R152–2 red,"R152–1 black, GB3","FB-36 yellow to i32 ↔ R52 cavity 9, red on rear harness",hardware/power.md#accessory-sockets-and-console-charging
+Console socket,C61–2 yellow,"C61–1 black, GB1","i62 ↔ C2 cavity 2 for FB-37, cavity 5 for return",hardware/power.md#accessory-sockets-and-console-charging
+Console USB power module,C62–5 yellow,"C62–1 black, GB1","i62 ↔ C2 cavity 1 for FB-51, cavity 4 for return",hardware/power.md#accessory-sockets-and-console-charging

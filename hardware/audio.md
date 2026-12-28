@@ -2,6 +2,8 @@
 
 [Vehicle reference](../README.md) · [Connector index](../README.md#connector-index) · [CAN reference](../can/README.md)
 
+[Signal flow](../diagrams/factory-audio.svg) · [Speaker map](../diagrams/speaker-placement.svg) · [R81](../diagrams/r81.svg) · [R82](../diagrams/r82.svg) · [Terminal lookup](../data/terminals.csv)
+
 | Applicability | Specification |
 |---|---|
 | Vehicle | U.S. 2022 Outback Limited with Harman Kardon amplifier and telematics data communication module (DCM) |

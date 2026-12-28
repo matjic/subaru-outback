@@ -1,0 +1,143 @@
+Point,CAN ID,Signal,Start bit,Width,Order,Signed,Scale,Offset,Unit,Rate Hz,Basis,Raw observations,Bit layout,DBC message,DBC signal,Reference
+AS vehicle,0x002,Steering angle,7,16,BE,Yes,0.1,0,degrees,100.6,D,"9,173 distinct",B0 then B1,Steering,Steering_Angle,can/motion.md#0x002
+AS vehicle,0x040,Engine speed,16,13,LE,No,1.0,0,rpm,100.6,D,"2,382 distinct",16–28,Throttle,Engine_RPM,can/motion.md#0x040
+AS vehicle,0x040,Neutral indication,31,1,LE,No,1.0,0,,100.6,D,"0, 1",31,Throttle,Neutral,can/motion.md#0x040
+AS vehicle,0x040,Accelerator pedal,32,8,LE,No,1.0,0,counts,100.6,D,202 distinct,32–39,Throttle,Throttle_Pedal,can/motion.md#0x040
+AS vehicle,0x040,Cruise contribution,40,8,LE,No,1.0,0,counts,100.6,D,162 distinct,40–47,Throttle,Throttle_Cruise,can/motion.md#0x040
+AS vehicle,0x040,Combined demand,48,8,LE,No,1.0,0,counts,100.6,D,205 distinct,48–55,Throttle,Throttle_Combo,can/motion.md#0x040
+AS vehicle,0x040,"Off-pedal state, unresolved",60,4,LE,No,1.0,0,,100.6,D,"0, 4, 8, 12, 13, 14, 15",60–63,Throttle,Off_Accel,can/motion.md#0x040
+AS vehicle,0x048,Selector / gear code,24,8,LE,No,1.0,0,,100.6,D,"0, 2, 3, 4, 121",24–31,Transmission,Gear,can/motion.md#0x048
+AS vehicle,0x048,Rotational speed,40,15,LE,No,1.0,0,rpm (shaft unresolved),100.6,D,"3,070 distinct",40–54,Transmission,RPM,can/motion.md#0x048
+PU1,0x049,"Transmission state, raw (not a gear ordinal)",24,8,LE,No,1.0,0,,100.6,D,81 distinct,24–31,CVT,CVT_Gear,can/motion.md#0x049
+PU1,0x118,EPS output estimate B,13,11,LE,Yes,-10.0,0,scaled counts,50.1,D,907 distinct,13–23,Steering_Torque_2,Steer_Torque_Output,can/motion.md#0x118
+PU1,0x118,"Torque sensor B, tentative",45,11,LE,Yes,-1.0,0,,50.1,D,199 distinct,45–55,Steering_Torque_2,Steer_Torque_Sensor,can/motion.md#0x118
+PU1,0x118,Steering activity candidate,61,1,LE,No,1.0,0,,50.1,D,"0, 1",61,Steering_Torque_2,Steering_Active,can/motion.md#0x118
+PU1,0x118,Steering disabled candidate,63,1,LE,No,1.0,0,,50.1,D,"0, 1",63,Steering_Torque_2,Steering_Disabled,can/motion.md#0x118
+AS vehicle,0x119,EPS fault 1,12,1,LE,No,1.0,0,,50.1,D,0,12,Steering_Torque,Steer_Error_1,can/motion.md#0x119
+AS vehicle,0x119,Torque sensor A,16,11,LE,Yes,-1.0,0,signed counts,50.1,D,515 distinct,16–26,Steering_Torque,Steer_Torque_Sensor,can/motion.md#0x119
+AS vehicle,0x119,EPS fault 2,28,1,LE,No,1.0,0,,50.1,D,0,28,Steering_Torque,Steer_Error_2,can/motion.md#0x119
+AS vehicle,0x119,EPS warning,29,1,LE,No,1.0,0,,50.1,D,"0, 1",29,Steering_Torque,Steer_Warning,can/motion.md#0x119
+AS vehicle,0x119,Steering angle,32,16,LE,Yes,-0.0217,0,degrees,50.1,D,"20,260 distinct",32–47,Steering_Torque,Steering_Angle,can/motion.md#0x119
+AS vehicle,0x119,EPS output estimate A,48,11,LE,Yes,-10.0,0,scaled counts,50.1,D,"1,032 distinct",48–58,Steering_Torque,Steer_Torque_Output,can/motion.md#0x119
+AS vehicle,0x11A,Steering angle,24,17,LE,Yes,-0.01,0,degrees,50.1,D,"27,626 distinct",24–40,Steering_2,Steering_Angle,can/motion.md#0x11a
+PU1,0x138,Steering angle,16,16,LE,Yes,-0.1,0,degrees,50.1,D,"8,030 distinct",16–31,Brake_Pressure_L_R,Steering_Angle,can/motion.md#0x138
+PU1,0x138,Brake channel A,48,8,LE,No,1.0,0,counts,50.1,D,197 distinct,48–55,Brake_Pressure_L_R,Brake_1,can/motion.md#0x138
+PU1,0x138,Brake channel B,56,8,LE,No,1.0,0,counts,50.1,D,196 distinct,56–63,Brake_Pressure_L_R,Brake_2,can/motion.md#0x138
+PU1,0x139,Vehicle speed,16,12,LE,No,0.05625,0,km/h,50.1,D,"1,947 distinct",16–27,Brake_Pedal,Speed,can/motion.md#0x139
+PU1,0x139,Brake lamps,34,1,LE,No,1.0,0,,50.1,D,"0, 1",34,Brake_Pedal,Brake_Lights,can/motion.md#0x139
+PU1,0x139,Brake pedal,36,12,LE,No,1.0,0,counts,50.1,D,122 distinct,36–47,Brake_Pedal,Brake_Pedal,can/motion.md#0x139
+PU1,0x139,Hold comparison state,61,3,LE,No,1.0,0,,50.1,C,"1, 2, 3, 4, 6",61–63,Brake_Pedal,—,can/motion.md#0x139
+PU1,0x13A,Right front,12,13,LE,No,0.057,0,km/h,50.1,D,"1,926 distinct",12–24,Wheel_Speeds,FR,can/motion.md#0x13a
+PU1,0x13A,Right rear,25,13,LE,No,0.057,0,km/h,50.1,D,"1,923 distinct",25–37,Wheel_Speeds,RR,can/motion.md#0x13a
+PU1,0x13A,Left rear,38,13,LE,No,0.057,0,km/h,50.1,D,"1,923 distinct",38–50,Wheel_Speeds,RL,can/motion.md#0x13a
+PU1,0x13A,Left front,51,13,LE,No,0.057,0,km/h,50.1,D,"1,923 distinct",51–63,Wheel_Speeds,FL,can/motion.md#0x13a
+PU1,0x13B,Lateral acceleration,48,8,LE,Yes,-0.1,0,m/s²,50.1,D,45 distinct,48–55,G_Sensor,Lateral,can/motion.md#0x13b
+PU1,0x13B,Longitudinal acceleration,56,8,LE,Yes,-0.1,0,m/s²,50.1,D,75 distinct,56–63,G_Sensor,Longitudinal,can/motion.md#0x13b
+PU1,0x13C,Assistance braking indication,58,1,LE,No,1.0,0,,50.1,D,"0, 1",58,Brake_Status,ES_Brake,can/motion.md#0x13c
+PU1,0x13C,Brake switch indication,62,1,LE,No,1.0,0,,50.1,D,"0, 1",62,Brake_Status,Brake,can/motion.md#0x13c
+AS vehicle,0x174,Stop/start state,38,2,LE,No,1.0,0,,50.1,D,"2, 3",38–39,Engine_Stop_Start,STOP_START_STATE,can/motion.md#0x174
+PU1,0x146,Main switch,42,1,LE,No,1.0,0,,50.1,D,"0, 1",42,Cruise_Buttons,Main,can/cruise.md#0x146
+PU1,0x146,SET / decrease,43,1,LE,No,1.0,0,,50.1,D,"0, 1",43,Cruise_Buttons,Set,can/cruise.md#0x146
+PU1,0x146,RES / increase,44,1,LE,No,1.0,0,,50.1,D,"0, 1",44,Cruise_Buttons,Resume,can/cruise.md#0x146
+PU1,0x220,Brake pressure demand,16,16,LE,No,1.0,0,counts,20.0,D,377 distinct,16–31,ES_Brake,Brake_Pressure,can/cruise.md#0x220
+PU1,0x220,Emergency braking state,32,4,LE,No,1.0,0,,20.0,D,0,32–35,ES_Brake,AEB_Status,can/cruise.md#0x220
+PU1,0x220,Cruise brake lamp indication,36,1,LE,No,1.0,0,,20.0,D,"0, 1",36,ES_Brake,Cruise_Brake_Lights,can/cruise.md#0x220
+PU1,0x220,Brake fault,37,1,LE,No,1.0,0,,20.0,D,0,37,ES_Brake,Cruise_Brake_Fault,can/cruise.md#0x220
+PU1,0x220,Cruise braking,38,1,LE,No,1.0,0,,20.0,D,"0, 1",38,ES_Brake,Cruise_Brake_Active,can/cruise.md#0x220
+PU1,0x220,Cruise engagement,39,1,LE,No,1.0,0,,20.0,D,"0, 1",39,ES_Brake,Cruise_Activated,can/cruise.md#0x220
+PU1,0x221,Cruise fault,15,1,LE,No,1.0,0,,20.0,D,0,15,ES_Distance,Cruise_Fault,can/cruise.md#0x221
+PU1,0x221,Longitudinal demand,16,13,LE,No,1.0,0,counts,20.0,D,"1,743 distinct",16–28,ES_Distance,Cruise_Throttle,can/cruise.md#0x221
+PU1,0x221,Lead following,32,1,LE,No,1.0,0,,20.0,D,"0, 1",32,ES_Distance,Car_Follow,can/cruise.md#0x221
+PU1,0x221,Low-speed following flag,33,1,LE,No,1.0,0,,20.0,D,"0, 1",33,ES_Distance,Low_Speed_Follow,can/cruise.md#0x221
+PU1,0x221,Temporary disable candidate,34,1,LE,No,1.0,0,,20.0,D,"0, 1",34,ES_Distance,Cruise_Soft_Disable,can/cruise.md#0x221
+PU1,0x221,Braking indication,36,1,LE,No,1.0,0,,20.0,D,"0, 1",36,ES_Distance,Cruise_Brake_Active,can/cruise.md#0x221
+PU1,0x221,Distance range change candidate,37,1,LE,No,1.0,0,,20.0,D,"0, 1",37,ES_Distance,Distance_Swap,can/cruise.md#0x221
+PU1,0x221,Cruise-associated parking brake,38,1,LE,No,1.0,0,,20.0,D,"0, 1",38,ES_Distance,Cruise_EPB,can/cruise.md#0x221
+PU1,0x221,Near distance,40,8,LE,No,0.019607,0,m (nominal),20.0,D,218 distinct,40–47,ES_Distance,Close_Distance,can/cruise.md#0x221
+PU1,0x221,Cancel indication,56,1,LE,No,1.0,0,,20.0,D,"0, 1",56,ES_Distance,Cruise_Cancel,can/cruise.md#0x221
+PU1,0x221,SET indication,57,1,LE,No,1.0,0,,20.0,D,"0, 1",57,ES_Distance,Cruise_Set,can/cruise.md#0x221
+PU1,0x221,RES indication,58,1,LE,No,1.0,0,,20.0,D,"0, 1",58,ES_Distance,Cruise_Resume,can/cruise.md#0x221
+PU1,0x222,Cruise fault,15,1,LE,No,1.0,0,,20.0,D,0,15,ES_Status,Cruise_Fault,can/cruise.md#0x222
+PU1,0x222,Cruise speed demand,16,13,LE,No,1.0,0,rpm-like,20.0,D,"2,657 distinct",16–28,ES_Status,Cruise_RPM,can/cruise.md#0x222
+PU1,0x222,Cruise engagement,29,1,LE,No,1.0,0,,20.0,D,"0, 1",29,ES_Status,Cruise_Activated,can/cruise.md#0x222
+PU1,0x222,Brake lamp indication,30,1,LE,No,1.0,0,,20.0,D,"0, 1",30,ES_Status,Brake_Lights,can/cruise.md#0x222
+PU1,0x222,Cruise hold,31,1,LE,No,1.0,0,,20.0,D,"0, 1",31,ES_Status,Cruise_Hold,can/cruise.md#0x222
+PU1,0x240,Main enabled,40,1,LE,No,1.0,0,,20.0,D,"0, 1",40,CruiseControl,Cruise_On,can/cruise.md#0x240
+PU1,0x240,Cruise engaged,41,1,LE,No,1.0,0,,20.0,D,"0, 1",41,CruiseControl,Cruise_Activated,can/cruise.md#0x240
+PU1,0x241,"Clutch label, unverified on CVT",47,1,LE,No,1.0,0,,20.0,D,0,47,Cruise_Status,Clutch_Depressed,can/cruise.md#0x241
+PU1,0x241,Cruise target,51,12,BE,No,1.0,0,display units,20.0,D,23 distinct,51…48 then 63…56,Cruise_Status,Cruise_Set_Speed,can/cruise.md#0x241
+PU1,0x241,Main enabled,54,1,LE,No,1.0,0,,20.0,D,"0, 1",54,Cruise_Status,Cruise_On,can/cruise.md#0x241
+PU1,0x241,Cruise engaged,55,1,LE,No,1.0,0,,20.0,D,"0, 1",55,Cruise_Status,Cruise_Activated,can/cruise.md#0x241
+PU1,0x32B,Parking brake phase,24,3,LE,No,1.0,0,,10.0,C,"1, 2, 3, 4",24–26,,—,can/cruise.md#0x32b
+PU1,0x32B,Applied indication,35,1,LE,No,1.0,0,,10.0,C,"0, 1",35,,—,can/cruise.md#0x32b
+PU1,0x32B,AVH selected,45,1,LE,No,1.0,0,,10.0,C,"0, 1",45,,—,can/cruise.md#0x32b
+PU1,0x32B,AVH holding,46,1,LE,No,1.0,0,,10.0,C,"0, 1",46,,—,can/cruise.md#0x32b
+AS camera,0x121,Cruise fault indication,18,1,LE,No,1.0,0,,50.1,D,0,18,ES_STATIC_2,Cruise_Fault,can/eyesight.md#0x121
+AS camera,0x122,Steering request magnitude,16,13,LE,Yes,-1.0,0,signed counts,50.1,D,"3,760 distinct",16–28,ES_LKAS,LKAS_Output,can/eyesight.md#0x122
+AS camera,0x122,Request present,29,1,LE,No,1.0,0,,50.1,D,"0, 1",29,ES_LKAS,LKAS_Request,can/eyesight.md#0x122
+AS camera,0x22A,High beam assist available,13,1,LE,No,1.0,0,,20.0,D,"0, 1",13,ES_HighBeamAssist,HBA_Available,can/eyesight.md#0x22a
+AS camera,0x321,Pre-collision braking off,12,1,LE,No,1.0,0,,10.0,D+F,"0, 1",12,ES_DashStatus,PCB_Off,can/eyesight.md#0x321
+AS camera,0x321,Lane departure warning off,13,1,LE,No,1.0,0,,10.0,D,"0, 1",13,ES_DashStatus,LDW_Off,can/eyesight.md#0x321
+AS camera,0x321,Cruise message,16,4,LE,No,1.0,0,,10.0,D,0,16–19,ES_DashStatus,Cruise_State_Msg,can/eyesight.md#0x321
+AS camera,0x321,Lane system message,20,3,LE,No,1.0,0,,10.0,D,"0, 2, 3",20–22,ES_DashStatus,LKAS_State_Msg,can/eyesight.md#0x321
+AS camera,0x321,Temporary suspension,24,1,LE,No,1.0,0,,10.0,D,0,24,ES_DashStatus,Cruise_Soft_Disable,can/eyesight.md#0x321
+AS camera,0x321,Cruise status reason,25,2,LE,No,1.0,0,,10.0,D,0,25–26,ES_DashStatus,Cruise_Status_Msg,can/eyesight.md#0x321
+AS camera,0x321,Following gap selection,28,3,LE,No,1.0,0,,10.0,D,"0, 2, 3, 4",28–30,ES_DashStatus,Cruise_Distance,can/eyesight.md#0x321
+AS camera,0x321,Conventional cruise,32,1,LE,No,1.0,0,,10.0,D,0,32,ES_DashStatus,Conventional_Cruise,can/eyesight.md#0x321
+AS camera,0x321,Inactive target display,35,1,LE,No,1.0,0,,10.0,D,"0, 1",35,ES_DashStatus,Cruise_Disengaged_Dash,can/eyesight.md#0x321
+AS camera,0x321,Active target display,36,1,LE,No,1.0,0,,10.0,D,"0, 1",36,ES_DashStatus,Cruise_Activated_Dash,can/eyesight.md#0x321
+AS camera,0x321,Cruise target,40,8,LE,No,1.0,0,display units,10.0,D,23 distinct,40–47,ES_DashStatus,Cruise_Set_Speed,can/eyesight.md#0x321
+AS camera,0x321,EyeSight failure indication,48,1,LE,No,1.0,0,,10.0,D+F,0,48,ES_DashStatus,Cruise_Fault,can/eyesight.md#0x321
+AS camera,0x321,Main enabled,49,1,LE,No,1.0,0,,10.0,D,"0, 1",49,ES_DashStatus,Cruise_On,can/eyesight.md#0x321
+AS camera,0x321,Own vehicle symbol,50,1,LE,No,1.0,0,,10.0,D,1,50,ES_DashStatus,Display_Own_Car,can/eyesight.md#0x321
+AS camera,0x321,Brake lamps,51,1,LE,No,1.0,0,,10.0,D,"0, 1",51,ES_DashStatus,Brake_Lights,can/eyesight.md#0x321
+AS camera,0x321,Following indication,52,1,LE,No,1.0,0,,10.0,D,"0, 1",52,ES_DashStatus,Car_Follow,can/eyesight.md#0x321
+AS camera,0x321,Far range bin,56,4,LE,No,1.0,0,,10.0,D,0–15,56–59,ES_DashStatus,Far_Distance,can/eyesight.md#0x321
+AS camera,0x321,Cruise display state,60,4,LE,No,1.0,0,,10.0,D,"0, 1, 2, 3",60–63,ES_DashStatus,Cruise_State,can/eyesight.md#0x321
+AS camera,0x322,Lane warning message,12,3,LE,No,1.0,0,,10.0,D,"0, 1, 7",12–14,ES_LKAS_State,LKAS_Alert_Msg,can/eyesight.md#0x322
+AS camera,0x322,Lane display flag,17,1,LE,No,1.0,0,,10.0,D,"0, 1",17,ES_LKAS_State,LKAS_ACTIVE,can/eyesight.md#0x322
+AS camera,0x322,Lane centering state,18,2,LE,No,1.0,0,,10.0,D,"0, 1, 2",18–19,ES_LKAS_State,LKAS_Dash_State,can/eyesight.md#0x322
+AS camera,0x322,Reverse speed menu candidate,23,1,LE,No,1.0,0,,10.0,D,0,23,ES_LKAS_State,Backward_Speed_Limit_Menu,can/eyesight.md#0x322
+AS camera,0x322,Left mode low bit,24,1,LE,No,1.0,0,,10.0,D,"0, 1",24,ES_LKAS_State,LKAS_Left_Line_Enable,can/eyesight.md#0x322
+AS camera,0x322,Left mode high bit,25,1,LE,No,1.0,0,,10.0,D,0,25,ES_LKAS_State,LKAS_Left_Line_Light_Blink,can/eyesight.md#0x322
+AS camera,0x322,Right mode low bit,26,1,LE,No,1.0,0,,10.0,D,"0, 1",26,ES_LKAS_State,LKAS_Right_Line_Enable,can/eyesight.md#0x322
+AS camera,0x322,Right mode high bit,27,1,LE,No,1.0,0,,10.0,D,0,27,ES_LKAS_State,LKAS_Right_Line_Light_Blink,can/eyesight.md#0x322
+AS camera,0x322,Left appearance,28,2,LE,No,1.0,0,,10.0,D,"0, 1",28–29,ES_LKAS_State,LKAS_Left_Line_Visible,can/eyesight.md#0x322
+AS camera,0x322,Right appearance,30,2,LE,No,1.0,0,,10.0,D,"0, 1",30–31,ES_LKAS_State,LKAS_Right_Line_Visible,can/eyesight.md#0x322
+AS camera,0x322,Alert event,32,5,LE,No,1.0,0,,10.0,D,"0, 25, 27, 28, 30",32–36,ES_LKAS_State,LKAS_Alert,can/eyesight.md#0x322
+AS camera,0x322,Start-related preference,48,2,LE,No,1.0,0,,10.0,F,0,48–49,ES_LKAS_State,—,can/eyesight.md#0x322
+AS camera,0x322,Lane-related preference,51,1,LE,No,1.0,0,,10.0,F,0,51,ES_LKAS_State,—,can/eyesight.md#0x322
+AS camera,0x322,ACC response preference,56,2,LE,No,1.0,0,,10.0,F,1,56–57,ES_LKAS_State,—,can/eyesight.md#0x322
+AS camera,0x323,Lane color modifier candidate,12,4,LE,No,1.0,0,,10.0,D,0,12–15,ES_Infotainment,LKAS_Blue_Lines,can/eyesight.md#0x323
+AS camera,0x323,Departure preference,16,2,LE,No,1.0,0,,10.0,F,"1, 3",16–17,ES_Infotainment,—,can/eyesight.md#0x323
+AS camera,0x323,Pre-collision preference,18,1,LE,No,1.0,0,,10.0,F,1,18,ES_Infotainment,—,can/eyesight.md#0x323
+AS camera,0x323,Center display warning,20,4,LE,No,1.0,0,,10.0,F,"0, 3, 4",20–23,ES_Infotainment,LKAS_State_Infotainment (partial),can/eyesight.md#0x323
+AS camera,0x325,Automatic brake preference,12,1,LE,No,1.0,0,,10.0,F,1,12,ES_STATIC_1,—,can/eyesight.md#0x325
+AS camera,0x325,Sonar preference,13,1,LE,No,1.0,0,,10.0,F,1,13,ES_STATIC_1,—,can/eyesight.md#0x325
+AS camera,0x325,Reverse automatic braking off,16,1,LE,No,1.0,0,,10.0,F,"0, 1",16,ES_STATIC_1,—,can/eyesight.md#0x325
+AS camera,0x325,Sonar suspension,18,2,LE,No,1.0,0,,10.0,F,0,18–19,ES_STATIC_1,—,can/eyesight.md#0x325
+AS camera,0x325,Sonar failure (two aliases),20,2,LE,No,1.0,0,,10.0,F,0,20–21,ES_STATIC_1,—,can/eyesight.md#0x325
+AS vehicle,0x228,Adjacent right,48,1,LE,No,1.0,0,,16.7,D,"0, 1",48,BSD_RCTA,R_ADJACENT,can/body.md#0x228
+AS vehicle,0x228,Adjacent left,49,1,LE,No,1.0,0,,16.7,D,"0, 1",49,BSD_RCTA,L_ADJACENT,can/body.md#0x228
+AS vehicle,0x228,Approaching right,58,1,LE,No,1.0,0,,16.7,D,"0, 1",58,BSD_RCTA,R_APPROACHING,can/body.md#0x228
+AS vehicle,0x228,Approaching left,59,1,LE,No,1.0,0,,16.7,D,"0, 1",59,BSD_RCTA,L_APPROACHING,can/body.md#0x228
+PU1,0x2D2,A/C field,24,2,LE,No,1.0,0,,33.3,D,"0, 3",24–25,AC_State,AC_ON,can/body.md#0x2d2
+PU1,0x2D2,Climate mode code,37,3,LE,No,1.0,0,,33.3,D,"0, 1, 2, 3, 4, 5, 6",37–39,AC_State,AC_Mode,can/body.md#0x2d2
+AS vehicle,0x390,Display units,24,1,LE,No,1.0,0,,10.0,D,1,24,Dashlights,UNITS,can/body.md#0x390
+AS vehicle,0x390,Ice indicator candidate,32,2,LE,No,1.0,0,,10.0,D,"0, 1, 2, 3",32–33,Dashlights,ICY_ROAD,can/body.md#0x390
+AS vehicle,0x390,Front left belt indication,48,1,LE,No,1.0,0,,10.0,D,"0, 1",48,Dashlights,SEATBELT_FL,can/body.md#0x390
+AS vehicle,0x390,Left indicator,50,1,LE,No,1.0,0,,10.0,D,"0, 1",50,Dashlights,LEFT_BLINKER,can/body.md#0x390
+AS vehicle,0x390,Right indicator,51,1,LE,No,1.0,0,,10.0,D,"0, 1",51,Dashlights,RIGHT_BLINKER,can/body.md#0x390
+AS vehicle,0x390,Stop/start indicator,54,1,LE,No,1.0,0,,10.0,D,0,54,Dashlights,STOP_START,can/body.md#0x390
+AS vehicle,0x3AC,Front left door open,32,1,LE,No,1.0,0,,10.0,D,0,32,BodyInfo,DOOR_OPEN_FL,can/body.md#0x3ac
+AS vehicle,0x3AC,Front right door open,33,1,LE,No,1.0,0,,10.0,D,0,33,BodyInfo,DOOR_OPEN_FR,can/body.md#0x3ac
+AS vehicle,0x3AC,Rear left door open,34,1,LE,No,1.0,0,,10.0,D,0,34,BodyInfo,DOOR_OPEN_RL,can/body.md#0x3ac
+AS vehicle,0x3AC,Rear right door open,35,1,LE,No,1.0,0,,10.0,D,0,35,BodyInfo,DOOR_OPEN_RR,can/body.md#0x3ac
+AS vehicle,0x3AC,Liftgate open,36,1,LE,No,1.0,0,,10.0,D,0,36,BodyInfo,DOOR_OPEN_TRUNK,can/body.md#0x3ac
+AS vehicle,0x3AC,Body brake indication,54,1,LE,No,1.0,0,,10.0,D,"0, 1",54,BodyInfo,BRAKE,can/body.md#0x3ac
+AS vehicle,0x3AC,Instrument button lighting,56,1,LE,No,1.0,0,,10.0,D,"0, 1",56,BodyInfo,DASH_BTN_LIGHTS,can/body.md#0x3ac
+AS vehicle,0x3AC,Low beams,57,1,LE,No,1.0,0,,10.0,D,"0, 1",57,BodyInfo,LOWBEAM,can/body.md#0x3ac
+AS vehicle,0x3AC,High beams,58,1,LE,No,1.0,0,,10.0,D,0,58,BodyInfo,HIGHBEAM,can/body.md#0x3ac
+AS vehicle,0x3AC,Fog lamps,60,1,LE,No,1.0,0,,10.0,D,0,60,BodyInfo,FOG_LIGHTS,can/body.md#0x3ac
+AS vehicle,0x3AC,Wiper indication,62,1,LE,No,1.0,0,,10.0,D,"0, 1",62,BodyInfo,WIPERS,can/body.md#0x3ac
+AS vehicle,0x68D,Units candidate,29,3,LE,No,1.0,0,,0.8,D,1,29–31,Dash_State,Units,can/body.md#0x68d

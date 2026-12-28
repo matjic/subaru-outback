@@ -1,0 +1,10 @@
+Parameter,Factory value,Engineering use,Reference
+Wheelbase,"2,745 mm",Front to rear axle centerline distance. Use the metric specification directly to avoid rounding the inch equivalent twice.,systems/vehicle.md#geometry-and-mass
+Front track,"1,570 mm",Left to right front wheel centerline spacing,systems/vehicle.md#geometry-and-mass
+Rear track,"1,595 mm",Rear wheel centers are 25 mm farther apart than the front pair.,systems/vehicle.md#geometry-and-mass
+Body length × width,"4,860 × 1,855 mm",Body envelope excluding mirror span,systems/vehicle.md#geometry-and-mass
+Mirror span,82.0 in,"Approximately 2,083 mm converted",systems/vehicle.md#geometry-and-mass
+Height at curb weight,"1,680 mm",Roof rails included. The U.S. specification gives 66.4 in with crossbars deployed.,systems/vehicle.md#geometry-and-mass
+Minimum road clearance,220 mm,Curb-weight specification. Payload and suspension travel affect clearance.,systems/vehicle.md#geometry-and-mass
+Front / rear overhang,39.7 / 43.6 in,Rounded catalog values. No precision mounting datum is established.,systems/vehicle.md#geometry-and-mass
+Limited base curb weight,"3,730 lb","Approximately 1,692 kg converted. Installed options, occupants and cargo change operating mass.",systems/vehicle.md#geometry-and-mass

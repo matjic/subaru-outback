@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 1010" width="1400" height="1010" role="img" aria-labelledby="title desc">
+<title id="title">Adaptive cruise engagement and target memory</title>
+<desc id="desc">U.S. 2022 Subaru Outback. Observed transitions from Main off to inactive with no target and back. The latter state can advance to engaged. Engagement can alternate with an inactive retained target, which clears on return to Main off. Cruise hold, switch input and dashboard presentation are independent reports.</desc>
+<defs>
+<style>
+text {font-family:Arial,Helvetica,sans-serif;fill:#142e45}
+.kicker {font-size:16px;font-weight:bold;letter-spacing:2px;fill:#086d70}
+.title {font-size:40px;font-weight:bold}
+.copy {font-size:21px;fill:#385268}
+.name {font-size:29px;font-weight:bold}
+.value {font-size:21px;font-family:'Courier New',monospace;font-weight:bold}
+.label {font-size:20px;font-weight:bold;fill:#0a706e}
+.return {fill:#495f76}
+.out {stroke:#0a7876;stroke-width:3.5;fill:none}
+.in {stroke:#536d83;stroke-width:3.5;fill:none}
+.ref {font-size:19px;font-weight:bold;fill:#95e6da}
+.note {font-size:19px;fill:white}
+</style>
+</defs>
+<rect width="1400" height="1010" fill="#f6f9fc"/>
+<path fill="#0a7876" d="M0 0H1400V9H0Z"/>
+<text x="64" y="60" class="kicker">SUBARU OUTBACK   /   U.S. 2022   /   EYESIGHT</text>
+<text x="1336" y="60" text-anchor="end" class="kicker">POWER UNIT 1   /   0x241</text>
+<text x="64" y="120" class="title">Adaptive cruise engagement and target memory</text>
+<text x="64" y="162" class="copy">Read Main at bit 54, engagement at bit 55 and the target in mph from the low nibble of B6 followed by B7.</text>
+<g fill="#fff" stroke="#bbcdda" stroke-width="2">
+<rect x="64" y="209" width="485" height="165" rx="16"/>
+<rect x="851" y="209" width="485" height="165" rx="16"/>
+<rect x="64" y="558" width="485" height="165" rx="16"/>
+<rect x="851" y="558" width="485" height="165" rx="16" fill="#def4ef" stroke="#0a7876"/>
+</g>
+<text x="92" y="257" class="name">Main off</text>
+<text x="92" y="301" class="value">Main 0   Engaged 0   Target 0</text>
+<text x="92" y="343" class="copy">No stored target appears in this report.</text>
+<text x="879" y="257" class="name">Inactive · no target</text>
+<text x="879" y="301" class="value">Main 1   Engaged 0   Target 0</text>
+<text x="879" y="343" class="copy">Readiness to engage remains unknown.</text>
+<text x="92" y="606" class="name">Inactive · target retained</text>
+<text x="92" y="650" class="value">Main 1   Engaged 0   Target &gt; 0</text>
+<text x="92" y="692" class="copy">A stored speed alone cannot confirm resume.</text>
+<text x="879" y="606" class="name">Engaged</text>
+<text x="879" y="650" class="value">Main 1   Engaged 1   Target &gt; 0</text>
+<text x="879" y="692" class="copy">Check hold and vehicle motion separately.</text>
+<path class="out" d="M550 268H829 M1093 375V537 M550 617H829"/>
+<path fill="#0a7876" d="M830 259L848 268L830 277Z M1084 537L1093 555L1102 537Z M830 608L848 617L830 626Z"/>
+<path class="in" d="M850 316H571 M306 557V395 M850 665H571"/>
+<path fill="#536d83" d="M570 307L552 316L570 325Z M297 395L306 377L315 395Z M570 656L552 665L570 674Z"/>
+<g text-anchor="middle">
+<text x="700" y="251" class="label">Main turns on</text>
+<text x="700" y="349" class="label return">Main turns off</text>
+<text x="700" y="600" class="label">Cruise re-engages</text>
+<text x="700" y="698" class="label return">Cruise disengages</text>
+<text x="700" y="448" class="kicker">OBSERVED TRANSITIONS</text>
+<text x="700" y="482" class="copy">Successive valid reports</text>
+</g>
+<text x="326" y="456" class="label return">Main turns off</text>
+<text x="326" y="486" class="copy">Target clears</text>
+<text x="1114" y="456" class="label">Cruise engages</text>
+<text x="1114" y="486" class="copy">Target appears</text>
+<text x="64" y="777" class="copy">Keep other combinations unresolved. A state change alone cannot identify the switch or controller that caused it.</text>
+<rect x="0" y="817" width="1400" height="193" fill="#142e45"/>
+<path d="M382 850V976M710 850V976M1030 850V976" stroke="#4c687c"/>
+<text x="64" y="867" class="ref">PU1 0x240 · State</text>
+<text x="64" y="904" class="note">Check bits 40 and 41 against</text>
+<text x="64" y="931" class="note">Main and engagement. Flag</text>
+<text x="64" y="958" class="note">conflicting reports.</text>
+<text x="412" y="867" class="ref">PU1 0x146 · Switches</text>
+<text x="412" y="904" class="note">Main, SET and RES report</text>
+<text x="412" y="931" class="note">momentary levels. A press</text>
+<text x="412" y="958" class="note">can leave the state unchanged.</text>
+<text x="740" y="867" class="ref">PU1 0x222 · Cruise hold</text>
+<text x="740" y="904" class="note">Check bit 31 for hold. Verify</text>
+<text x="740" y="931" class="note">motion independently using</text>
+<text x="740" y="958" class="note">0x13A wheel speeds.</text>
+<text x="1060" y="867" class="ref">AS 0x321 · Display</text>
+<text x="1060" y="904" class="note">The active display can</text>
+<text x="1060" y="931" class="note">clear while engagement</text>
+<text x="1060" y="958" class="note">remains set on PU1.</text>
+</svg>

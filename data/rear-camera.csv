@@ -1,0 +1,5 @@
+Rear camera function,Liftgate Db37,Without front-view monitor,With front-view monitor,Reference
+Video data,4,CCM i101–28,Camera controller B79–14,hardware/cockpit.md#rear-camera-variants
+Video return,3,CCM i101–29,Camera controller B79–13,hardware/cockpit.md#rear-camera-variants
+Camera supply,2,CCM i101–27,Camera controller B79–5,hardware/cockpit.md#rear-camera-variants
+Camera ground,1,CCM i101–26,Camera controller B79–25,hardware/cockpit.md#rear-camera-variants

@@ -1,0 +1,5 @@
+Converter circuit,Upstream source,Converter terminals,Downstream path,Reference
+"1, B1","M/B fuse 34, MB-37","B12–3 in, B12–1 out",B43 ↔ i23 cavity 3 to cockpit backup i102–4 and camera equipment according to option,hardware/power.md#auto-start-stop-and-audio-supplies
+"1, B2","SBF-11, MB-42","B12–5 in, B11–14 out",Cabin power distribution,hardware/power.md#auto-start-stop-and-audio-supplies
+"2, B1","SBF-10, MB-36 via B41 ↔ i21 cavity 4","i15–1 in, i15–3 out","Light green to i32 ↔ R52 cavity 11, then R81–1",hardware/power.md#auto-start-stop-and-audio-supplies
+"2, B2","SBF-10, MB-36 split after i21","i15–4 in, i15–6 out","Pink to i32 ↔ R52 cavity 12, then R81–16",hardware/power.md#auto-start-stop-and-audio-supplies

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1480" height="1080" viewBox="0 0 1480 1080" role="img" aria-labelledby="title desc"><title id="title">CAN network topology</title><desc id="desc">Each branch represents a separate network. All pairs are listed CAN high / CAN low, in decimal connector cavities.</desc><g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1480" height="1080" rx="0" fill="#F3F7F9"/>
+<rect x="0" y="0" width="1480" height="140" rx="0" fill="#102D40"/>
+<text x="40" y="39" fill="#87E1D8" font-size="17" font-weight="700" text-anchor="start">SUBARU   /   2022 OUTBACK LIMITED     •     U.S.   /   FB 2.5 L   /   CVT</text>
+<text x="40" y="86" fill="white" font-size="38" font-weight="700" text-anchor="start">CAN network topology</text>
+<text x="40" y="119" fill="#D4E5ED" font-size="19" font-weight="400" text-anchor="start">Each branch represents a separate network. All pairs are listed CAN high / CAN low, in decimal connector cavities.</text>
+<text x="40" y="182" fill="#426071" font-size="17" font-weight="700" text-anchor="start">CENTRAL GATEWAY</text>
+<text x="272" y="182" fill="#426071" font-size="17" font-weight="700" text-anchor="start">NETWORK</text>
+<text x="540" y="182" fill="#426071" font-size="17" font-weight="700" text-anchor="start">SELECTED ENDPOINTS     /     CONNECTOR  ·  HIGH / LOW</text>
+<rect x="40" y="202" width="194" height="738" rx="16" fill="#102D40"/>
+<text x="62" y="259" fill="#A4CFD7" font-size="19" font-weight="700" text-anchor="start">i88</text>
+<text x="205" y="259" fill="white" font-size="22" font-weight="700" text-anchor="end">34 / 33</text>
+<path d="M234 253 L1333 253" stroke="#007469" stroke-width="4"/>
+<circle cx="234" cy="253" r="5" fill="white"/>
+<rect x="270" y="215" width="238" height="76" rx="10" fill="#007469"/>
+<text x="286" y="249" fill="white" font-size="20" font-weight="700" text-anchor="start">Advanced Safety</text>
+<text x="286" y="275" fill="white" font-size="17" font-weight="400" text-anchor="start">AS   •   500 kbit/s</text>
+<rect x="540" y="215" width="212" height="76" rx="10" fill="#DBEFED"/>
+<rect x="540" y="215" width="5" height="76" rx="2" fill="#007469"/>
+<text x="557" y="248" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">EyeSight</text>
+<text x="557" y="275" fill="#007469" font-size="18" font-weight="700" text-anchor="start">Rf21   ·   1 / 2</text>
+<rect x="770" y="215" width="212" height="76" rx="10" fill="white"/>
+<rect x="770" y="215" width="5" height="76" rx="2" fill="#007469"/>
+<text x="787" y="248" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Power steering</text>
+<text x="787" y="275" fill="#007469" font-size="18" font-weight="700" text-anchor="start">B77   ·   2 / 3</text>
+<rect x="1000" y="215" width="212" height="76" rx="10" fill="white"/>
+<rect x="1000" y="215" width="5" height="76" rx="2" fill="#007469"/>
+<text x="1017" y="248" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Assist monitor</text>
+<text x="1017" y="275" fill="#007469" font-size="18" font-weight="700" text-anchor="start">i86   ·   4 / 5</text>
+<rect x="1230" y="215" width="212" height="76" rx="10" fill="white"/>
+<rect x="1230" y="215" width="5" height="76" rx="2" fill="#007469"/>
+<text x="1247" y="248" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Reverse braking *</text>
+<text x="1247" y="275" fill="#007469" font-size="18" font-weight="700" text-anchor="start">L81   ·   2 / 1</text>
+<path d="M58 306 L216 306" stroke="#405B6A" stroke-width="1"/>
+<text x="62" y="365" fill="#A4CFD7" font-size="19" font-weight="700" text-anchor="start">i88</text>
+<text x="205" y="365" fill="white" font-size="22" font-weight="700" text-anchor="end">24 / 23</text>
+<path d="M234 359 L1333 359" stroke="#255DAA" stroke-width="4"/>
+<circle cx="234" cy="359" r="5" fill="white"/>
+<rect x="270" y="321" width="238" height="76" rx="10" fill="#255DAA"/>
+<text x="286" y="355" fill="white" font-size="20" font-weight="700" text-anchor="start">Power Unit 1</text>
+<text x="286" y="381" fill="white" font-size="17" font-weight="400" text-anchor="start">PU1   •   500 kbit/s</text>
+<rect x="540" y="321" width="212" height="76" rx="10" fill="#DBEFED"/>
+<rect x="540" y="321" width="5" height="76" rx="2" fill="#255DAA"/>
+<text x="557" y="354" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">EyeSight</text>
+<text x="557" y="381" fill="#255DAA" font-size="18" font-weight="700" text-anchor="start">Rf21   ·   10 / 9</text>
+<rect x="770" y="321" width="212" height="76" rx="10" fill="white"/>
+<rect x="770" y="321" width="5" height="76" rx="2" fill="#255DAA"/>
+<text x="787" y="354" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Engine</text>
+<text x="787" y="381" fill="#255DAA" font-size="18" font-weight="700" text-anchor="start">B62   ·   3 / 14</text>
+<rect x="1000" y="321" width="212" height="76" rx="10" fill="white"/>
+<rect x="1000" y="321" width="5" height="76" rx="2" fill="#255DAA"/>
+<text x="1017" y="354" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Transmission</text>
+<text x="1017" y="381" fill="#255DAA" font-size="18" font-weight="700" text-anchor="start">T21   ·   43 / 44</text>
+<rect x="1230" y="321" width="212" height="76" rx="10" fill="white"/>
+<rect x="1230" y="321" width="5" height="76" rx="2" fill="#255DAA"/>
+<text x="1247" y="354" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Vehicle dynamics</text>
+<text x="1247" y="381" fill="#255DAA" font-size="18" font-weight="700" text-anchor="start">B66   ·   5 / 19</text>
+<path d="M58 412 L216 412" stroke="#405B6A" stroke-width="1"/>
+<text x="62" y="471" fill="#A4CFD7" font-size="19" font-weight="700" text-anchor="start">i88</text>
+<text x="205" y="471" fill="white" font-size="22" font-weight="700" text-anchor="end">7 / 8</text>
+<path d="M234 465 L873 465" stroke="#6655A3" stroke-width="4"/>
+<circle cx="234" cy="465" r="5" fill="white"/>
+<rect x="270" y="427" width="238" height="76" rx="10" fill="#6655A3"/>
+<text x="286" y="461" fill="white" font-size="20" font-weight="700" text-anchor="start">Power Unit 2</text>
+<text x="286" y="487" fill="white" font-size="17" font-weight="400" text-anchor="start">PU2</text>
+<rect x="540" y="427" width="212" height="76" rx="10" fill="white"/>
+<rect x="540" y="427" width="5" height="76" rx="2" fill="#6655A3"/>
+<text x="557" y="460" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Engine</text>
+<text x="557" y="487" fill="#6655A3" font-size="18" font-weight="700" text-anchor="start">B62   ·   4 / 15</text>
+<rect x="770" y="427" width="212" height="76" rx="10" fill="white"/>
+<rect x="770" y="427" width="5" height="76" rx="2" fill="#6655A3"/>
+<text x="787" y="460" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Transmission</text>
+<text x="787" y="487" fill="#6655A3" font-size="18" font-weight="700" text-anchor="start">T21   ·   9 / 10</text>
+<path d="M58 518 L216 518" stroke="#405B6A" stroke-width="1"/>
+<text x="62" y="577" fill="#A4CFD7" font-size="19" font-weight="700" text-anchor="start">i88</text>
+<text x="205" y="577" fill="white" font-size="22" font-weight="700" text-anchor="end">26 / 25</text>
+<path d="M234 571 L1333 571" stroke="#93551A" stroke-width="4"/>
+<circle cx="234" cy="571" r="5" fill="white"/>
+<rect x="270" y="533" width="238" height="76" rx="10" fill="#93551A"/>
+<text x="286" y="567" fill="white" font-size="20" font-weight="700" text-anchor="start">Chassis</text>
+<text x="286" y="593" fill="white" font-size="17" font-weight="400" text-anchor="start">G, C</text>
+<rect x="540" y="533" width="212" height="76" rx="10" fill="white"/>
+<rect x="540" y="533" width="5" height="76" rx="2" fill="#93551A"/>
+<text x="557" y="566" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Power steering</text>
+<text x="557" y="593" fill="#93551A" font-size="18" font-weight="700" text-anchor="start">B77   ·   6 / 5</text>
+<rect x="770" y="533" width="212" height="76" rx="10" fill="white"/>
+<rect x="770" y="533" width="5" height="76" rx="2" fill="#93551A"/>
+<text x="787" y="566" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Steering angle</text>
+<text x="787" y="593" fill="#93551A" font-size="18" font-weight="700" text-anchor="start">i151   ·   3 / 2</text>
+<rect x="1000" y="533" width="212" height="76" rx="10" fill="white"/>
+<rect x="1000" y="533" width="5" height="76" rx="2" fill="#93551A"/>
+<text x="1017" y="566" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Vehicle dynamics</text>
+<text x="1017" y="593" fill="#93551A" font-size="18" font-weight="700" text-anchor="start">B66   ·   11 / 25</text>
+<rect x="1230" y="533" width="212" height="76" rx="10" fill="white"/>
+<rect x="1230" y="533" width="5" height="76" rx="2" fill="#93551A"/>
+<text x="1247" y="566" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Tire pressure **</text>
+<text x="1247" y="593" fill="#93551A" font-size="18" font-weight="700" text-anchor="start">L83   ·   2 / 1</text>
+<path d="M58 624 L216 624" stroke="#405B6A" stroke-width="1"/>
+<text x="62" y="683" fill="#A4CFD7" font-size="19" font-weight="700" text-anchor="start">i88</text>
+<text x="205" y="683" fill="white" font-size="22" font-weight="700" text-anchor="end">5 / 6</text>
+<path d="M234 677 L1333 677" stroke="#3D657D" stroke-width="4"/>
+<circle cx="234" cy="677" r="5" fill="white"/>
+<rect x="270" y="639" width="238" height="76" rx="10" fill="#3D657D"/>
+<text x="286" y="673" fill="white" font-size="20" font-weight="700" text-anchor="start">Body</text>
+<text x="286" y="699" fill="white" font-size="17" font-weight="400" text-anchor="start">B</text>
+<rect x="540" y="639" width="212" height="76" rx="10" fill="white"/>
+<rect x="540" y="639" width="5" height="76" rx="2" fill="#3D657D"/>
+<text x="557" y="672" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Instrument cluster</text>
+<text x="557" y="699" fill="#3D657D" font-size="18" font-weight="700" text-anchor="start">i97   ·   6 / 7</text>
+<rect x="770" y="639" width="212" height="76" rx="10" fill="white"/>
+<rect x="770" y="639" width="5" height="76" rx="2" fill="#3D657D"/>
+<text x="787" y="672" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Climate</text>
+<text x="787" y="699" fill="#3D657D" font-size="18" font-weight="700" text-anchor="start">i107   ·   2 / 3</text>
+<rect x="1000" y="639" width="212" height="76" rx="10" fill="white"/>
+<rect x="1000" y="639" width="5" height="76" rx="2" fill="#3D657D"/>
+<text x="1017" y="672" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Body controller</text>
+<text x="1017" y="699" fill="#3D657D" font-size="18" font-weight="700" text-anchor="start">B73   ·   17 / 19</text>
+<rect x="1230" y="639" width="212" height="76" rx="10" fill="white"/>
+<rect x="1230" y="639" width="5" height="76" rx="2" fill="#3D657D"/>
+<text x="1247" y="672" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Front relays</text>
+<text x="1247" y="699" fill="#3D657D" font-size="18" font-weight="700" text-anchor="start">B68   ·   8 / 9</text>
+<path d="M58 730 L216 730" stroke="#405B6A" stroke-width="1"/>
+<text x="62" y="789" fill="#A4CFD7" font-size="19" font-weight="700" text-anchor="start">i88</text>
+<text x="205" y="789" fill="white" font-size="22" font-weight="700" text-anchor="end">36 / 35</text>
+<text x="205" y="816" fill="#D3E8EF" font-size="16" font-weight="400" text-anchor="end">also 12 / 13</text>
+<path d="M234 783 L1103 783" stroke="#9D4067" stroke-width="4"/>
+<circle cx="234" cy="783" r="5" fill="white"/>
+<rect x="270" y="745" width="238" height="76" rx="10" fill="#9D4067"/>
+<text x="286" y="779" fill="white" font-size="20" font-weight="700" text-anchor="start">External connection</text>
+<text x="286" y="805" fill="white" font-size="17" font-weight="400" text-anchor="start">E/C   •   J</text>
+<rect x="540" y="745" width="212" height="76" rx="10" fill="white"/>
+<rect x="540" y="745" width="5" height="76" rx="2" fill="#9D4067"/>
+<text x="557" y="778" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Cockpit</text>
+<text x="557" y="805" fill="#9D4067" font-size="18" font-weight="700" text-anchor="start">i101   ·   30 / 31</text>
+<rect x="770" y="745" width="212" height="76" rx="10" fill="white"/>
+<rect x="770" y="745" width="5" height="76" rx="2" fill="#9D4067"/>
+<text x="787" y="778" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Telematics *</text>
+<text x="787" y="805" fill="#9D4067" font-size="18" font-weight="700" text-anchor="start">i105   ·   17 / 7</text>
+<rect x="1000" y="745" width="212" height="76" rx="10" fill="white"/>
+<rect x="1000" y="745" width="5" height="76" rx="2" fill="#9D4067"/>
+<text x="1017" y="778" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Remote start *</text>
+<text x="1017" y="805" fill="#9D4067" font-size="18" font-weight="700" text-anchor="start">i109   ·   9 / 3</text>
+<path d="M58 836 L216 836" stroke="#405B6A" stroke-width="1"/>
+<text x="62" y="895" fill="#A4CFD7" font-size="19" font-weight="700" text-anchor="start">i88</text>
+<text x="205" y="895" fill="white" font-size="22" font-weight="700" text-anchor="end">16 / 17</text>
+<path d="M234 889 L643 889" stroke="#556A42" stroke-width="4"/>
+<circle cx="234" cy="889" r="5" fill="white"/>
+<rect x="270" y="851" width="238" height="76" rx="10" fill="#556A42"/>
+<text x="286" y="885" fill="white" font-size="20" font-weight="700" text-anchor="start">Diagnostic</text>
+<text x="286" y="911" fill="white" font-size="17" font-weight="400" text-anchor="start">DIAG</text>
+<rect x="540" y="851" width="212" height="76" rx="10" fill="white"/>
+<rect x="540" y="851" width="5" height="76" rx="2" fill="#556A42"/>
+<text x="557" y="884" fill="#102D40" font-size="19" font-weight="700" text-anchor="start">Data link socket</text>
+<text x="557" y="911" fill="#556A42" font-size="18" font-weight="700" text-anchor="start">i221   ·   6 / 14</text>
+<text x="40" y="980" fill="#102D40" font-size="18" font-weight="700" text-anchor="start">*   If fitted.      **   Push-button start.      E/C terminals 12 / 13 and 36 / 35 connect to the same network.</text>
+<text x="40" y="1013" fill="#426071" font-size="18" font-weight="400" text-anchor="start">Rates indicate receiver settings at Rf21. Shared modules do not establish message routing. The cockpit amplifier uses a separate local pair.</text>
+<text x="40" y="1052" fill="#426071" font-size="16" font-weight="700" text-anchor="start">Reference    /    hardware/networks.md    •    can/README.md</text>
+</g></svg>

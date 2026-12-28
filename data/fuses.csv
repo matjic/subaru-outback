@@ -1,0 +1,9 @@
+F/B position,Rating A,Source,Branch and box terminal,Selected loads,Reference
+2,20.0,Accessory relay 2,"FB-36, i6–9",Front and cargo sockets,hardware/power.md#cabin-fuse-assignments
+4,15.0,Accessory relay 1,"FB-51, i6–3","Amplifier ACC at R82–12 via i32 ↔ R52 cavity 31, console charging option",hardware/power.md#cabin-fuse-assignments
+5,10.0,IG2,"FB-62, i5–1 and FB-63, B2–1",DC/DC converter 2 at i16–4 and converter 1 at B11–12 respectively,hardware/power.md#cabin-fuse-assignments
+7,20.0,Accessory relay 2,"FB-37, i6–6",Console socket,hardware/power.md#cabin-fuse-assignments
+8,10.0,IG1,"FB-40, i6–4",Cockpit ignition input i102–3,hardware/power.md#cabin-fuse-assignments
+9,7.5,Accessory relay 1,"FB-54, B3–1",DC/DC converter 1 ACC input B11–10,hardware/power.md#cabin-fuse-assignments
+30,7.5,Battery,"FB-32, i2–21",CD deck i104–1,hardware/power.md#cabin-fuse-assignments
+37,15.0,Battery,"FB-1, B1–4",Cockpit direct supply i102–9 via B8–6 and i4–11,hardware/power.md#cabin-fuse-assignments
