@@ -115,4 +115,16 @@ Main enabled describes availability. Engaged describes cruise operation. Neither
 | F03 | AVH selected | 45 | 1 | U | 1 | 0, 1 | C | — |
 | F04 | AVH holding | 46 | 1 | U | 1 | 0, 1 | C | — |
 
-The [cockpit signal labels](../systems/firmware.md#auto-vehicle-hold-indicators) support **AVH selected** (enabled indication) and **AVH holding** (operation indication). Bit 47 has a separate label and its meaning remains unresolved. The fields retain candidate status because the [observed transitions](relationships.md#brake-and-hold) cannot establish physical brake force or a secure stop. See [phase meanings](values.md#parking-brake-and-hold).
+See [parking brake phase meanings](values.md#parking-brake-and-hold) and [observed transitions](relationships.md#brake-and-hold). These candidate fields cannot establish brake force or a secure stop.
+
+### Auto Vehicle Hold indicators
+
+The [RC2304 and RC2404 HIGH cockpit software](../systems/firmware.md#known-high-combinations) names three adjacent fields in 0x32B. The labels preserve the original spelling.
+
+| Payload bit | QNX component | Signal label | Interpretation |
+|---|---|---|---|
+| 45 (B5 bit 5) | `system_setting` | `EPB32B_5_5_AVH_ON_LAMP` | AVH enabled indication. It can remain set between stops. |
+| 46 (B5 bit 6) | `system_setting` | `EPB32B_5_6_AVH_FUNC_ON_LUMP` | AVH operation indication. It tracked [hold code 6](relationships.md#brake-and-hold). |
+| 47 (B5 bit 7) | `stc` | `EPB32B_5_7_AVH_ACTIVE` | Unresolved. It stayed high through both setting and operation changes in one capture. |
+
+Subaru distinguishes the standby and operation lights in U2570BE, pp. 7-22–7-23. Figure NC-03421 on p. 12-58 lists EPB and AVH operation light information on CAN without assigning payload bits. The labels support separate indications for selection and operation. Which physical lamp each field drives remains unresolved. See [brake hold and parking](../systems/brakes.md#brake-hold-and-parking).

@@ -30,7 +30,7 @@ The vehicle is a CVT. Numbered ratios are reported selections. Codes above sixth
 | 0x139 bits 61–63 | 6 | Correlates with the AVH operation indication |
 | 0x222 bit 31 | 1 | Adaptive cruise hold, a separate controller state |
 
-The observed phase orders are 1 → 3 → 2 and 2 → 4 → 1. The physical EPB switch position and lamp identity remain unresolved. See [cockpit labels for bits 45–47](../systems/firmware.md#auto-vehicle-hold-indicators) and [agreement and exceptions](relationships.md#brake-and-hold).
+The observed phase orders are 1 → 3 → 2 and 2 → 4 → 1. The physical EPB switch position and lamp identity remain unresolved. See [cockpit labels for bits 45–47](cruise.md#auto-vehicle-hold-indicators) and [agreement and exceptions](relationships.md#brake-and-hold).
 
 ## Cruise display
 

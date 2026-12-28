@@ -42,18 +42,6 @@ The over-the-air transition from FB1SHM141-280 to FB1SHM151-270 changed Linux an
 
 For the 2022 RC2504 release, FB1SMM181-580 identifies MID and FB1SBM181-580 identifies BASE. Wilderness HIGH uses F51XHM181-880. None of these identifiers denotes the non-Wilderness HIGH application.
 
-## Auto Vehicle Hold indicators
-
-The RC2304 and RC2404 HIGH cockpit software names three adjacent fields in [0x32B](../can/cruise.md#0x32b). Byte and bit numbers start at zero. The labels below preserve the original spelling.
-
-| Payload bit | QNX component | Signal label | Interpretation |
-|---|---|---|---|
-| 45 (B5 bit 5) | `system_setting` | `EPB32B_5_5_AVH_ON_LAMP` | AVH enabled indication. It can remain set between stops. |
-| 46 (B5 bit 6) | `system_setting` | `EPB32B_5_6_AVH_FUNC_ON_LUMP` | AVH operation indication. It tracked [hold code 6](../can/relationships.md#brake-and-hold). |
-| 47 (B5 bit 7) | `stc` | `EPB32B_5_7_AVH_ACTIVE` | Unresolved. It stayed high through both setting and operation changes in one capture. |
-
-Subaru distinguishes the standby and operation lights in U2570BE, pp. 7-22–7-23. Figure NC-03421 on p. 12-58 lists EPB and AVH operation light information on CAN without assigning payload bits. The software labels support the first two interpretations. A specific lamp, physical switch position and [brake force](brakes.md#brake-hold-and-parking) cannot be determined from the labels alone.
-
 ## Sources
 
 - Subaru [15-261-20R, 2022 software table](https://static.nhtsa.gov/odi/tsbs/2026/MC-11036823-0001.pdf#page=18) and [release history](https://static.nhtsa.gov/odi/tsbs/2026/MC-11036823-0001.pdf#page=32), revision 2026-08-31.
