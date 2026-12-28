@@ -15,7 +15,7 @@ For cross-message counts, the nearest second observation within 60 ms on the sam
 | AS 0x321 B5 | PU1 0x241 B7 | 54,774 / 54,847 | Numeric target, including zeros |
 | AS 0x321 bit 51 | PU1 0x139 bit 34 | 54,697 / 54,848 | Brake lamp reports |
 
-For 2,013 pairs the engagement bit was high and the active presentation bit was low. A consumer that uses presentation to infer engagement will misclassify some states. The two target reports also update at different rates, about 10 Hz on AS and 20 Hz on PU1. Neither is a posted speed limit.
+For 2,013 pairs the engagement bit was high and the active presentation bit was low. A consumer that uses presentation to infer engagement will misclassify some states. The PU1 target report also updates more frequently than the AS report. See [message timing](inventory.md). Neither is a posted speed limit.
 
 | AS 0x321 bits 36,35 (high bit first) | Zero target | Positive target | Meaning supported by the combination |
 |---|---:|---:|---|
@@ -43,7 +43,7 @@ Use PU1 for the 0x32B, 0x139 and 0x222 comparisons. A manual parking-brake cycle
 | Channels | Relationship |
 |---|---|
 | AS 0x119 and 0x11A | Among 273,234 nearest matches within 20 ms the median absolute angle difference was 0.010° and the 95th percentile was 0.335°. |
-| AS 0x119 startup | The 104 raw 0x8000 angle samples all coincided with 0° on 0x11A. Treat as a candidate unavailable value. |
+| AS 0x119 startup | The [raw 0x8000 angle samples](motion.md#0x119) all coincided with 0° on 0x11A. Treat as a candidate unavailable value. |
 | AS 0x002 and 0x138 | Median absolute angle difference 3.4°. Offset and reference may differ. |
 | AS 0x118 and 0x119 | Torque channels correlate but the magnitudes differ. No calibrated conversion to N·m is established. |
 | PU1 0x139 and wheel mean from 0x13A | Mean absolute speed difference 0.113 m/s in a 111,998-pair subset. Zero occurred only on 0x139 in 307 pairs and only on the wheel mean in two. |

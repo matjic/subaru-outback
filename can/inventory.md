@@ -2,13 +2,17 @@
 
 [Specification](../README.md) · [Encoding and coverage](README.md) · [Network relationships](relationships.md)
 
-Every observed arbitration ID below 0x700 at the two camera networks is listed. IDs are hexadecimal, standard format, DLC 8. Unassigned means the payload has no supported interpretation here. The threshold is a scope boundary, not a protocol classification. It excludes diagnostic traffic and any other traffic above the cutoff.
+## Coverage
 
-**Rate** is the reciprocal of median spacing, in Hz. **p50** and **p95** are receive intervals in milliseconds. Small timing differences include logger batching. **Sets** counts captures containing the ID, out of six. **A** means every included frame matched the common [integrity profile](README.md#integrity). **Breaks** counts consecutive counter pairs outside the expected progression within a capture. A break can reflect a missed sample, duplicate or restart. A dash means no supported interpretation or too little data.
+The inventory covers six captures from one U.S. Outback, spanning 95 recording segments and 10,947,584 valid receive observations below 0x700. Before filtering duplicate observation points, all 10,336,642 samples for the 49 identifiers marked A matched the [integrity rule](README.md#integrity).
+
+Every observed arbitration ID below 0x700 on the camera networks is listed. IDs are hexadecimal, standard format, DLC 8. Unassigned means the payload has no supported interpretation here. The threshold is a scope boundary, not a protocol classification. It excludes diagnostic traffic and any other traffic above the cutoff.
+
+**Rate** is the reciprocal of median spacing, in Hz. **p50** and **p95** are receive intervals in milliseconds. Small timing differences include logger batching. **Sets** counts captures containing the ID. **A** means every included frame matched the common [integrity profile](README.md#integrity). **Breaks** counts consecutive counter pairs outside the expected progression within a capture. A break can reflect a missed sample, duplicate or restart. A dash means no supported interpretation or too little data.
 
 The AS rows use the side with more observations for each ID. The first and second AS tables are two directions on the same vehicle network. Counts exclude the short intervals when an ID was also visible on the other side. PU1 is a separate network. The counts across networks include shared information and should not be summed as independent vehicle events.
 
-## Advanced Safety · camera side
+## Advanced Safety camera side
 
 | ID | Function | Sets | Frames | Rate | p50 | p95 | Profile | Breaks |
 |---|---|---:|---:|---:|---:|---:|---|---:|
@@ -22,7 +26,7 @@ The AS rows use the side with more observations for each ID. The first and secon
 | 0x325 | [Sonar and reverse braking](eyesight.md#0x325) | 6 | 54,693 | 10.0 | 100.0 | 100.7 | A | 2 |
 | 0x6B6 | Unassigned | 5 | 5 | — | — | — | — | — |
 
-## Advanced Safety · vehicle side
+## Advanced Safety vehicle side
 
 | ID | Function | Sets | Frames | Rate | p50 | p95 | Profile | Breaks |
 |---|---|---:|---:|---:|---:|---:|---|---:|

@@ -11,12 +11,12 @@ The rates are working receiver settings supported by 54,658 controller status sa
 
 ## Message groups
 
-| Reference | IDs with field definitions |
+| Reference | Contents |
 |---|---|
-| [Powertrain, steering and motion](motion.md) | 002, 040, 048, 049, 118, 119, 11A, 138, 139, 13A, 13B, 13C, 174 |
-| [Cruise and braking](cruise.md) | 146, 220, 221, 222, 240, 241, 32B |
-| [EyeSight and instruments](eyesight.md) | 121, 122, 22A, 321, 322, 323, 325 |
-| [Body, lighting and climate](body.md) | 228, 2D2, 390, 3AC, 68D |
+| [Powertrain, steering and motion](motion.md) | Engine, transmission, steering feedback, wheel speeds and pedal signals |
+| [Cruise and braking](cruise.md) | Cruise switches, target, engagement, parking brake and hold states |
+| [EyeSight and instruments](eyesight.md) | Lane state, driver preferences, warnings, sonar and reverse braking |
+| [Body, lighting and climate](body.md) | Blind spots, A/C, dashboard indicators, doors and lamps |
 | [Complete observed inventory](inventory.md) | Includes unassigned IDs, network, timing and integrity coverage |
 | [Code meanings](values.md) | Gear, hold, cruise, warnings, lane appearance and driver settings |
 | [Cross-signal relationships](relationships.md) | Shared data, exceptions, validity and differences between similar fields |
@@ -40,13 +40,13 @@ The rates are working receiver settings supported by 54,658 controller status sa
 
 ## Integrity
 
-**Profile A** applies only to marked rows in the [inventory](inventory.md). B0 is the low eight bits of the sum of the two numerical ID bytes and B1 through B7. This is a payload check separate from the CAN link CRC. The low nibble of B1 generally advances modulo 16. Its upper nibble may contain application data. The integrity byte matched in all 10,336,642 samples across 49 identifiers with this profile, including observations on both sides of the camera link. Counter continuity is measured separately.
+**Profile A** applies only to marked rows in the [inventory](inventory.md). B0 is the low eight bits of the sum of the two numerical ID bytes and B1 through B7. This is a payload check separate from the CAN link CRC. The low nibble of B1 generally advances modulo 16. Its upper nibble may contain application data. See [inventory coverage](inventory.md#coverage) for match counts. Counter continuity is measured separately.
 
 **0x002** uses an alternate layout. Its three-bit counter occupies B3 bits 1–3. The normal B0 rule would discard valid angle samples. Other unmarked IDs have no integrity convention established here.
 
 ## Timing and validity
 
-The timing reference includes six captures from one U.S. vehicle, 95 recording segments and 10,947,584 valid receive observations below 0x700. Transmit records, software echoes and rejection reports are excluded. The car had an inline recorder. Advanced Safety vehicle-side and camera-side labels identify observation points, not additional vehicle networks. PU1 was shared. Traffic visible at a receiver is not in itself proof of the sending ECU or unmodified factory behavior.
+The [message inventory](inventory.md#coverage) defines the capture scope. Transmit records, software echoes and rejection reports are excluded. The car had an inline recorder. Advanced Safety vehicle-side and camera-side labels identify observation points, not additional vehicle networks. PU1 was shared. Traffic visible at a receiver is not in itself proof of the sending ECU or unmodified factory behavior.
 
 The signal tables select one observation point per ID. Comparisons between networks preserve both. Intervals never cross a capture boundary. Startup and counter breaks are retained. Receive batching and scheduling affect sub-millisecond ordering. A median period is not a manufacturer timeout. Keep the last valid timestamp separate from a numeric zero, and identify stale or missing data explicitly.
 

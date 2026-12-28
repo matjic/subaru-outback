@@ -6,7 +6,7 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 ## 0x228
 
-**Adjacent and approaching traffic** · Advanced Safety · vehicle side · 60.0 ms median · 91,033 frames
+**Adjacent and approaching traffic** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -17,7 +17,7 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 ## 0x2D2
 
-**Air conditioning** · Power Unit 1 · 30.0 ms median · 181,725 frames
+**Air conditioning** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -28,7 +28,7 @@ The A/C field is two bits wide. Both bits changed together. Codes 1 and 2 remain
 
 ## 0x390
 
-**Instrument indicators** · Advanced Safety · vehicle side · 99.9 ms median · 58,455 frames
+**Instrument indicators** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -43,7 +43,7 @@ Units code 1 coincides with mph. The ice field used all four encodings. Code 0 i
 
 ## 0x3AC
 
-**Openings and lighting** · Advanced Safety · vehicle side · 99.9 ms median · 61,121 frames
+**Openings and lighting** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -63,7 +63,7 @@ All five opening bits stayed clear. The independent door mappings and liftgate p
 
 ## 0x68D
 
-**Secondary units report** · Advanced Safety · vehicle side · 1200.0 ms median · 4,574 frames
+**Secondary units report** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|

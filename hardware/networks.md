@@ -86,7 +86,7 @@ The cockpit's E/C pair is separate from its local amplifier communication pair. 
 | i97 pins 6 and 7 | Body | Content of the separate meter serial and video links |
 | i101 pins 30 and 31 | E/C | Protocols of the amplifier and display links |
 
-Advanced Safety and PU1 support the [500 kbit/s receiver configuration](../can/README.md). Traffic period and wire bit rate are different quantities. The gateway terminal specifications cited here establish neither per-bus bit timing nor an identifier forwarding matrix. Connector population depends on installed options. A terminal with no listed function here should not be treated as available for use.
+Advanced Safety and PU1 support the [documented receiver configuration](../can/README.md). Traffic period and wire bit rate are different quantities. The gateway terminal specifications cited here establish neither per-bus bit timing nor an identifier forwarding matrix. Connector population depends on installed options. A terminal with no listed function here should not be treated as available for use.
 
 ## Documentation
 

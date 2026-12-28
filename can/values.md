@@ -55,7 +55,7 @@ The observed phase orders are 1 → 3 → 2 and 2 → 4 → 1. The physical swit
 | Standard | 2 | 3 | 9 |
 | Dynamic | 3 | 4 | 10 |
 
-Comfort and Eco have vehicle-side confirmation including a cockpit selection change. Only Comfort appears in the six CAN captures. Standard and Dynamic follow the cockpit settings definitions. The announcement column describes an event field that stayed zero in those captures. It cannot replace the retained preference. No acceleration curve or following-distance calibration is specified by these numbers.
+Comfort and Eco have vehicle-side confirmation including a cockpit selection change. Only Comfort appears in the [CAN captures](inventory.md#coverage). Standard and Dynamic follow the cockpit settings definitions. The announcement column describes an event field that stayed zero in those captures. It cannot replace the retained preference. No acceleration curve or following-distance calibration is specified by these numbers.
 
 ## Lane and alert fields
 
@@ -81,7 +81,7 @@ The five-bit alert at bits 32–36 is separate from the three-bit lane message. 
 | 25 | Lead vehicle change | Yes, 66 frames |
 | 27 | Lane assistance deactivation | Yes, 18 frames |
 | 28 | Paired chime | Yes, 50 frames |
-| 30 | Repeated warning associated with second-stage inactivity | Yes, 1,331 frames |
+| 30 | Repeated warning associated with second-stage inactivity | Yes, [second-stage warning](relationships.md#lane-and-warning-status) |
 
 ## Center display
 

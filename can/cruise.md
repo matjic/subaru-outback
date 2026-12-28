@@ -6,7 +6,7 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 ## 0x146
 
-**Cruise switch report** · Power Unit 1 · 19.9 ms median · 272,610 frames
+**Cruise switch report** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -18,7 +18,7 @@ The Main switch is a momentary report. The retained cruise mode is on 0x240 and 
 
 ## 0x220
 
-**EyeSight brake status** · Power Unit 1 · 50.0 ms median · 109,037 frames
+**EyeSight brake status** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -33,7 +33,7 @@ Only emergency braking state 0 was present. The nonzero emergency-state labels i
 
 ## 0x221
 
-**Following and switch data** · Power Unit 1 · 50.0 ms median · 109,036 frames
+**Following and switch data** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -54,7 +54,7 @@ The nominal near-distance scale is about 1/51 metre per count. Zero, saturation 
 
 ## 0x222
 
-**Cruise and hold feedback** · Power Unit 1 · 50.0 ms median · 109,036 frames
+**Cruise and hold feedback** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -66,7 +66,7 @@ The nominal near-distance scale is about 1/51 metre per count. Zero, saturation 
 
 ## 0x240
 
-**Cruise availability** · Power Unit 1 · 50.0 ms median · 109,045 frames
+**Cruise availability** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -77,7 +77,7 @@ Main enabled describes availability. Engaged describes cruise operation. Neither
 
 ## 0x241
 
-**Cruise target and state** · Power Unit 1 · 50.0 ms median · 109,045 frames
+**Cruise target and state** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -86,11 +86,11 @@ Main enabled describes availability. Engaged describes cruise operation. Neither
 | Main enabled | 54 | 1 | U | 1 | 0, 1 | D |
 | Cruise engaged | 55 | 1 | U | 1 | 0, 1 | D |
 
-**Big-endian target.** The low nibble of B6 supplies the upper four bits, followed by all of B7. The low nibble was zero in all 109,045 samples. These data cannot distinguish the 12-bit community definition from an eight-bit value plus adjacent fields. Bits 54 and 55 are separate flags. The numeric display unit was mph on this configuration. See [cruise relationships](relationships.md#cruise).
+**Big-endian target.** The low nibble of B6 supplies the upper four bits, followed by all of B7. The low nibble was zero in every sample. These data cannot distinguish the 12-bit community definition from an eight-bit value plus adjacent fields. Bits 54 and 55 are separate flags. The numeric display unit was mph on this configuration. See [cruise relationships](relationships.md#cruise).
 
 ## 0x32B
 
-**Parking brake and AVH candidates** · Power Unit 1 · 100.0 ms median · 54,947 frames
+**Parking brake and AVH candidates** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|

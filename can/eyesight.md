@@ -6,7 +6,7 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 ## 0x121
 
-**Assistance status** · Advanced Safety · camera side · 19.9 ms median · 273,254 frames
+**Assistance status** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -14,7 +14,7 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 ## 0x122
 
-**Lateral request report** · Advanced Safety · camera side · 19.9 ms median · 273,254 frames
+**Lateral request report** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -23,7 +23,7 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 ## 0x22A
 
-**High beam assist** · Advanced Safety · camera side · 50.0 ms median · 109,298 frames
+**High beam assist** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -31,7 +31,7 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 ## 0x321
 
-**Cruise display** · Advanced Safety · camera side · 100.0 ms median · 54,971 frames
+**Cruise display** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -58,7 +58,7 @@ The following-gap setting and far range are different fields. A 5 m step is sugg
 
 ## 0x322
 
-**Lane display and settings** · Advanced Safety · camera side · 100.0 ms median · 54,873 frames
+**Lane display and settings** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -81,7 +81,7 @@ The low and high mode bits are conventionally interpreted as enable and blink. T
 
 ## 0x323
 
-**Center warnings and settings** · Advanced Safety · camera side · 100.0 ms median · 54,657 frames
+**Center warnings and settings** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -94,7 +94,7 @@ B2 contains separate fields. Preserve all four high bits for the [center warning
 
 ## 0x325
 
-**Sonar and reverse braking** · Advanced Safety · camera side · 100.0 ms median · 54,693 frames
+**Sonar and reverse braking** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|

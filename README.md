@@ -8,8 +8,8 @@ Independent interface specification for the **U.S. Outback Limited 2.5 L CVT** w
 
 | Interface | Connector identifiers | Reference |
 |---|---|---|
-| Network gateway and diagnostic port | i88, i221 | [Seven vehicle networks, high/low pairs and module terminals](hardware/networks.md) |
-| EyeSight stereo camera | Rf21, Rf1, Rf2, i51, i52 | [Power, two CAN pairs and analog switch inputs](hardware/camera.md) |
+| Network gateway and diagnostic port | i88, i221 | [Vehicle networks, high/low pairs and module terminals](hardware/networks.md) |
+| EyeSight stereo camera | Rf21, Rf1, Rf2, i51, i52 | [Power, CAN pairs and analog switch inputs](hardware/camera.md) |
 | Steering-wheel controls | Sg21, i95 | [Cruise and lane buttons](hardware/camera.md#steering-switch-connections) · [Media, phone and voice](hardware/cockpit.md) |
 | Cockpit electronics | i101, i102, i103 | [Power, network, camera and peripheral interfaces](hardware/cockpit.md) |
 | Instrument cluster and center screen | i97, Ad16, Ad11, Ad12 | [Physical links](hardware/cockpit.md#display-and-instrument-cluster) · [Display data](systems/displays.md) |
@@ -20,7 +20,7 @@ Independent interface specification for the **U.S. Outback Limited 2.5 L CVT** w
 
 ## CAN data
 
-The [receive specification](can/README.md) covers **58 unique identifiers** on two networks. Of those, **32 have 142 field definitions**. The remaining identifiers have timing and bus information only. The same number can occur on different networks with different data.
+Look up the **network and arbitration ID** together in the [message inventory](can/inventory.md). The same ID can carry different data on different networks. Each decoded entry links to its field definitions. For unassigned IDs, the inventory gives the observed timing and network. See the [receive specification](can/README.md) for bit numbering, scaling and integrity checks.
 
 | Data required | Primary report | Related references |
 |---|---|---|
@@ -31,7 +31,7 @@ The [receive specification](can/README.md) covers **58 unique identifiers** on t
 | Brake and hold indications | [0x32B candidates](can/cruise.md#0x32b) | [AVH, electronic parking brake and cruise hold](can/relationships.md#brake-and-hold) |
 | Lane and warning data | [0x322 lane state](can/eyesight.md#0x322) · [0x323 center display](can/eyesight.md#0x323) | [Event and preference codes](can/values.md) |
 | Lighting, openings, climate and blind spots | [Body signals](can/body.md) | [Shared IDs](can/relationships.md#shared-identifiers) |
-| Navigation speed limit | [Internal display path](systems/displays.md#posted-speed-limit) | No confirmed numerical limit on the two camera networks |
+| Navigation speed limit | [Internal display path](systems/displays.md#posted-speed-limit) | No confirmed numerical limit on the camera networks |
 
 ## Compatibility
 
@@ -40,9 +40,9 @@ The [receive specification](can/README.md) covers **58 unique identifiers** on t
 | Platform | Sixth-generation Outback, model year 2022, U.S. market |
 | Powertrain | Naturally aspirated FB 2.5 L, continuously variable transmission |
 | Wheelbase | 2,745 mm. The related Legacy sedan has a different specification. |
-| Camera networks | Advanced Safety and Power Unit 1, Classical CAN at 500 kbit/s |
+| Camera networks | Advanced Safety and Power Unit 1 · [Receiver settings](can/README.md) |
 | Center display | 11.6-inch CP1 HIGH with built-in navigation. [Software identification](systems/firmware.md) |
-| Audio | External eight-channel amplifier with a separate local communication pair |
+| Audio | [External amplifier](hardware/audio.md) with a separate local communication pair |
 | Reference limits | Physical interface data and received signal interpretations. No command protocol, firmware files, software or installation instructions. |
 
 Pin numbers identify connector cavities, independent of viewing direction. Confirm the connector key, side and equipment variant before relying on a terminal assignment. A voltage listed for a service check does not establish safe accessory loading. Unverified CAN fields and timing statistics are unsuitable as sole inputs to safety decisions.

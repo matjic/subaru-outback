@@ -7,7 +7,7 @@
 | Evidence | What it supports | Limit |
 |---|---|---|
 | Model-year wiring and service references | Electrical endpoints, terminal numbers, service ranges and configuration branches | A connector can be shared between variants with different pin assignments. |
-| Vehicle traffic | Network presence, periods, field values, integrity coverage and agreement between reports | Six captures on one U.S. Outback. A repeated sample is not an independent vehicle or event. |
+| Vehicle traffic | Network presence, periods, field values, integrity coverage and agreement between reports | See [capture coverage](can/inventory.md#coverage) for the U.S. Outback configuration. A repeated sample is not an independent vehicle or event. |
 | Cockpit software and module reports | Component combinations, signal widths consumed by the cockpit, display states and preferences | Cockpit interpretation cannot establish the upstream ECU's complete protocol or what is physically visible. |
 | Community CAN definitions | Candidate field names, layouts, scales and code meanings | Database labels can be incomplete or misleading. Model-specific exceptions are called out alongside the signals. |
 

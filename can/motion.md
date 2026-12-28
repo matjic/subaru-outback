@@ -6,7 +6,7 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 ## 0x002
 
-**Steering angle A** · Advanced Safety · vehicle side · 9.9 ms median · 546,305 frames
+**Steering angle A** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -16,7 +16,7 @@ The first byte is the high byte of the angle. The three-bit counter at bits 25�
 
 ## 0x040
 
-**Engine and pedal demand** · Advanced Safety · vehicle side · 9.9 ms median · 546,422 frames
+**Engine and pedal demand** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -29,7 +29,7 @@ The first byte is the high byte of the angle. The three-bit counter at bits 25�
 
 ## 0x048
 
-**Range and shaft speed** · Advanced Safety · vehicle side · 9.9 ms median · 546,268 frames
+**Range and shaft speed** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -40,7 +40,7 @@ The first byte is the high byte of the angle. The three-bit counter at bits 25�
 
 ## 0x049
 
-**CVT report** · Power Unit 1 · 9.9 ms median · 545,064 frames
+**CVT report** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -50,7 +50,7 @@ The 81 distinct values rule out treating this byte as just P, R, N, D and six nu
 
 ## 0x118
 
-**Steering feedback B** · Power Unit 1 · 19.9 ms median · 272,590 frames
+**Steering feedback B** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -63,7 +63,7 @@ The community definition for the sensor channel yields different magnitudes from
 
 ## 0x119
 
-**Steering feedback A** · Advanced Safety · vehicle side · 19.9 ms median · 273,234 frames
+**Steering feedback A** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -78,7 +78,7 @@ The community definition for the sensor channel yields different magnitudes from
 
 ## 0x11A
 
-**Fine steering angle** · Advanced Safety · vehicle side · 19.9 ms median · 273,232 frames
+**Fine steering angle** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -88,7 +88,7 @@ The sign bit is bit 40, the low bit of B5. Limiting this field to the first 16 b
 
 ## 0x138
 
-**Angle and brake channels** · Power Unit 1 · 19.9 ms median · 272,579 frames
+**Angle and brake channels** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -100,7 +100,7 @@ The two brake channels lack verified side assignments and pressure units. A shar
 
 ## 0x139
 
-**Pedal and speed** · Power Unit 1 · 19.9 ms median · 272,579 frames
+**Pedal and speed** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -113,7 +113,7 @@ The speed and brake-pedal fields use different units. State bits 61–63 had val
 
 ## 0x13A
 
-**Individual wheel speeds** · Power Unit 1 · 19.9 ms median · 272,580 frames
+**Individual wheel speeds** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -126,7 +126,7 @@ The four fields are contiguous across byte boundaries in the order right front, 
 
 ## 0x13B
 
-**Acceleration** · Power Unit 1 · 19.9 ms median · 272,579 frames
+**Acceleration** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -135,7 +135,7 @@ The four fields are contiguous across byte boundaries in the order right front, 
 
 ## 0x13C
 
-**Brake indications** · Power Unit 1 · 19.9 ms median · 272,579 frames
+**Brake indications** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
@@ -144,7 +144,7 @@ The four fields are contiguous across byte boundaries in the order right front, 
 
 ## 0x174
 
-**Stop/start state** · Advanced Safety · vehicle side · 19.9 ms median · 273,135 frames
+**Stop/start state** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis |
 |---|---|---:|---|---:|---|---|
