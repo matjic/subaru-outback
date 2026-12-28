@@ -24,7 +24,7 @@
 | Replacement shell, left quarter | A rigid baffle with a shaped rear shell can use the stepped cavity around the wheelhouse. Locate the bracket from the factory body mounts. | Mount strength for the new mass, insertion path, clips, grille overlap, spare cover and wheel removal |
 | Right quarter | Subaru body reference points can align left and right templates. The usable cavity and woofer mounts require independent measurement. | Preserve the [fuel-lid lock](https://techinfo.subaru.com/stis/doc/htmlDiagnostics/22_LEGACY_G2610BE_V37/contents/data/s909/s909317a18.html?id=s909317a18), emergency release, outlet wiring and [filler pipe service access](https://techinfo.subaru.com/stis/doc/htmlDiagnostics/22_LEGACY_G2610BE_V37/contents/data/s165/s165022a18.html?id=s165022a18). |
 
-Subaru body repair publication L2570BE, BS-50–51, identifies symmetric apron, seat-release and rear lamp reference holes. Preserve belt and restraint hardware, seat-release travel and trim retention. Reference holes alone establish no load rating.
+[Subaru body repair publication L2570BE, BS-50–51](../systems/body.md#rear-opening-and-quarter-panels), identifies symmetric apron, seat-release and rear lamp reference holes. Preserve belt and restraint hardware, seat-release travel and trim retention. Reference holes alone establish no load rating.
 
 ### Driver envelopes
 

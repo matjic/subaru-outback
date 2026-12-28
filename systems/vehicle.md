@@ -4,6 +4,8 @@
 
 **Application** — U.S. 2022 Outback Limited, naturally aspirated 2.5 L, all-wheel drive. Subaru identifies this body as BT and this U.S. powertrain group as U5. Limited XT and Wilderness use different drivetrain specifications. Dimensions below are factory nominal values. Conversions and calculations are marked separately.
 
+Use the [identification tables](identification.md) to select the correct factory branch. Detailed references cover the [engine](engine.md), [CVT and AWD](driveline.md), [suspension and steering](suspension.md), [brakes](brakes.md) and [body structure](body.md).
+
 ## Geometry and mass
 
 | Parameter | Factory value | Engineering use |
@@ -66,6 +68,8 @@ See [steering-channel agreement and startup validity](../can/relationships.md#st
 | 7 | 0.668 | 2.605 |
 | 8 | 0.559 | 2.180 |
 | Reverse, magnitude | 4.379 | 17.078 |
+
+Eighth selection (0.559) and the TR580 continuous overdrive endpoint (0.503 in the 2020 design reference) describe different operating modes. See [ratio accounting](driveline.md#ratio-accounting) and [variable AWD distribution](driveline.md#active-torque-split).
 
 The calculated column multiplies the published ratio by the final reduction. Torque-converter slip, changing CVT ratio and tire slip can prevent engine and wheel speed from following that relationship. A numbered selection is distinct from a [selector byte](../can/values.md#transmission). The existence of a physical ratio does not establish its wire encoding.
 

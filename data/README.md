@@ -15,8 +15,15 @@ U.S. 2022 Outback Limited 2.5 L with EyeSight, CP1 HIGH, Harman Kardon and telem
 | Telematics | [DCM corner paths](dcm.csv), [Voice and USB](voice.csv), [Microphone](microphone.csv) |
 | Accessory power | [Fuses](fuses.csv), [Sockets](sockets.csv), [Converters](converters.csv), [Control circuits](control-circuits.csv), [Grounds](grounds.csv) |
 | HVAC | [Climate sensors](climate-sensors.csv), [Air doors](air-doors.csv) |
+| Mechanical systems | [Component measurements and body reference points](mechanical.csv) |
 | Vehicle | [Geometry](geometry.csv), [Chassis](chassis.csv), [Powertrain](powertrain.csv), [CVT ratios](cvt-ratios.csv), [Cargo](cargo.csv) |
 | Audio fit | [Factory sizes](factory-sizes.csv), [Woofer candidates](woofer-candidates.csv), [Enclosures](enclosures.csv), [Cabin fit](cabin-fit.csv), [Front seat equipment](front-seats.csv) |
+
+## Mechanical measurements
+
+Filter **Component** and **Source year** together. The 2020 entries describe the factory design baseline. The 2022 entries use the model-year publication and U.S. specifications. See the [publication key](../sources.md#mechanical-publications) for page numbering and model applicability. Values are numeric and units are separate. For ratios, 3.9 means 3.900 to 1.
+
+Body point numbers refer to the [Outback drawings](../systems/body.md#body-mount-coordinates). Direct distances join the named holes in three dimensions. L–R spans measure across the body at one station. Points 79a and 79b are alternate CVT configurations. Neither a span nor a trim-hole distance establishes usable clearance.
 
 ## CAN keys and types
 

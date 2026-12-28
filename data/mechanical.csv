@@ -1,0 +1,65 @@
+Component,Measurement,Value,Unit,Source year,Publication and page,Reference
+FB25,Bore,94,mm,2022,US specs 1,systems/engine.md#2022-specifications
+FB25,Stroke,90,mm,2022,US specs 1,systems/engine.md#2022-specifications
+FB25,Displacement,2498,cm³,2022,US specs 1,systems/engine.md#2022-specifications
+FB25,Compression ratio,12,ratio,2022,US specs 1,systems/engine.md#2022-specifications
+FB25,Minimum octane,87,AKI,2022,US specs 1,systems/engine.md#2022-specifications
+FB25,Power at 5800 rpm,182,hp,2022,US specs 1,systems/engine.md#2022-specifications
+FB25,Torque at 4400 rpm,176,lb-ft,2022,US specs 1,systems/engine.md#2022-specifications
+FB25,Liner thickness,1.5,mm,2020,U2570BE 3-6 to 3-10,systems/engine.md#block-and-rotating-assembly
+FB25,Valve angle,27,°,2020,U2570BE 3-6 to 3-10,systems/engine.md#block-and-rotating-assembly
+FB25,Main journals,5,count,2020,U2570BE 3-6 to 3-10,systems/engine.md#block-and-rotating-assembly
+TR580,Pulley center spacing,158,mm,2022,U2610BE 1-6,systems/identification.md#component-markings
+TR580,Converter diameter,236,mm,2020,U2570BE PDF 248,systems/driveline.md#power-path
+TR580,Stall torque ratio,2.18,ratio,2020,U2570BE PDF 248,systems/driveline.md#power-path
+TR580,Pulley low,2.893,ratio,2020,U2570BE PDF 248,systems/driveline.md#ratio-accounting
+TR580,Pulley overdrive,0.358,ratio,2020,U2570BE PDF 248,systems/driveline.md#ratio-accounting
+TR580,Fixed reduction,1.405,ratio,2020,U2570BE PDF 248,systems/driveline.md#ratio-accounting
+TR580,Forward low,4.066,ratio,2020,U2570BE PDF 248,systems/driveline.md#ratio-accounting
+TR580,Continuous overdrive,0.503,ratio,2020,U2570BE PDF 248,systems/driveline.md#ratio-accounting
+TR580,Transfer gearing,1,ratio,2020,U2570BE PDF 248,systems/driveline.md#ratio-accounting
+TR580,Outback final drive,3.9,ratio,2020,U2570BE PDF 248,systems/driveline.md#ratio-accounting
+FB Outback shafts,Front half-shaft length,375.2,mm,2020,U2570BE PDF 251–252,systems/driveline.md#differentials-and-shafts
+FB Outback shafts,Rear half-shaft length,429.3,mm,2020,U2570BE PDF 251–252,systems/driveline.md#differentials-and-shafts
+FB Outback shafts,Front half-shaft diameter,22,mm,2020,U2570BE PDF 251–252,systems/driveline.md#differentials-and-shafts
+FB Outback shafts,Rear half-shaft diameter,22,mm,2020,U2570BE PDF 251–252,systems/driveline.md#differentials-and-shafts
+FB Outback shafts,Propeller front joint span,675.5,mm,2020,U2570BE PDF 251–252,systems/driveline.md#differentials-and-shafts
+FB Outback shafts,Propeller rear joint span,828,mm,2020,U2570BE PDF 251–252,systems/driveline.md#differentials-and-shafts
+Outback suspension,Front stabilizer diameter,24,mm,2020,U2570BE 5-3 to 5-10,systems/suspension.md#suspension-geometry
+Outback suspension,Rear stabilizer diameter,18,mm,2020,U2570BE 5-3 to 5-10,systems/suspension.md#suspension-geometry
+Outback suspension,Front nominal toe-in,0,mm,2020,U2570BE 5-3 to 5-10,systems/suspension.md#suspension-geometry
+Outback suspension,Rear nominal toe-in,0,mm,2020,U2570BE 5-3 to 5-10,systems/suspension.md#suspension-geometry
+Outback suspension,Front nominal camber,0,°,2020,U2570BE 5-3 to 5-10,systems/suspension.md#suspension-geometry
+Outback suspension,Rear nominal camber,-1,°,2020,U2570BE 5-3 to 5-10,systems/suspension.md#suspension-geometry
+Steering,Handwheel diameter,370,mm,2020,U2570BE 8-3 to 8-14,systems/suspension.md#steering-gear-and-assist
+Steering,Tilt adjustment travel,54,mm,2020,U2570BE 8-3 to 8-14,systems/suspension.md#steering-gear-and-assist
+Steering,Telescopic travel,55,mm,2020,U2570BE 8-3 to 8-14,systems/suspension.md#steering-gear-and-assist
+Brakes,Front rotor diameter,12.4,in,2022,US specs 2,systems/brakes.md#service-brake-hardware
+Brakes,Rear rotor diameter,11.8,in,2022,US specs 2,systems/brakes.md#service-brake-hardware
+Brakes,Pistons per front caliper,2,count,2022,US specs 2,systems/brakes.md#service-brake-hardware
+Brakes,Pistons per rear caliper,1,count,2022,US specs 2,systems/brakes.md#service-brake-hardware
+Brakes,Front cylinder bore,40.4,mm,2020,U2570BE PDF 550,systems/brakes.md#service-brake-hardware
+Rear body,45R–51R direct,991,mm,2020,L2570BE BS-50 to 52,systems/body.md#rear-opening-and-quarter-panels
+Rear body,46R–50R direct,1068,mm,2020,L2570BE BS-50 to 52,systems/body.md#rear-opening-and-quarter-panels
+Rear body,44R–51R direct,1330,mm,2020,L2570BE BS-50 to 52,systems/body.md#rear-opening-and-quarter-panels
+Rear body,44L–51L direct,1335,mm,2020,L2570BE BS-50 to 52,systems/body.md#rear-opening-and-quarter-panels
+Rear body,59R–59L direct,1210,mm,2020,L2570BE BS-50 to 52,systems/body.md#rear-opening-and-quarter-panels
+Rear body,60R–60L direct,1206,mm,2020,L2570BE BS-50 to 52,systems/body.md#rear-opening-and-quarter-panels
+Rear body,61R–61L direct,1252,mm,2020,L2570BE BS-50 to 52,systems/body.md#rear-opening-and-quarter-panels
+Rear body,62R–62L direct,1612,mm,2020,L2570BE BS-50 to 52,systems/body.md#rear-opening-and-quarter-panels
+Rear body,63R–63L direct,889,mm,2020,L2570BE BS-50 to 52,systems/body.md#rear-opening-and-quarter-panels
+Camera plate,66L to 10L direct,1323,mm,2020,L2570BE BS-56 to 57,systems/body.md#eyesight-camera-plate
+Camera plate,66L to 11L direct,1272,mm,2020,L2570BE BS-56 to 57,systems/body.md#eyesight-camera-plate
+Camera plate,66L to 65L direct,1220,mm,2020,L2570BE BS-56 to 57,systems/body.md#eyesight-camera-plate
+Camera plate,66L to 33L direct,580,mm,2020,L2570BE BS-56 to 57,systems/body.md#eyesight-camera-plate
+Camera plate,67 to 33L direct,610,mm,2020,L2570BE BS-56 to 57,systems/body.md#eyesight-camera-plate
+Camera plate,67 to 56R direct,2091,mm,2020,L2570BE BS-56 to 57,systems/body.md#eyesight-camera-plate
+Camera plate,67 to 57R direct,1973,mm,2020,L2570BE BS-56 to 57,systems/body.md#eyesight-camera-plate
+Body mounts,Point 74 L–R span,876,mm,2020,L2570BE BS-58 to 59,systems/body.md#body-mount-coordinates
+Body mounts,Point 75 L–R span,851,mm,2020,L2570BE BS-58 to 59,systems/body.md#body-mount-coordinates
+Body mounts,Point 10 L–R span,1200,mm,2020,L2570BE BS-58 to 59,systems/body.md#body-mount-coordinates
+Body mounts,Point 79a L–R span,548,mm,2020,L2570BE BS-58 to 59,systems/body.md#body-mount-coordinates
+Body mounts,Point 79b L–R span,548,mm,2020,L2570BE BS-58 to 59,systems/body.md#body-mount-coordinates
+Body mounts,Point 88 L–R span,1096,mm,2020,L2570BE BS-58 to 59,systems/body.md#body-mount-coordinates
+Body mounts,Point 57 L–R span,1087,mm,2020,L2570BE BS-58 to 59,systems/body.md#body-mount-coordinates
+Body mounts,Point 89 L–R span,883,mm,2020,L2570BE BS-58 to 59,systems/body.md#body-mount-coordinates

@@ -1,10 +1,23 @@
-# 2022 Subaru Outback electrical and CAN reference
+# 2022 Subaru Outback mechanical, electrical and CAN reference
 
-Independent interface specification for the **U.S. Outback Limited 2.5 L CVT** with EyeSight, Denso CP1 HIGH navigation, Harman Kardon audio and telematics. Connector assignments use the non-Wilderness configuration. Optional equipment and variant differences are called out where known.
+Independent technical reference for the **U.S. Outback Limited 2.5 L CVT** with EyeSight, Denso CP1 HIGH navigation, Harman Kardon audio and telematics. Connector assignments use the non-Wilderness configuration. Optional equipment and variant differences are called out where known.
 
-**[CAN message index](can/inventory.md)** · **[Connector index](#connector-index)** · **[Signal values](can/values.md)** · **[Sources and applicability](sources.md)**
+**[Mechanical systems](#mechanical-systems)** · **[CAN message index](can/inventory.md)** · **[Connector index](#connector-index)** · **[Signal values](can/values.md)** · **[Sources and applicability](sources.md)**
 
 [Excel workbook](data/outback-2022.xlsx) · [CSV tables](data/README.md) · [Drawing register](diagrams/README.md) · [Print set](diagrams/outback-drawings.pdf) · [CAN bit maps](diagrams/bits/README.md) · [FreeCAD and STEP](cad/README.md)
+
+## Mechanical systems
+
+| System | Reference | Related data |
+|---|---|---|
+| Vehicle identification | [VIN, model code, engine and CVT markings](systems/identification.md) | [Model-year changes and publication numbers](sources.md#mechanical-publications) |
+| FB25 engine | [Rotating assembly, valve timing, lubrication, cooling and fuel delivery](systems/engine.md) | [Engine speed and pedal](can/motion.md#0x040) |
+| TR580 and AWD | [Converter, chain drive, transfer clutch and differentials](systems/driveline.md) | [Manual ratios](systems/vehicle.md#manual-mode-speed-ratios) · [Rear differential marks](systems/identification.md#rear-differential-identification) |
+| Suspension and steering | [Axle geometry, steering gear, hubs and wheels](systems/suspension.md) | [Wheel coordinates and tire calculations](systems/vehicle.md#geometry-and-mass) |
+| Brakes | [Rotors, calipers, hydraulics, stability control and parking brake](systems/brakes.md) | [Brake and hold signals](can/relationships.md#brake-and-hold) |
+| Body structure | [Panel materials, body datums and openings](systems/body.md) | [Cargo dimensions](systems/vehicle.md#cargo-installation-envelope) · [Installation clearances](hardware/fitment.md) |
+
+[Mechanical specifications by component and source year](data/mechanical.csv) · [Vehicle dimensions and mass](systems/vehicle.md) · [All engineering tables](data/README.md)
 
 ## Integration guides
 
@@ -56,7 +69,7 @@ Look up the **network and arbitration ID** together in the [message inventory](c
 | Camera networks | Advanced Safety and Power Unit 1 · [Receiver settings](can/README.md) |
 | Center display | 11.6-inch CP1 HIGH with built-in navigation. [Software identification](systems/firmware.md) |
 | Audio | [External amplifier](hardware/audio.md) with a separate local communication pair |
-| Reference limits | Received signals and hardware integration data. No validated actuation protocol, firmware files or executable software. |
+| Reference limits | Mechanical design, received signals and hardware integration data. Use current service information for repairs. No validated actuation protocol, firmware files or executable software. |
 
 Pin numbers identify connector cavities, independent of viewing direction. Confirm the connector key, side and equipment variant before relying on a terminal assignment. A voltage listed for a service check does not establish safe accessory loading. Unverified CAN fields and timing statistics are unsuitable as sole inputs to safety decisions.
 

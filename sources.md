@@ -15,6 +15,20 @@
 
 The [amplifier interface](hardware/audio-integration.md) lists application guides by harness revision. The [mechanical fit tables](hardware/fitment.md) distinguish product dimensions from vehicle clearances. Manufacturer specifications apply to the named products. Example channel assignments and packaging calculations require verification on the actual installation.
 
+## Mechanical publications
+
+Subaru’s 2022 *New Car Information* foreword directs readers to the 2020 and 2021 volumes for unchanged systems. Start with the [2022 composition and identification tables](systems/identification.md), check the change summaries for the relevant grade, then use the earlier design chapters. Page numbers such as 4-2 are printed chapter pages. PDF page numbers count from the cover.
+
+| Publication | Local filename | What to look up |
+|---|---|---|
+| 2022 Legacy/Outback U2610BE | `newcarinfo2022.pdf` | §§1.1–1.2 identify the body, equipment and changes. §3.1.1 covers FB25 diagnostic and emissions label changes. The new driveline, suspension, steering and body features marked Wilderness apply to that grade. |
+| 2021 Legacy U2600BE | `newcarinfo2021.pdf` | §1.2.1 lists changes including engine diagnostics, wheel availability by grade and heated steering wheel availability. |
+| 2020 Legacy U2570BE | `NewCar2020.pdf` | Chapters 3–9 describe the FB25, drivetrain, suspension, wheels, brakes, steering and structure. Select Outback in shared tables. Chapter 2 describes the turbo engine. |
+| 2020 body repair manual L2570BE, v3 | `20MY_LEGACY_L2570BE_V3.pdf` | [Body measurements and materials](systems/body.md). The dimensions describe the earlier body reference and retain its coordinate system. |
+| Service bulletin 18-223-22, April 6, 2022 | `Ser_Man_Correction_18-223-22.pdf` | Index of revisions across multiple years. Check the year and model columns before looking up the revised procedure in STIS. |
+
+The [2022 U.S. specifications](https://s3.amazonaws.com/subarumedia.iconicweb.com/mediasite/specs/2022_Outback_specs-FINAL.pdf) give trim-specific ratings and dimensions. The [mechanical table](data/mechanical.csv) retains the year and source of each value. An earlier design description alone cannot establish a 2022 service limit, replacement part or calibration. Use current [Subaru service information](https://techinfo.subaru.com/) for those decisions.
+
 ## Factory documentation
 
 The model-year locator is [Subaru Technical Information System](https://techinfo.subaru.com/), U.S. 2022 Legacy/Outback publication G2610BE revision 037. Some material requires a subscription. Shared chapters use the Legacy name. Body-specific branches and the FB engine configuration matter.
