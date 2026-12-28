@@ -6,6 +6,8 @@ The central gateway connects seven CAN networks. The diagnostic socket, stereo c
 
 ## Central gateway
 
+[![E-01. Central gateway CAN pairs and connected modules](../diagrams/network-topology.svg)](../diagrams/network-topology.svg)
+
 The gateway uses the 40-position **i88** connector. Terminal numbers are decimal cavity IDs. The high column always precedes the low column here, even where the physical pin numbers decrease. The tables describe connectivity, independent of connector viewing direction.
 
 | Network | Subaru label | i88 high | i88 low | Selected connected systems |

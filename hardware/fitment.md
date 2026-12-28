@@ -76,4 +76,6 @@ Measure the empty shell to the intended sealing plane with a calibrated dry fill
 | Rear door | [Audiofrog GS62](https://www.audiofrog.com/wp-content/uploads/2017/09/GS-Series-Coaxial-Speakers-Manual.pdf#page=8), Ø129.8 opening, 51.2 rear depth | Check window travel and clearance between the projecting tweeter and clipped door panel. |
 | Under passenger seat | [Audison AF M8.14 bit](https://audison.com/product/af-m8-14-bit/), 240 × 156 footprint, 47 high | Add mounting plate, standoffs, ventilation, connectors and lead bends. Check all seat positions, floor ducts, occupant sensors and restraint wiring. |
 
+[![OB-AUD-01. Audison AF M8.14 bit housing dimensions and orthographic views](../cad/audison-af-m8-14-bit-envelope.svg)](../cad/audison-af-m8-14-bit-envelope.svg)
+
 Mechanical clearance alone leaves amplifier load, frequency allocation, power supply capacity and emergency voice operation to be verified independently.

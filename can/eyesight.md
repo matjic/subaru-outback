@@ -8,6 +8,8 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 **Assistance status** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side) · DBC **ES_STATIC_2**
 
+[![0x121 Assistance status payload layout on advanced safety camera side](../diagrams/bits/as-camera-0x121.svg)](../diagrams/bits/as-camera-0x121.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Cruise fault indication | 18 | 1 | U | 1 | 0 | D | Cruise_Fault |
@@ -15,6 +17,8 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 ## 0x122
 
 **Lateral request report** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side) · DBC **ES_LKAS**
+
+[![0x122 Lateral request report payload layout on advanced safety camera side](../diagrams/bits/as-camera-0x122.svg)](../diagrams/bits/as-camera-0x122.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -25,6 +29,8 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 **High beam assist** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side) · DBC **ES_HighBeamAssist**
 
+[![0x22A High beam assist payload layout on advanced safety camera side](../diagrams/bits/as-camera-0x22A.svg)](../diagrams/bits/as-camera-0x22A.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | High beam assist available | 13 | 1 | U | 1 | 0, 1 | D | HBA_Available |
@@ -32,6 +38,8 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 ## 0x321
 
 **Cruise display** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side) · DBC **ES_DashStatus**
+
+[![0x321 Cruise display payload layout on advanced safety camera side](../diagrams/bits/as-camera-0x321.svg)](../diagrams/bits/as-camera-0x321.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -60,6 +68,8 @@ The following-gap setting and far range are different fields. A 5 m step is sugg
 
 **Lane display and settings** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side) · DBC **ES_LKAS_State**
 
+[![0x322 Lane display and settings payload layout on advanced safety camera side](../diagrams/bits/as-camera-0x322.svg)](../diagrams/bits/as-camera-0x322.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Lane warning message | 12–14 | 3 | U | 1 | 0, 1, 7 | D | LKAS_Alert_Msg |
@@ -83,6 +93,8 @@ The low and high mode bits are conventionally interpreted as enable and blink. T
 
 **Center warnings and settings** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side) · DBC **ES_Infotainment**
 
+[![0x323 Center warnings and settings payload layout on advanced safety camera side](../diagrams/bits/as-camera-0x323.svg)](../diagrams/bits/as-camera-0x323.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Lane color modifier candidate | 12–15 | 4 | U | 1 | 0 | D | LKAS_Blue_Lines |
@@ -95,6 +107,8 @@ B2 contains separate fields. Preserve all four high bits for the [center warning
 ## 0x325
 
 **Sonar and reverse braking** · Advanced Safety · camera side · [Timing and frame counts](inventory.md#advanced-safety-camera-side) · DBC **ES_STATIC_1**
+
+[![0x325 Sonar and reverse braking payload layout on advanced safety camera side](../diagrams/bits/as-camera-0x325.svg)](../diagrams/bits/as-camera-0x325.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|

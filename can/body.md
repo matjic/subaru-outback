@@ -8,6 +8,8 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 **Adjacent and approaching traffic** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **BSD_RCTA**
 
+[![0x228 Adjacent and approaching traffic payload layout on advanced safety vehicle side](../diagrams/bits/as-vehicle-0x228.svg)](../diagrams/bits/as-vehicle-0x228.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Adjacent right | 48 | 1 | U | 1 | 0, 1 | D | R_ADJACENT |
@@ -19,6 +21,8 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 **Air conditioning** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **AC_State**
 
+[![0x2D2 Air conditioning payload layout on power unit 1](../diagrams/bits/pu1-0x2D2.svg)](../diagrams/bits/pu1-0x2D2.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | A/C field | 24–25 | 2 | U | 1 | 0, 3 | D | AC_ON |
@@ -29,6 +33,8 @@ The A/C field is two bits wide. Both bits changed together. Codes 1 and 2 remain
 ## 0x390
 
 **Instrument indicators** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **Dashlights**
+
+[![0x390 Instrument indicators payload layout on advanced safety vehicle side](../diagrams/bits/as-vehicle-0x390.svg)](../diagrams/bits/as-vehicle-0x390.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -44,6 +50,8 @@ Units code 1 coincides with mph. The ice field used all four encodings. Code 0 i
 ## 0x3AC
 
 **Openings and lighting** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **BodyInfo**
+
+[![0x3AC Openings and lighting payload layout on advanced safety vehicle side](../diagrams/bits/as-vehicle-0x3AC.svg)](../diagrams/bits/as-vehicle-0x3AC.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -64,6 +72,8 @@ All five opening bits stayed clear. The independent door mappings and liftgate p
 ## 0x68D
 
 **Secondary units report** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **Dash_State**
+
+[![0x68D Secondary units report payload layout on advanced safety vehicle side](../diagrams/bits/as-vehicle-0x68D.svg)](../diagrams/bits/as-vehicle-0x68D.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|

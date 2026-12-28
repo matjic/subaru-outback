@@ -8,6 +8,8 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 **Cruise switch report** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **Cruise_Buttons**
 
+[![0x146 Cruise switch report payload layout on power unit 1](../diagrams/bits/pu1-0x146.svg)](../diagrams/bits/pu1-0x146.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Main switch | 42 | 1 | U | 1 | 0, 1 | D | Main |
@@ -19,6 +21,8 @@ The Main switch is a momentary report. The retained cruise mode is on 0x240 and 
 ## 0x220
 
 **EyeSight brake status** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **ES_Brake**
+
+[![0x220 EyeSight brake status payload layout on power unit 1](../diagrams/bits/pu1-0x220.svg)](../diagrams/bits/pu1-0x220.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -34,6 +38,8 @@ Only emergency braking state 0 was present. The nonzero emergency-state labels i
 ## 0x221
 
 **Following and switch data** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **ES_Distance**
+
+[![0x221 Following and switch data payload layout on power unit 1](../diagrams/bits/pu1-0x221.svg)](../diagrams/bits/pu1-0x221.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -56,6 +62,8 @@ The nominal near-distance scale is about 1/51 metre per count. Check [bit 37 and
 
 **Cruise and hold feedback** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **ES_Status**
 
+[![0x222 Cruise and hold feedback payload layout on power unit 1](../diagrams/bits/pu1-0x222.svg)](../diagrams/bits/pu1-0x222.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Cruise fault | 15 | 1 | U | 1 | 0 | D | Cruise_Fault |
@@ -68,6 +76,8 @@ The nominal near-distance scale is about 1/51 metre per count. Check [bit 37 and
 
 **Cruise availability** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **CruiseControl**
 
+[![0x240 Cruise availability payload layout on power unit 1](../diagrams/bits/pu1-0x240.svg)](../diagrams/bits/pu1-0x240.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Main enabled | 40 | 1 | U | 1 | 0, 1 | D | Cruise_On |
@@ -78,6 +88,8 @@ Main enabled describes availability. Engaged describes cruise operation. Neither
 ## 0x241
 
 **Cruise target and state** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **Cruise_Status**
+
+[![0x241 Cruise target and state payload layout on power unit 1](../diagrams/bits/pu1-0x241.svg)](../diagrams/bits/pu1-0x241.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -91,6 +103,8 @@ Main enabled describes availability. Engaged describes cruise operation. Neither
 ## 0x32B
 
 **Parking brake and AVH candidates** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · No matching database entry
+
+[![0x32B Parking brake and AVH candidates payload layout on power unit 1](../diagrams/bits/pu1-0x32B.svg)](../diagrams/bits/pu1-0x32B.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|

@@ -8,6 +8,8 @@
 
 ## Main and target memory
 
+[![C-01. Cruise engagement, target memory and observed state transitions](../diagrams/cruise.svg)](../diagrams/cruise.svg)
+
 [PU1 0x241](cruise.md#0x241) groups Main, engagement and the target in one frame. It provides a coherent snapshot for distinguishing target memory from active cruise. [PU1 0x240](cruise.md#0x240) provides a separate check on Main and engagement. Preserve discrepancies as transitional or unknown until fresh reports agree.
 
 | Main | Engaged | Target | Receiver interpretation |

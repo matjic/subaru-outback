@@ -8,6 +8,8 @@ Zero-based payload bits. U = unsigned, S = signed. Width is in bits. Little-endi
 
 **Steering angle A** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **Steering**
 
+[![0x002 Steering angle A payload layout on advanced safety vehicle side](../diagrams/bits/as-vehicle-0x002.svg)](../diagrams/bits/as-vehicle-0x002.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Steering angle, degrees | B0 then B1 | 16 | S BE | 0.1 | 9,173 distinct | D | Steering_Angle |
@@ -17,6 +19,8 @@ The first byte is the high byte of the angle. The three-bit counter at bits 25�
 ## 0x040
 
 **Engine and pedal demand** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **Throttle**
+
+[![0x040 Engine and pedal demand payload layout on advanced safety vehicle side](../diagrams/bits/as-vehicle-0x040.svg)](../diagrams/bits/as-vehicle-0x040.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -31,6 +35,8 @@ The first byte is the high byte of the angle. The three-bit counter at bits 25�
 
 **Range and shaft speed** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **Transmission**
 
+[![0x048 Range and shaft speed payload layout on advanced safety vehicle side](../diagrams/bits/as-vehicle-0x048.svg)](../diagrams/bits/as-vehicle-0x048.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Selector / gear code | 24–31 | 8 | U | 1 | 0, 2, 3, 4, 121 | D | Gear |
@@ -42,6 +48,8 @@ The first byte is the high byte of the angle. The three-bit counter at bits 25�
 
 **CVT report** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **CVT**
 
+[![0x049 CVT report payload layout on power unit 1](../diagrams/bits/pu1-0x049.svg)](../diagrams/bits/pu1-0x049.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Transmission state, raw (not a gear ordinal) | 24–31 | 8 | U | 1 | 81 distinct | D | CVT_Gear |
@@ -51,6 +59,8 @@ The 81 distinct values rule out treating this byte as just P, R, N, D and six nu
 ## 0x118
 
 **Steering feedback B** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **Steering_Torque_2**
+
+[![0x118 Steering feedback B payload layout on power unit 1](../diagrams/bits/pu1-0x118.svg)](../diagrams/bits/pu1-0x118.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -64,6 +74,8 @@ The community definition for the sensor channel yields different magnitudes from
 ## 0x119
 
 **Steering feedback A** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **Steering_Torque**
+
+[![0x119 Steering feedback A payload layout on advanced safety vehicle side](../diagrams/bits/as-vehicle-0x119.svg)](../diagrams/bits/as-vehicle-0x119.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -80,6 +92,8 @@ The community definition for the sensor channel yields different magnitudes from
 
 **Fine steering angle** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **Steering_2**
 
+[![0x11A Fine steering angle payload layout on advanced safety vehicle side](../diagrams/bits/as-vehicle-0x11A.svg)](../diagrams/bits/as-vehicle-0x11A.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Steering angle, degrees | 24–40 | 17 | S | -0.01 | 27,626 distinct | D | Steering_Angle |
@@ -89,6 +103,8 @@ The sign bit is bit 40, the low bit of B5. Limiting this field to the first 16 b
 ## 0x138
 
 **Angle and brake channels** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **Brake_Pressure_L_R**
+
+[![0x138 Angle and brake channels payload layout on power unit 1](../diagrams/bits/pu1-0x138.svg)](../diagrams/bits/pu1-0x138.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -101,6 +117,8 @@ The two brake channels lack verified side assignments and pressure units. A shar
 ## 0x139
 
 **Pedal and speed** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **Brake_Pedal**
+
+[![0x139 Pedal and speed payload layout on power unit 1](../diagrams/bits/pu1-0x139.svg)](../diagrams/bits/pu1-0x139.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
@@ -115,6 +133,8 @@ The speed and brake-pedal fields use different units. State bits 61–63 had val
 
 **Individual wheel speeds** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **Wheel_Speeds**
 
+[![0x13A Individual wheel speeds payload layout on power unit 1](../diagrams/bits/pu1-0x13A.svg)](../diagrams/bits/pu1-0x13A.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Right front, km/h | 12–24 | 13 | U | 0.057 | 1,926 distinct | D | FR |
@@ -128,6 +148,8 @@ The four fields are contiguous across byte boundaries in the order right front, 
 
 **Acceleration** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **G_Sensor**
 
+[![0x13B Acceleration payload layout on power unit 1](../diagrams/bits/pu1-0x13B.svg)](../diagrams/bits/pu1-0x13B.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Lateral acceleration, m/s² | 48–55 | 8 | S | -0.1 | 45 distinct | D | Lateral |
@@ -137,6 +159,8 @@ The four fields are contiguous across byte boundaries in the order right front, 
 
 **Brake indications** · Power Unit 1 · [Timing and frame counts](inventory.md#power-unit-1) · DBC **Brake_Status**
 
+[![0x13C Brake indications payload layout on power unit 1](../diagrams/bits/pu1-0x13C.svg)](../diagrams/bits/pu1-0x13C.svg)
+
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|
 | Assistance braking indication | 58 | 1 | U | 1 | 0, 1 | D | ES_Brake |
@@ -145,6 +169,8 @@ The four fields are contiguous across byte boundaries in the order right front, 
 ## 0x174
 
 **Stop/start state** · Advanced Safety · vehicle side · [Timing and frame counts](inventory.md#advanced-safety-vehicle-side) · DBC **Engine_Stop_Start**
+
+[![0x174 Stop/start state payload layout on advanced safety vehicle side](../diagrams/bits/as-vehicle-0x174.svg)](../diagrams/bits/as-vehicle-0x174.svg)
 
 | Signal | Bits | Width | Type | Scale | Observed raw | Basis | DBC signal |
 |---|---|---:|---|---:|---|---|---|

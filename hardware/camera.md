@@ -13,6 +13,8 @@
 
 ## Camera network pairs
 
+[![E-02. Rf21 camera wiring, steering wheel inputs and voltage bands](../diagrams/eyesight-interfaces.svg)](../diagrams/eyesight-interfaces.svg)
+
 | Network | Rf21 high | Rf21 low | Matching cavities at Rf2 / i52, high and low | Central gateway i88, high and low |
 |---|---|---|---|---|
 | Advanced Safety CAN | 1, green | 2, brown | 17, 18 | 34, 33 |

@@ -33,6 +33,8 @@ The [ADS vehicle selector](https://www.idatalinkmaestro.com/en/products/maestro-
 
 ## Harness tag cross-reference
 
+[![A-02. Example replacement amplifier routing and harness tag assignments](../diagrams/amplifier-replacement.svg)](../diagrams/amplifier-replacement.svg)
+
 The **INPUT** tags on the aTO2 speaker leads identify the vehicle speaker branches fed by the new amplifier's **outputs**. The low-level adapter and Maestro data lead are separate. The order below follows speaker location. The R81 numbers identify the equivalent factory circuits at the vehicle harness. A tag number is neither an R81 cavity nor a DSP channel.
 
 | Vehicle load | aTO2 tag | Adapter + / − colors | R81 + / − cavities | Example DSP power channel |

@@ -6,6 +6,8 @@ US 2022 Outback, FB engine, push-button start, external Harman Kardon amplifier 
 
 ## Cabin fuse assignments
 
+[![E-03. Amplifier, socket and cockpit supply circuits and grounds](../diagrams/power.svg)](../diagrams/power.svg)
+
 The keyless access module drives both accessory relays from ACCD at i91–16. IG1D at i91–28 drives the IG1 relay and IG2D at i91–27 drives the IG2 relay. The separate contacts matter when tracing a loss of power. For example, the amplifier can lose its accessory input while the front socket still has power.
 
 | F/B position | Rating | Source | Branch and box terminal | Selected loads |

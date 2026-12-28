@@ -16,6 +16,8 @@ See [replacement amplifier connections](audio-integration.md#harness-tag-cross-r
 
 ## Harness identification
 
+[![A-01. CP1, amplifier and speaker wiring through the telematics module](../diagrams/factory-audio.svg)](../diagrams/factory-audio.svg)
+
 | Harness connector | Location or mating connector | Cavity layout |
 |---|---|---|
 | R81 | Amplifier A, rear harness grid C-3 | 30 positions, rows 1–15 and 16–30 |
@@ -26,6 +28,8 @@ See [replacement amplifier connections](audio-integration.md#harness-tag-cross-r
 Each color belongs to the wire at the named end of a circuit. A slash separates conductors in signal order. For example, **3 red / 2 green** means red at cavity 3 and green at cavity 2. Use the molded cavity numbers or the matching service connector view. Looking into the opposite face reverses the apparent order. Colors repeat within the same plug.
 
 ## Cockpit to amplifier
+
+[![A-05. R82 logical cavity index and amplifier input terminals](../diagrams/r82.svg)](../diagrams/r82.svg)
 
 | Function and order | Cockpit end | i32 ↔ R52 cavities | R82 amplifier end |
 |---|---|---|---|
@@ -54,6 +58,8 @@ Each color belongs to the wire at the named end of a circuit. A slash separates 
 | R82 12 light green | 31 | ACC, yellow | 11–15 V with ACC on |
 
 ## Amplifier outputs
+
+[![A-04. R81 logical cavity index, speaker pairs and supply terminals](../diagrams/r81.svg)](../diagrams/r81.svg)
 
 | Load | R81 + / − | Intermediate cavities + / − | Speaker end + / − | DC resistance at speaker |
 |---|---|---|---|---:|
@@ -100,6 +106,8 @@ The DCM can request cockpit mute and use the corner speakers and microphone for 
 | Mic 2 detect | Green | 14 | Light green | 13 | Cockpit i101 19 white |
 
 ## Mechanical and acoustic reference
+
+[![A-03. Speaker locations and amplifier position in plan view](../diagrams/speaker-placement.svg)](../diagrams/speaker-placement.svg)
 
 | Position | Nominal assembly | Fit constraint |
 |---|---|---|
