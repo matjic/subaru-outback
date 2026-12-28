@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="297mm" height="210mm" viewBox="0 0 297 210">
+<title>Wheel centers and nominal tire envelopes</title><desc>2022 Limited 2.5 L   /   225/60 R18   /   Front faces left in both views</desc>
+<rect width="297" height="210" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="6" y="6" width="285" height="198" fill="none" stroke="#152f42" stroke-width=".45"/>
+<text x="12" y="16" text-anchor="start" font-size="5.8" font-weight="700" fill="#152f42" transform="rotate(0 12 16)">Wheel centers and nominal tire envelopes</text>
+<text x="12" y="23" text-anchor="start" font-size="3.4" font-weight="400" fill="#526a78" transform="rotate(0 12 23)">2022 Limited 2.5 L   /   225/60 R18   /   Front faces left in both views</text>
+<text x="285" y="16" text-anchor="end" font-size="5" font-weight="700" fill="#006f80" transform="rotate(0 285 16)">OB-M-01</text>
+<text x="285" y="23" text-anchor="end" font-size="3.3" font-weight="700" fill="#152f42" transform="rotate(0 285 23)">OUTBACK   /   BT   •   U5</text>
+<path d="M6 27 L291 27" fill="none" stroke="#152f42" stroke-width="0.3" stroke-dasharray="none"/>
+<path d="M6 181 L291 181" fill="none" stroke="#152f42" stroke-width="0.3" stroke-dasharray="none"/>
+<path d="M203 27 L203 204" fill="none" stroke="#152f42" stroke-width="0.3" stroke-dasharray="none"/>
+<text x="12" y="190" text-anchor="start" font-size="3.3" font-weight="700" fill="#152f42" transform="rotate(0 12 190)">U2610BE  1-3   /   2022 U.S. Outback specifications, p. 2</text>
+<text x="12" y="198" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 12 198)">Unloaded geometry. The cylinders omit tread, deflection, steering sweep and suspension movement.</text>
+<text x="209" y="190" text-anchor="start" font-size="3.4" font-weight="700" fill="#152f42" transform="rotate(0 209 190)">MECHANICAL REFERENCE</text>
+<text x="209" y="198" text-anchor="start" font-size="3.3" font-weight="400" fill="#006f80" transform="rotate(0 209 198)">A4    /    mm    /    1:20</text>
+<polyline points="54.555,109.625 18.195,109.625" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="18.195,109.625 18.195,120.875" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="54.555,120.875 18.195,120.875" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="54.555,31.125 18.195,31.125" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="18.195,31.125 18.195,42.375" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="54.555,42.375 18.195,42.375" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="191.805,110.250 155.445,110.250" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="155.445,110.250 155.445,121.500" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="191.805,121.500 155.445,121.500" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="191.805,30.500 155.445,30.500" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="155.445,30.500 155.445,41.750" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="191.805,41.750 155.445,41.750" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="54.555,120.875 54.555,109.625" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="54.555,42.375 54.555,31.125" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="191.805,121.500 191.805,110.250" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="191.805,41.750 191.805,30.500" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="18.195,148.820 18.254,150.283 18.430,151.736 18.723,153.171 19.131,154.577 19.650,155.946 20.277,157.269 21.009,158.537 21.841,159.741 22.767,160.876 23.781,161.931 24.877,162.902 26.048,163.782 27.285,164.564 28.581,165.245 29.928,165.819 31.317,166.282 32.739,166.633 34.184,166.867 35.643,166.985 37.107,166.985 38.566,166.867 40.011,166.633 41.433,166.282 42.822,165.819 44.169,165.245 45.465,164.564 46.702,163.782 47.873,162.902 48.969,161.931 49.983,160.876 50.909,159.741 51.741,158.537 52.473,157.269 53.100,155.946 53.619,154.577 54.027,153.171 54.320,151.736 54.496,150.283 54.555,148.820 54.496,147.357 54.320,145.904 54.027,144.469 53.619,143.063 53.100,141.694 52.473,140.371 51.741,139.103 50.909,137.899 49.983,136.764 48.969,135.709 47.873,134.738 46.702,133.858 45.465,133.076 44.169,132.395 42.822,131.821 41.433,131.358 40.011,131.007 38.566,130.773 37.107,130.655 35.643,130.655 34.184,130.773 32.739,131.007 31.317,131.358 29.928,131.821 28.581,132.395 27.285,133.076 26.048,133.858 24.877,134.738 23.781,135.709 22.767,136.764 21.841,137.899 21.009,139.103 20.277,140.371 19.650,141.694 19.131,143.063 18.723,144.469 18.430,145.904 18.254,147.357 18.195,148.820" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="155.445,148.820 155.504,150.283 155.680,151.736 155.973,153.171 156.381,154.577 156.900,155.946 157.527,157.269 158.259,158.537 159.091,159.741 160.017,160.876 161.031,161.931 162.127,162.902 163.298,163.782 164.535,164.564 165.831,165.245 167.178,165.819 168.567,166.282 169.989,166.633 171.434,166.867 172.893,166.985 174.357,166.985 175.816,166.867 177.261,166.633 178.683,166.282 180.072,165.819 181.419,165.245 182.715,164.564 183.952,163.782 185.123,162.902 186.219,161.931 187.233,160.876 188.159,159.741 188.991,158.537 189.723,157.269 190.350,155.946 190.869,154.577 191.277,153.171 191.570,151.736 191.746,150.283 191.805,148.820 191.746,147.357 191.570,145.904 191.277,144.469 190.869,143.063 190.350,141.694 189.723,140.371 188.991,139.103 188.159,137.899 187.233,136.764 186.219,135.709 185.123,134.738 183.952,133.858 182.715,133.076 181.419,132.395 180.072,131.821 178.683,131.358 177.261,131.007 175.816,130.773 174.357,130.655 172.893,130.655 171.434,130.773 169.989,131.007 168.567,131.358 167.178,131.821 165.831,132.395 164.535,133.076 163.298,133.858 162.127,134.738 161.031,135.709 160.017,136.764 159.091,137.899 158.259,139.103 157.527,140.371 156.900,141.694 156.381,143.063 155.973,144.469 155.680,145.904 155.504,147.357 155.445,148.820" stroke="#152f42" stroke-width=".48" fill="none"/>
+<path d="M12 76 L61 76" fill="none" stroke="#526a78" stroke-width="0.2" stroke-dasharray="6 1 1 1"/>
+<path d="M149 76 L197 76" fill="none" stroke="#526a78" stroke-width="0.2" stroke-dasharray="6 1 1 1"/>
+<path d="M36.375 52 L36.375 103" fill="none" stroke="#526a78" stroke-width="0.2" stroke-dasharray="6 1 1 1"/>
+<path d="M36.375 36.75 L11 36.75" fill="none" stroke="#526a78" stroke-width="0.2" stroke-dasharray="none"/>
+<path d="M33.775 36.75 L38.975 36.75" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<path d="M36.375 34.15 L36.375 39.35" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<path d="M36.375 115.25 L11 115.25" fill="none" stroke="#526a78" stroke-width="0.2" stroke-dasharray="none"/>
+<path d="M33.775 115.25 L38.975 115.25" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<path d="M36.375 112.65 L36.375 117.85" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<g transform="translate(11 36.75) rotate(90)">
+<path d="M0 0 L78.5 0" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path d="M0 -1.8 L0 1.8" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path fill="#006f80" d="M0 0 l3 -.65 v1.3 Z"/>
+<path d="M78.5 -1.8 L78.5 1.8" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path fill="#006f80" d="M78.5 0 l-3 -.65 v1.3 Z"/>
+<text x="39.25" y="-2" text-anchor="middle" font-size="3.5" font-weight="700" fill="#006f80" transform="rotate(0 39.25 -2)">1570</text>
+</g>
+<path d="M31.375 148.82 L41.375 148.82" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<path d="M36.375 143.82 L36.375 153.82" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<path d="M173.625 52 L173.625 103" fill="none" stroke="#526a78" stroke-width="0.2" stroke-dasharray="6 1 1 1"/>
+<path d="M173.625 36.125 L196 36.125" fill="none" stroke="#526a78" stroke-width="0.2" stroke-dasharray="none"/>
+<path d="M171.025 36.125 L176.225 36.125" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<path d="M173.625 33.525 L173.625 38.725" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<path d="M173.625 115.875 L196 115.875" fill="none" stroke="#526a78" stroke-width="0.2" stroke-dasharray="none"/>
+<path d="M171.025 115.875 L176.225 115.875" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<path d="M173.625 113.275 L173.625 118.475" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<g transform="translate(196 36.125) rotate(90)">
+<path d="M0 0 L79.75 0" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path d="M0 -1.8 L0 1.8" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path fill="#006f80" d="M0 0 l3 -.65 v1.3 Z"/>
+<path d="M79.75 -1.8 L79.75 1.8" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path fill="#006f80" d="M79.75 0 l-3 -.65 v1.3 Z"/>
+<text x="39.875" y="-2" text-anchor="middle" font-size="3.5" font-weight="700" fill="#006f80" transform="rotate(0 39.875 -2)">1595</text>
+</g>
+<path d="M168.625 148.82 L178.625 148.82" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<path d="M173.625 143.82 L173.625 153.82" fill="none" stroke="#006f80" stroke-width="0.23" stroke-dasharray="none"/>
+<g transform="translate(36.375 45) rotate(0)">
+<path d="M0 0 L137.25 0" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path d="M0 -1.8 L0 1.8" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path fill="#006f80" d="M0 0 l3 -.65 v1.3 Z"/>
+<path d="M137.25 -1.8 L137.25 1.8" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path fill="#006f80" d="M137.25 0 l-3 -.65 v1.3 Z"/>
+<text x="68.625" y="-2" text-anchor="middle" font-size="3.5" font-weight="700" fill="#006f80" transform="rotate(0 68.625 -2)">2745 wheelbase</text>
+</g>
+<text x="36.375" y="106.25" text-anchor="middle" font-size="3.4" font-weight="700" fill="#152f42" transform="rotate(0 36.375 106.25)">FL</text>
+<text x="36.375" y="50.75" text-anchor="middle" font-size="3.4" font-weight="700" fill="#152f42" transform="rotate(0 36.375 50.75)">FR</text>
+<text x="173.625" y="106.875" text-anchor="middle" font-size="3.4" font-weight="700" fill="#152f42" transform="rotate(0 173.625 106.875)">RL</text>
+<text x="173.625" y="50.125" text-anchor="middle" font-size="3.4" font-weight="700" fill="#152f42" transform="rotate(0 173.625 50.125)">RR</text>
+<text x="105" y="54" text-anchor="middle" font-size="3.4" font-weight="700" fill="#152f42" transform="rotate(0 105 54)">PLAN   /   RH above centerline</text>
+<polyline points="100.562,82.192 100.159,82.022 99.706,81.951 99.202,81.983 98.647,82.129 98.049,82.401 97.422,82.809 96.786,83.354 96.169,84.027 95.601,84.809 95.111,85.667 94.725,86.562 94.459,87.450 94.318,88.291 94.298,89.053 94.387,89.714 94.567,90.263 94.823,90.701 95.140,91.031 95.367,91.189" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="96.565,90.123 96.619,90.819 96.771,91.406 97.003,91.880 97.301,92.245 97.654,92.509 98.058,92.675 98.513,92.743 99.020,92.707 99.577,92.556 100.176,92.278 100.804,91.866 101.439,91.316 102.055,90.638 102.621,89.853 103.107,88.993 103.489,88.098 103.751,87.211 103.887,86.372 103.903,85.613 103.810,84.957 103.627,84.411 103.369,83.978 103.050,83.651 102.678,83.424 102.255,83.294 101.781,83.263 101.255,83.340 100.682,83.536 100.070,83.862 99.436,84.326 98.805,84.924 98.204,85.645 97.664,86.462 97.214,87.340 96.875,88.237 96.659,89.111 96.565,90.123" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="84.702,73.035 84.300,72.866 83.847,72.794 83.342,72.826 82.787,72.973 82.190,73.245 81.562,73.653 80.926,74.197 80.309,74.871 79.741,75.653 79.252,76.511 78.866,77.405 78.599,78.293 78.458,79.135 78.438,79.896 78.527,80.557 78.708,81.107 78.963,81.544 79.280,81.875 79.508,82.032" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="80.705,80.967 80.760,81.662 80.912,82.249 81.144,82.724 81.442,83.089 81.795,83.352 82.199,83.518 82.654,83.586 83.161,83.550 83.717,83.399 84.316,83.122 84.944,82.709 85.580,82.160 86.196,81.482 86.762,80.697 87.248,79.836 87.630,78.941 87.891,78.054 88.028,77.215 88.043,76.457 87.951,75.800 87.767,75.255 87.509,74.821 87.190,74.494 86.818,74.267 86.395,74.137 85.921,74.106 85.396,74.183 84.823,74.379 84.211,74.706 83.577,75.169 82.945,75.768 82.344,76.488 81.805,77.305 81.355,78.184 81.016,79.081 80.800,79.954 80.705,80.967" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="128.417,66.256 128.014,66.086 127.561,66.014 127.057,66.046 126.502,66.193 125.904,66.465 125.277,66.873 124.641,67.418 124.024,68.091 123.456,68.873 122.966,69.731 122.580,70.626 122.314,71.514 122.173,72.355 122.153,73.117 122.241,73.777 122.422,74.327 122.678,74.764 122.994,75.095 123.222,75.252" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="124.419,74.187 124.474,74.883 124.626,75.469 124.858,75.944 125.156,76.309 125.509,76.572 125.913,76.738 126.368,76.806 126.875,76.770 127.431,76.620 128.031,76.342 128.659,75.929 129.294,75.380 129.910,74.702 130.476,73.917 130.962,73.056 131.344,72.161 131.606,71.274 131.742,70.436 131.758,69.677 131.665,69.020 131.482,68.475 131.224,68.042 130.905,67.715 130.533,67.487 130.110,67.357 129.636,67.327 129.110,67.403 128.537,67.600 127.925,67.926 127.291,68.390 126.660,68.988 126.059,69.709 125.519,70.526 125.069,71.404 124.730,72.301 124.514,73.174 124.419,74.187" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="112.305,56.953 111.902,56.784 111.449,56.712 110.945,56.744 110.390,56.890 109.792,57.163 109.165,57.571 108.529,58.115 107.912,58.789 107.344,59.571 106.854,60.429 106.468,61.323 106.202,62.211 106.061,63.053 106.041,63.814 106.130,64.475 106.310,65.025 106.566,65.462 106.883,65.793 107.110,65.950" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="108.308,64.884 108.362,65.580 108.514,66.167 108.746,66.641 109.044,67.007 109.397,67.270 109.801,67.436 110.256,67.504 110.763,67.468 111.320,67.317 111.919,67.040 112.547,66.627 113.182,66.078 113.798,65.400 114.364,64.615 114.850,63.754 115.232,62.859 115.494,61.972 115.630,61.133 115.646,60.375 115.553,59.718 115.370,59.173 115.112,58.739 114.793,58.412 114.421,58.185 113.998,58.055 113.524,58.024 112.998,58.101 112.425,58.297 111.813,58.624 111.179,59.087 110.548,59.686 109.947,60.406 109.407,61.223 108.957,62.101 108.618,62.999 108.402,63.872 108.308,64.884" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="102.835,83.504 100.562,82.192" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="97.640,92.501 95.367,91.189" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="86.975,74.348 84.702,73.035" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="81.781,83.344 79.508,82.032" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="130.690,67.568 128.417,66.256" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="125.495,76.564 123.222,75.252" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="114.578,58.265 112.305,56.953" stroke="#152f42" stroke-width=".48" fill="none"/>
+<polyline points="109.383,67.262 107.110,65.950" stroke="#152f42" stroke-width=".48" fill="none"/>
+<text x="105" y="101" text-anchor="middle" font-size="3" font-weight="700" fill="#152f42" transform="rotate(0 105 101)">ISOMETRIC   /   1:70</text>
+<text x="105" y="112" text-anchor="middle" font-size="3.4" font-weight="400" fill="#006f80" transform="rotate(0 105 112)">←   +X forward       +Y left   ↓</text>
+<path d="M13 167 L191 167" fill="none" stroke="#526a78" stroke-width="0.3" stroke-dasharray="none"/>
+<g transform="translate(194 130.64) rotate(90)">
+<path d="M0 0 L36.36 0" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path d="M0 -1.8 L0 1.8" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path fill="#006f80" d="M0 0 l3 -.65 v1.3 Z"/>
+<path d="M36.36 -1.8 L36.36 1.8" fill="none" stroke="#006f80" stroke-width="0.3" stroke-dasharray="none"/>
+<path fill="#006f80" d="M36.360000000000014 0 l-3 -.65 v1.3 Z"/>
+<text x="18.180000000000007" y="-2" text-anchor="middle" font-size="3.5" font-weight="700" fill="#006f80" transform="rotate(0 18.180000000000007 -2)">Ø727.2</text>
+</g>
+<text x="105" y="150" text-anchor="middle" font-size="3.4" font-weight="700" fill="#152f42" transform="rotate(0 105 150)">LEFT ELEVATION</text>
+<text x="105" y="174" text-anchor="middle" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 105 174)">Nominal ground plane   /   z = 0</text>
+<text x="209" y="37" text-anchor="start" font-size="3.55" font-weight="700" fill="#006f80" transform="rotate(0 209 37)">WHEEL CENTERS   /   x, y</text>
+<path d="M209 39.5 L285 39.5" fill="none" stroke="#526a78" stroke-width="0.18" stroke-dasharray="none"/>
+<text x="209" y="46.0" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 46.0)">FL       2745,   +785</text>
+<text x="209" y="51.5" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 51.5)">FR       2745,   −785</text>
+<text x="209" y="57.0" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 57.0)">RL             0,   +797.5</text>
+<text x="209" y="62.5" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 62.5)">RR             0,   −797.5</text>
+<text x="209" y="68.0" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 68.0)">All centers at z = 363.6.</text>
+<text x="209" y="81" text-anchor="start" font-size="3.55" font-weight="700" fill="#006f80" transform="rotate(0 209 81)">TIRE GEOMETRY</text>
+<path d="M209 83.5 L285 83.5" fill="none" stroke="#526a78" stroke-width="0.18" stroke-dasharray="none"/>
+<text x="209" y="90.0" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 90.0)">Section width     225</text>
+<text x="209" y="95.5" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 95.5)">Sidewall     225 × 0.60 = 135</text>
+<text x="209" y="101.0" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 101.0)">Bead seat     18 × 25.4 = 457.2</text>
+<text x="209" y="106.5" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 106.5)">Diameter     457.2 + 270 = 727.2</text>
+<text x="209" y="121" text-anchor="start" font-size="3.55" font-weight="700" fill="#006f80" transform="rotate(0 209 121)">MODEL ORIGIN</text>
+<path d="M209 123.5 L285 123.5" fill="none" stroke="#526a78" stroke-width="0.18" stroke-dasharray="none"/>
+<text x="209" y="130.0" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 130.0)">The origin is on the ground under</text>
+<text x="209" y="135.5" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 135.5)">the rear axle midpoint. The rear</text>
+<text x="209" y="141.0" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 141.0)">track extends 12.5 farther per side.</text>
+<text x="209" y="146.5" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 146.5)"></text>
+<text x="209" y="152.0" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 152.0)">Body hole coordinates use a</text>
+<text x="209" y="157.5" text-anchor="start" font-size="3.3" font-weight="400" fill="#152f42" transform="rotate(0 209 157.5)">separate origin on sheet M-02.</text>
+</g></svg>

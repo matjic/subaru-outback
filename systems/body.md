@@ -18,6 +18,10 @@ U2610BE, 9-3 and 9-5, figures NC-06485 and NC-06487 (PDF pp. 37, 39). Subaru lab
 
 ## Body mount coordinates
 
+[![Body reference points in plan and elevation](../cad/mechanical/body-datums.svg)](../cad/mechanical/body-datums.svg)
+
+[OB-M-02 FreeCAD](../cad/mechanical/body-datums.FCStd) · [STEP](../cad/mechanical/body-datums.step) · [Model assumptions](../cad/mechanical/README.md)
+
 L2570BE, BS-58–59, BRM00759 (PDF pp. 59–60), shows the suspension and crossmember holes together. Profile C is the Outback. The table below converts the drawing into a **local body frame** for comparing mounting points. Its origin lies on the vehicle centerline at the longitudinal station of point 75, at the height of the side sill flange bend (line A). Positive x is forward, y left, z up.
 
 | Point | Body hole | x, derived | L–R span | z |

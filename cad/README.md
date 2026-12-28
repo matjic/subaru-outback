@@ -1,6 +1,10 @@
 [Drawing register](../diagrams/README.md) · [Editable electrical and CAN drawings](drawings/README.md)
 
-# Amplifier clearance model
+# CAD models
+
+[Mechanical drawings, FreeCAD and STEP](mechanical/README.md)
+
+## Amplifier clearance model
 
 [Audison AF M8.14 bit envelope (STEP)](audison-af-m8-14-bit-envelope.step) represents the amplifier as a single rectangular solid for equipment packaging. The [manufacturer dimensions](https://audison.com/product/af-m8-14-bit/) define the overall size. No installation location is specified. Subaru warns against aftermarket amplifiers under the passenger seat. See [front seat restrictions](../hardware/fitment.md#front-seat-equipment).
 

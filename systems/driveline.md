@@ -37,6 +37,10 @@ Sources include §4.1.2 p. 248 and §4.3.4 pp. 334–338, 344–361, especially 
 
 ## Ratio accounting
 
+[![TR580 low and overdrive chain paths](../cad/mechanical/tr580.svg)](../cad/mechanical/tr580.svg)
+
+[OB-M-03 FreeCAD](../cad/mechanical/tr580.FCStd) · [STEP](../cad/mechanical/tr580.step) · [Model assumptions](../cad/mechanical/README.md)
+
 Each pulley has one fixed cone and one sliding sheave. Narrowing the groove moves the chain outward. The primary pulley uses two hydraulic pistons and the secondary uses one piston assisted by a spring. Rocker pin ends contact the cones while steel link plates carry tension. Low range uses a small primary contact radius and a large secondary radius. Overdrive reverses that relationship.
 
 | Stage | Low | Overdrive | Meaning |

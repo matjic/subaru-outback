@@ -8,6 +8,10 @@ Use the [identification tables](identification.md) to select the correct factory
 
 ## Geometry and mass
 
+[![Wheel centers and nominal tire envelopes](../cad/mechanical/wheel-layout.svg)](../cad/mechanical/wheel-layout.svg)
+
+[OB-M-01 FreeCAD](../cad/mechanical/wheel-layout.FCStd) · [STEP](../cad/mechanical/wheel-layout.step) · [Model assumptions](../cad/mechanical/README.md)
+
 | Parameter | Factory value | Engineering use |
 |---|---:|---|
 | Wheelbase | 2,745 mm | Front to rear axle centerline distance. Use the metric specification directly to avoid rounding the inch equivalent twice. |

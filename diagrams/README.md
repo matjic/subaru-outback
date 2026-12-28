@@ -1,8 +1,10 @@
-# Outback interface diagrams
+# Outback mechanical and interface diagrams
 
 [Vehicle specification](../README.md) · [Engineering tables](../data/README.md) · [CAN payload maps](bits/README.md)
 
-These schematics show electrical relationships and functional groups. Line lengths and component positions are schematic. Use the linked tables to check equipment options and terminal designations.
+[Mechanical STEP models and drawing conventions](../cad/mechanical/README.md)
+
+The electrical schematics show electrical relationships and functional groups. Line lengths and component positions are schematic. Use the linked tables to check equipment options and terminal designations.
 
 ## Drawing register
 
@@ -10,6 +12,9 @@ These schematics show electrical relationships and functional groups. Line lengt
 
 | Sheet | Drawing | Editable source | Primary reference |
 |---|---|---|---|
+| OB-M-01 | [Wheel centers and nominal tire envelopes](../cad/mechanical/wheel-layout.svg) | [FreeCAD](../cad/mechanical/wheel-layout.FCStd) | [Geometry and mass](../systems/vehicle.md#geometry-and-mass) |
+| OB-M-02 | [Body reference points in plan and elevation](../cad/mechanical/body-datums.svg) | [FreeCAD](../cad/mechanical/body-datums.FCStd) | [Body mount coordinates](../systems/body.md#body-mount-coordinates) |
+| OB-M-03 | [TR580 low and overdrive chain paths](../cad/mechanical/tr580.svg) | [FreeCAD](../cad/mechanical/tr580.FCStd) | [Ratio accounting](../systems/driveline.md#ratio-accounting) |
 | E-01 | [Network topology](network-topology.svg) | [DXF](../cad/drawings/network-topology.dxf) | [Gateway and network terminals](../hardware/networks.md) |
 | E-02 | [EyeSight interfaces](eyesight-interfaces.svg) | [DXF](../cad/drawings/eyesight-interfaces.dxf) | [Rf21 and switch levels](../hardware/camera.md) |
 | E-03 | [Power distribution](power.svg) | [DXF](../cad/drawings/power.dxf) | [Fuses and grounds](../hardware/power.md) |
