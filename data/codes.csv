@@ -15,9 +15,9 @@ PU1,0x32B,Parking brake phase,24,3,3,Applying,Yes,Candidate phase,can/values.md#
 PU1,0x32B,Parking brake phase,24,3,2,Applied,Yes,Candidate phase,can/values.md#parking-brake-and-hold
 PU1,0x32B,Parking brake phase,24,3,4,Releasing,Yes,Candidate phase,can/values.md#parking-brake-and-hold
 PU1,0x32B,Applied indication,35,1,1,"Applied indication, possible lag",Yes,Candidate interpretation,can/values.md#parking-brake-and-hold
-PU1,0x32B,AVH selected,45,1,1,AVH selected,Yes,Candidate interpretation,can/values.md#parking-brake-and-hold
-PU1,0x32B,AVH holding,46,1,1,AVH active,Yes,Candidate interpretation,can/values.md#parking-brake-and-hold
-PU1,0x139,Hold comparison state,61,3,6,Associated with active AVH,Yes,Candidate interpretation,can/values.md#parking-brake-and-hold
+PU1,0x32B,AVH selected,45,1,1,AVH enabled indication,Yes,Candidate supported by CP1 label,can/values.md#parking-brake-and-hold
+PU1,0x32B,AVH holding,46,1,1,AVH operation indication,Yes,Candidate supported by CP1 label,can/values.md#parking-brake-and-hold
+PU1,0x139,Hold comparison state,61,3,6,Associated with AVH operation,Yes,Observed correlation with 0x32B bit 46,can/values.md#parking-brake-and-hold
 PU1,0x222,Cruise hold,31,1,1,Adaptive cruise hold,Yes,Candidate interpretation,can/values.md#parking-brake-and-hold
 AS camera,0x321,Cruise display state,60,4,0,Ordinary,Yes,Community interpretation,can/values.md#cruise-display
 AS camera,0x321,Cruise display state,60,4,1,Hold with driver braking,Yes,Community interpretation,can/values.md#cruise-display

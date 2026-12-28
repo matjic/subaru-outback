@@ -56,7 +56,9 @@ In [AS 0x321](eyesight.md#0x321), far bin 15 appeared in 22,969 reports, all wit
 | 0x32B bit 46 high with 0x222 bit 31 high | 0 / 860 | No overlap observed. No universal exclusion rule established. |
 | 0x222 bit 31 high versus 0x321 cruise state | 3,365 in state 3, 295 in state 1, 113 in state 0 | State 3 alone misses some hold reports. |
 
-Use PU1 for the 0x32B, 0x139 and 0x222 comparisons. A manual parking-brake cycle with Main off did not register in 0x221 bit 38. Its meaning is cruise-specific. None of these fields establishes physical braking force.
+**AVH operation.** Across six captures on one vehicle, 0x139 bits 61–63 read 6 in **847 of 860** paired PU1 samples with 0x32B bit 46 set (98.5%). The 99.95% overall agreement includes 54,064 pairs where both indications were absent. Only two captures contained positive samples. These counts compare repeated frames, so they cannot establish how reliably the signals identify individual stops. The [cockpit labels](../systems/firmware.md#auto-vehicle-hold-indicators) also distinguish selection from operation.
+
+**Manual parking brake.** During a driver-reported release and reapplication in Park with cruise Main off, PU1 0x32B bits 24–26 followed 2 → 4 → 1 and then 1 → 3 → 2. Bit 35 fell and rose about 10 ms after the phase left and reentered state 2, respectively. The cruise-associated 0x221 bit 38 stayed clear in all 300 frames during that 15-second interval. It can miss manual application. None of these fields establishes physical braking force.
 
 ## Steering
 

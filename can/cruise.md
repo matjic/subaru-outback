@@ -115,4 +115,4 @@ Main enabled describes availability. Engaged describes cruise operation. Neither
 | F03 | AVH selected | 45 | 1 | U | 1 | 0, 1 | C | — |
 | F04 | AVH holding | 46 | 1 | U | 1 | 0, 1 | C | — |
 
-The phase, applied indication and AVH fields are **candidates** with independent support of varying strength. A dashboard lamp, a switch input and actual brake torque are different signals. Never infer a secure stop from these bits alone. See [phase meanings](values.md#parking-brake-and-hold).
+The [cockpit signal labels](../systems/firmware.md#auto-vehicle-hold-indicators) support **AVH selected** (enabled indication) and **AVH holding** (operation indication). Bit 47 has a separate label and its meaning remains unresolved. The fields retain candidate status because the [observed transitions](relationships.md#brake-and-hold) cannot establish physical brake force or a secure stop. See [phase meanings](values.md#parking-brake-and-hold).

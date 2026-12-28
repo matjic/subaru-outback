@@ -25,12 +25,12 @@ The vehicle is a CVT. Numbered ratios are reported selections. Codes above sixth
 | Same | 2 | Applied |
 | Same | 4 | Releasing |
 | 0x32B bit 35 | 1 | Applied indication, possible lag relative to phase |
-| 0x32B bit 45 | 1 | Auto Vehicle Hold selected |
-| 0x32B bit 46 | 1 | Auto Vehicle Hold active |
-| 0x139 bits 61–63 | 6 | Correlates with active AVH |
+| 0x32B bit 45 | 1 | AVH enabled indication |
+| 0x32B bit 46 | 1 | AVH operation indication |
+| 0x139 bits 61–63 | 6 | Correlates with the AVH operation indication |
 | 0x222 bit 31 | 1 | Adaptive cruise hold, a separate controller state |
 
-The observed phase orders are 1 → 3 → 2 and 2 → 4 → 1. The physical switch position and lamp identity remain unresolved. [Agreement and exceptions](relationships.md#brake-and-hold).
+The observed phase orders are 1 → 3 → 2 and 2 → 4 → 1. The physical EPB switch position and lamp identity remain unresolved. See [cockpit labels for bits 45–47](../systems/firmware.md#auto-vehicle-hold-indicators) and [agreement and exceptions](relationships.md#brake-and-hold).
 
 ## Cruise display
 
